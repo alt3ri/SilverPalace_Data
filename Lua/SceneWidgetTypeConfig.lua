@@ -1,0 +1,2 @@
+local SceneWidgetTypeConfig = {}
+return SceneWidgetTypeConfig

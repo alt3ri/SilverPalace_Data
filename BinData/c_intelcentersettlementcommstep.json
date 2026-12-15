@@ -1,0 +1,32 @@
+[
+  {
+    "ID": 1001,
+    "SystemFunctionType": 1,
+    "Step_Interface": "IntelSettlementReplayAwardStep",
+    "Slot_Title_Widget": "UMG_IntelCenter_Settlement_Title_Complete_Common",
+    "Slot_Subtitle_Widget": "UMG_HorseRace_Settlement_Subtitle",
+    "Slot_Content_Widget": "UMG_IntelCenter_Settlement_ReplayAward_Complete_Common",
+    "Slot_Bg_Widget": "UMG_HorseRace_Settlement_Bg",
+    "Slot_Btn_Widget": "UMG_IntelCenter_Settlement_Btn_Interrupt_Common"
+  },
+  {
+    "ID": 1002,
+    "SystemFunctionType": 2,
+    "Step_Interface": "IntelSettlementRewardStep",
+    "Slot_Title_Widget": "UMG_IntelCenter_Settlement_Title_Complete_Common",
+    "Slot_Subtitle_Widget": "UMG_HorseRace_Settlement_Subtitle",
+    "Slot_Content_Widget": "UMG_IntelCenter_Settlement_Reward_Common",
+    "Slot_Bg_Widget": "UMG_HorseRace_Settlement_Bg",
+    "Slot_Btn_Widget": "UMG_IntelCenter_Settlement_Btn_Interrupt_Common"
+  },
+  {
+    "ID": 2001,
+    "SystemFunctionType": 1001,
+    "Step_Interface": "IntelSettlementCommonStep",
+    "Slot_Title_Widget": "UMG_IntelCenter_Settlement_Title_Complete_Common",
+    "Slot_Subtitle_Widget": "UMG_HorseRace_Settlement_Subtitle",
+    "Slot_Content_Widget": "UMG_HorseRace_Settlement_Rank",
+    "Slot_Bg_Widget": "UMG_HorseRace_Settlement_Bg",
+    "Slot_CloseBtn_Widget": "UMG_IntelCenter_Settlement_CloseBtn_Complete_Common"
+  }
+]

@@ -1,0 +1,49 @@
+[
+  {
+    "ID": 1,
+    "EventName": "PlayerAttackDuration",
+    "EventTime": 0.5
+  },
+  {
+    "ID": 3,
+    "EventName": "NPCEncounter"
+  },
+  {
+    "ID": 4,
+    "EventName": "WallStart"
+  },
+  {
+    "ID": 5,
+    "EventName": "NPCFlowHide",
+    "EventParam": "0.0"
+  },
+  {
+    "ID": 6,
+    "EventName": "UnlockPlayerMoveInput",
+    "PreEventDelayTime": 0.01
+  },
+  {
+    "ID": 7,
+    "EventName": "PlayerPreFightDuration",
+    "EventTime": 1,
+    "PreEvent": 1
+  },
+  {
+    "ID": 8,
+    "EventName": "NPCShowFX",
+    "EventParam": "0.0",
+    "PreEventDelayTime": 0.5
+  },
+  {
+    "ID": 9,
+    "EventName": "NPCShowFX",
+    "EventParam": "1.0",
+    "PreEvent": 8
+  },
+  {
+    "ID": 10,
+    "EventName": "PlayerAttackDurationGE",
+    "EventTime": 1,
+    "PreEventDelayTime": 0.8
+  }
+]

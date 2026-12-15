@@ -1,0 +1,110 @@
+[
+  {
+    "ID": 1,
+    "Phase": 1,
+    "NextPhases": [
+      2,
+      7
+    ],
+    "PuzzleEvent": "StartSelectRole",
+    "WidgetName": "UMG_CreateRole_SelectGender"
+  },
+  {
+    "ID": 2,
+    "Phase": 2,
+    "NextPhases": [
+      4,
+      8
+    ],
+    "PuzzleEvent": "SelectMan",
+    "WidgetName": "UMG_CreateRole_MainCharacter_Male",
+    "WidgetTiming": 5
+  },
+  {
+    "ID": 3,
+    "Phase": 3,
+    "NextPhases": [
+      4,
+      8
+    ],
+    "PuzzleEvent": "WomenToMan",
+    "WidgetName": "UMG_CreateRole_MainCharacter_Male",
+    "WidgetTiming": 5
+  },
+  {
+    "ID": 4,
+    "Phase": 4,
+    "NextPhases": [
+      6,
+      5
+    ],
+    "PuzzleEvent": "SetWomenName",
+    "WidgetName": "UMG_CreateRole_BloodRelative_Female",
+    "WidgetTiming": 5
+  },
+  {
+    "ID": 5,
+    "Phase": 5,
+    "NextPhases": [
+      4,
+      8
+    ],
+    "PuzzleEvent": "SetWomenNameReturn",
+    "WidgetName": "UMG_CreateRole_MainCharacter_Male",
+    "WidgetTiming": 5
+  },
+  {
+    "ID": 6,
+    "Phase": 6,
+    "PuzzleEvent": "FinishMan"
+  },
+  {
+    "ID": 7,
+    "Phase": 7,
+    "NextPhases": [
+      9,
+      3
+    ],
+    "PuzzleEvent": "SelectWomen",
+    "WidgetName": "UMG_CreateRole_MainCharacter_Female",
+    "WidgetTiming": 5
+  },
+  {
+    "ID": 8,
+    "Phase": 8,
+    "NextPhases": [
+      9,
+      3
+    ],
+    "PuzzleEvent": "ManToWomen",
+    "WidgetName": "UMG_CreateRole_MainCharacter_Female",
+    "WidgetTiming": 5
+  },
+  {
+    "ID": 9,
+    "Phase": 9,
+    "NextPhases": [
+      11,
+      10
+    ],
+    "PuzzleEvent": "SetManName",
+    "WidgetName": "UMG_CreateRole_BloodRelative_Male",
+    "WidgetTiming": 5
+  },
+  {
+    "ID": 10,
+    "Phase": 10,
+    "NextPhases": [
+      9,
+      3
+    ],
+    "PuzzleEvent": "SetManNameReturn",
+    "WidgetName": "UMG_CreateRole_MainCharacter_Female",
+    "WidgetTiming": 5
+  },
+  {
+    "ID": 11,
+    "Phase": 11,
+    "PuzzleEvent": "FinishWomen"
+  }
+]

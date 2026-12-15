@@ -1,0 +1,198 @@
+[
+  {
+    "ID": 150400101,
+    "GuideGroupID": 1504001,
+    "CompleteParams": [
+      15041011,
+      1,
+      15041001,
+      1
+    ],
+    "InputType": 1,
+    "SkillIcon": "Attack01",
+    "CommandIcon": "LK_Key_Mouse0",
+    "TopCommandDesc": 1863000301,
+    "waitUIGuide": false,
+    "stopUIGuideWhenStepEnd": false
+  },
+  {
+    "ID": 150400102,
+    "GuideGroupID": 1504001,
+    "CompleteParams": [
+      15041021,
+      1,
+      15041022,
+      2
+    ],
+    "timelimit": 2100,
+    "InputType": 1,
+    "SkillIcon": "Attack01",
+    "CommandIcon": "LK_Key_Mouse0",
+    "TopCommandDesc": 1863000302,
+    "waitUIGuide": false,
+    "stopUIGuideWhenStepEnd": false
+  },
+  {
+    "ID": 150400103,
+    "GuideGroupID": 1504001,
+    "CompleteParams": [
+      15041031
+    ],
+    "timelimit": 2100,
+    "InputType": 1,
+    "SkillIcon": "Attack01",
+    "CommandIcon": "LK_Key_Mouse0",
+    "TopCommandDesc": 1863000303,
+    "waitUIGuide": false,
+    "stopUIGuideWhenStepEnd": false
+  },
+  {
+    "ID": 150400104,
+    "GuideGroupID": 1504001,
+    "CompleteParams": [
+      15041041
+    ],
+    "timelimit": 2100,
+    "InputType": 1,
+    "SkillIcon": "Attack01",
+    "CommandIcon": "LK_Key_Mouse0",
+    "TopCommandDesc": 1863000304,
+    "waitUIGuide": false,
+    "stopUIGuideWhenStepEnd": false
+  },
+  {
+    "ID": 150400105,
+    "GuideGroupID": 1504001,
+    "CompleteParams": [
+      15041051
+    ],
+    "timelimit": 2100,
+    "InputType": 1,
+    "SkillIcon": "Attack01",
+    "CommandIcon": "LK_Key_Mouse0",
+    "TopCommandDesc": 1863000305,
+    "waitUIGuide": false,
+    "stopUIGuideWhenStepEnd": false
+  },
+  {
+    "ID": 150400201,
+    "GuideGroupID": 1504002,
+    "CompleteParams": [
+      15042001,
+      5
+    ],
+    "AllowState": [
+      15041051,
+      1,
+      15041051,
+      2,
+      15041011,
+      3,
+      15042001,
+      2,
+      15042001,
+      3
+    ],
+    "LogicKey": 59,
+    "InputType": 3,
+    "HoldingTime": 1500,
+    "SkillIcon": "Attack01",
+    "CommandIcon": "LK_Key_Mouse0",
+    "BottomCommandDesc": 1863000223,
+    "TopCommandDesc": 1863000313,
+    "waitUIGuide": false,
+    "stopUIGuideWhenStepEnd": false
+  },
+  {
+    "ID": 150400401,
+    "GuideGroupID": 1504004,
+    "CompleteParams": [
+      15042002
+    ],
+    "DelayEndTime": 2000,
+    "AllowState": [
+      15042001,
+      5
+    ],
+    "InputType": 1,
+    "SkillIcon": "Strafe01",
+    "CommandIcon": "LK_Key_E",
+    "BottomCommandDesc": 1863000222,
+    "TopCommandDesc": 1863000321,
+    "waitUIGuide": false,
+    "stopUIGuideWhenStepEnd": false
+  },
+  {
+    "ID": 150400601,
+    "GuideGroupID": 1504006,
+    "CompleteParams": [
+      15044002
+    ],
+    "DelayEndTime": 2300,
+    "AllowState": [
+      15042002
+    ],
+    "timelimit": 8000,
+    "InputType": 3,
+    "HoldingTime": 200,
+    "SkillIcon": "Charge01",
+    "CommandIcon": "LK_Key_Mouse0",
+    "BottomCommandDesc": 1863000223,
+    "TopCommandDesc": 1863000327,
+    "waitUIGuide": false,
+    "stopUIGuideWhenStepEnd": false
+  },
+  {
+    "ID": 150400701,
+    "GuideGroupID": 1504007,
+    "CompleteParams": [
+      15042002
+    ],
+    "DelayEndTime": 2000,
+    "AllowState": [
+      15044002
+    ],
+    "InputType": 1,
+    "SkillIcon": "Strafe01",
+    "CommandIcon": "LK_Key_E",
+    "BottomCommandDesc": 1863000222,
+    "TopCommandDesc": 1863000321,
+    "waitUIGuide": false,
+    "stopUIGuideWhenStepEnd": false
+  },
+  {
+    "ID": 150400702,
+    "GuideGroupID": 1504007,
+    "CompleteParams": [
+      15044002
+    ],
+    "DelayEndTime": 2300,
+    "AllowState": [
+      15042002
+    ],
+    "timelimit": 8000,
+    "InputType": 3,
+    "SkillIcon": "Charge01",
+    "CommandIcon": "LK_Key_Mouse0",
+    "BottomCommandDesc": 1863000223,
+    "TopCommandDesc": 1863000327,
+    "waitUIGuide": false,
+    "stopUIGuideWhenStepEnd": false
+  },
+  {
+    "ID": 150400801,
+    "GuideGroupID": 1504008,
+    "CompleteParams": [
+      15043001
+    ],
+    "AllowState": [
+      15044002
+    ],
+    "InputType": 1,
+    "SkillIcon": "Ultimate01",
+    "CommandIcon": "LK_Key_Q",
+    "TopCommandDesc": 1863000334,
+    "waitUIGuide": false,
+    "stopUIGuideWhenStepEnd": false
+  }
+]

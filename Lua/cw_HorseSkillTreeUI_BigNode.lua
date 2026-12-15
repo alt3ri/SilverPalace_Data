@@ -1,0 +1,2 @@
+local cw_HorseSkillTreeUI_BigNode = _SP.MakeClass("Module/CommonSubModule/SubModule_HorseSkillTreeUI/ChildWidget/cw_HorseSkillTreeUI_SmallNode")
+return cw_HorseSkillTreeUI_BigNode

@@ -1,0 +1,57 @@
+[
+  {
+    "ID": 1,
+    "Scene": "/Game/Maps/WP/SP_OW_Main/Test.Test",
+    "Plat": "Win64",
+    "OnEnterMap": [
+      "r.CustomScreenPercentage 1080"
+    ],
+    "OnExitMap": [
+      "r.CustomScreenPercentage 1080"
+    ]
+  },
+  {
+    "ID": 2,
+    "Scene": "/Game/Maps/WC/Dungeon/Dun_HilbertHotel_P.Dun_HilbertHotel_P",
+    "Plat": "Android",
+    "OnEnterMap": [
+      "r.SDOC.RenderMode 0"
+    ],
+    "OnExitMap": [
+      "r.SDOC.RenderMode 2"
+    ]
+  },
+  {
+    "ID": 3,
+    "Scene": "/Game/Maps/WC/Dungeon/Dun_HilbertHotel_P.Dun_HilbertHotel_P",
+    "Plat": "IOS",
+    "OnEnterMap": [
+      "r.SDOC.RenderMode 0"
+    ],
+    "OnExitMap": [
+      "r.SDOC.RenderMode 2"
+    ]
+  },
+  {
+    "ID": 4,
+    "Scene": "/Game/Maps/WC/Dungeon/Dun_STATS_P.Dun_STATS_P",
+    "Plat": "Win64",
+    "OnEnterMap": [
+      "r.Shadow.Virtual.AlternateNaniteNonNanite 0"
+    ],
+    "OnExitMap": [
+      "r.Shadow.Virtual.AlternateNaniteNonNanite 2"
+    ]
+  },
+  {
+    "ID": 5,
+    "Scene": "/Game/Maps/WC/MindPalace/MindPalaceFinal_P.MindPalaceFinal_P",
+    "Plat": "Win64",
+    "OnEnterMap": [
+      "r.LumenScene.SurfaceCache.CardCaptureRefreshTexelClampMode 0"
+    ],
+    "OnExitMap": [
+      "r.LumenScene.SurfaceCache.CardCaptureRefreshTexelClampMode 1"
+    ]
+  }
+]

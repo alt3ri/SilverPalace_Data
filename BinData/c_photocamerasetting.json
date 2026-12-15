@@ -1,0 +1,131 @@
+[
+  {
+    "ID": 101,
+    "Name": 1011800028,
+    "PhotoSetting": 101,
+    "MinValue": "18",
+    "MaxValue": "200",
+    "DefaultValue": "18",
+    "Step": "1",
+    "ControlType": 1,
+    "BlockMode": [
+      5
+    ],
+    "NeedInit": "1"
+  },
+  {
+    "ID": 102,
+    "Name": 1011800029,
+    "PhotoSetting": 102,
+    "MinValue": "0",
+    "MaxValue": "1",
+    "DefaultValue": "0",
+    "ControlType": 2,
+    "NeedInit": "1"
+  },
+  {
+    "ID": 103,
+    "Name": 1011800030,
+    "PhotoSetting": 103,
+    "MinValue": "1.4",
+    "MaxValue": "16",
+    "DefaultValue": "4",
+    "Step": "0.1",
+    "ControlType": 1,
+    "Dependency": [
+      "102=1"
+    ],
+    "NeedInit": "1"
+  },
+  {
+    "ID": 104,
+    "Name": 1011800031,
+    "PhotoSetting": 104,
+    "MinValue": "50",
+    "MaxValue": "800",
+    "DefaultValue": "300",
+    "Step": "10",
+    "ControlType": 1,
+    "Dependency": [
+      "102=1"
+    ],
+    "NeedInit": "1"
+  },
+  {
+    "ID": 105,
+    "Name": 1011800032,
+    "PhotoSetting": 105,
+    "MinValue": "-180",
+    "MaxValue": "180",
+    "DefaultValue": "0",
+    "Step": "1",
+    "ControlType": 1,
+    "NeedInit": "1"
+  },
+  {
+    "ID": 106,
+    "Name": 1011800034,
+    "PhotoSetting": 106,
+    "MinValue": "0",
+    "MaxValue": "1",
+    "DefaultValue": "1",
+    "ControlType": 2,
+    "BlockMode": [
+      4,
+      5,
+      2,
+      3
+    ],
+    "NeedInit": "1"
+  },
+  {
+    "ID": 107,
+    "Name": 1011800035,
+    "PhotoSetting": 107,
+    "MinValue": "0",
+    "MaxValue": "1",
+    "DefaultValue": "0",
+    "ControlType": 2,
+    "NeedInit": "1"
+  },
+  {
+    "ID": 108,
+    "Name": 1011800036,
+    "PhotoSetting": 108,
+    "MinValue": "0",
+    "MaxValue": "1",
+    "DefaultValue": "0",
+    "ControlType": 2,
+    "BlockMode": [
+      5
+    ],
+    "NeedInit": "0"
+  },
+  {
+    "ID": 109,
+    "Name": 1011800037,
+    "PhotoSetting": 109,
+    "MinValue": "0",
+    "MaxValue": "1",
+    "DefaultValue": "0",
+    "ControlType": 2,
+    "BlockMode": [
+      2
+    ],
+    "NeedInit": "0"
+  },
+  {
+    "ID": 110,
+    "Name": 1011800038,
+    "PhotoSetting": 110,
+    "MinValue": "0",
+    "MaxValue": "1",
+    "DefaultValue": "0",
+    "ControlType": 2,
+    "BlockMode": [
+      4,
+      2
+    ],
+    "NeedInit": "0"
+  }
+]

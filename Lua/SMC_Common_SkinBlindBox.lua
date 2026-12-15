@@ -1,0 +1,10 @@
+local SMC_Common_SkinBlindBox = {}
+SMC_Common_SkinBlindBox.BlindBoxDataClass = _SP.MakeClass("Module/CommonSubModule/SubModule_SkinBlindBox/ModuleSystem/Data/lt_CSM_SSB_BlindBoxData")
+local EnmTextCode = _SP.MsgEnum.EnmTextCode
+SMC_Common_SkinBlindBox.DataNotReadyErrorCode = EnmTextCode.ENM_TEXT_BLINDBOX_ACTIVITY_NOT_FOUND
+SMC_Common_SkinBlindBox.PoolFinishedErrorCode = EnmTextCode.ENM_TEXT_BLINDBOX_POOL_EMPTY
+SMC_Common_SkinBlindBox.CoinNotEnoughErrorCode = EnmTextCode.ENM_TEXT_BLINDBOX_COIN_NOT_ENOUGH
+SMC_Common_SkinBlindBox.ExchangeNotNeededErrorCode = EnmTextCode.ENM_TEXT_BLINDBOX_EXCHANGE_OVER_LIMIT
+SMC_Common_SkinBlindBox.ExchangeConfigInvalidErrorCode = EnmTextCode.ENM_TEXT_BLINDBOX_CONFIG_INVALID
+SMC_Common_SkinBlindBox.ExchangeSourceNotEnoughErrorCode = EnmTextCode.ENM_TEXT_MONEY_NOT_ENOUGH
+return SMC_Common_SkinBlindBox

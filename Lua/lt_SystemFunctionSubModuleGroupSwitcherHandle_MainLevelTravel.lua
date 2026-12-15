@@ -1,0 +1,6 @@
+local lt_SystemFunctionSubModuleGroupSwitcherHandle_MainLevelTravel = _SP.MakeClass("Module/CommonSubModule/SubModule_SystemFunctionController/SubModuleGroupSwitcher/lt_SystemFunctionSubModuleGroupSwitcherHandle_Base")
+
+function lt_SystemFunctionSubModuleGroupSwitcherHandle_MainLevelTravel:Initialize()
+end
+
+return lt_SystemFunctionSubModuleGroupSwitcherHandle_MainLevelTravel

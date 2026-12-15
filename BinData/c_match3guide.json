@@ -1,0 +1,614 @@
+[
+  {
+    "ID": 1300001,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Combos/BirdBird",
+    "Title": "魔力鸟＋魔力鸟",
+    "Description": "全盘一次有效攻击，仍遵守项目V1的覆盖保护、分层和免疫；不能将一条全屏动画当作多次重复伤害。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300002,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Combos/BirdBomb",
+    "Title": "魔力鸟＋炸弹",
+    "Description": "将该颜色的合法普通动物转成炸弹并触发；来源转换、后续爆炸与掉落保留完整因果，不凭最终盘面猜效果。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300003,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Combos/BirdLine",
+    "Title": "魔力鸟＋直线",
+    "Description": "将该颜色的合法普通动物转成直线并依序触发，锁内动物、已有特效和禁止转换的格不会被强制转换。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300004,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Combos/BombBomb",
+    "Title": "炸弹＋炸弹",
+    "Description": "以真实组合中心发动5×5攻击，边缘和空洞按真实棋盘裁定；范围重叠不让同一攻击重复削层。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300005,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Combos/LineBomb",
+    "Title": "直线＋炸弹",
+    "Description": "联合攻击中心附近三行和三列，真实范围由能力记录决定；装饰尺寸和动画命中时刻不重新执行伤害。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300006,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Combos/LineLine",
+    "Title": "直线＋直线",
+    "Description": "两个直线特效交换后联合命中一行和一列；每个真实攻击遵守自身分层、免疫和传播阻挡。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300007,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/Animal",
+    "Title": "六色动物",
+    "Description": "相邻交换形成三连即可清除。四连生成直线，直线五连生成魔力鸟，L/T交叉生成炸弹。蓝、绿、棕、紫、红、黄是六种匹配颜色。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300008,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/Balloon",
+    "Title": "气球",
+    "Description": "参与同色匹配，直接有效清除可增加五步，奖励阶段不加步。有效普通交换推进期限；到期只退出，不冒充消除、收集或得分。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300009,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/BigEyeMonster",
+    "Title": "大眼仔",
+    "Description": "有色且可移动，本格匹配或有效攻击蓄积，旁消无效。充满后将合法同色普通动物转成配置方向的直线并触发；每命令每来源最多释放一次。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300010,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/Body",
+    "Title": "多格实体部件",
+    "Description": "内部归属节点，不是独立可收集障碍。受击、救援和目标由真实头部及对应规则管理，不能将每个部件重复计为一个目标。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300011,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/BrownCuteBall",
+    "Title": "褐毛球",
+    "Description": "旁消无效；特效或道具使它就绪。稳定后原格变为灰毛球，并在合法邻格最多增加一个；不能穿透覆盖保护内部动物。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300012,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/Cage",
+    "Title": "牢笼",
+    "Description": "锁住内部动物的交换和掉落，但动物仍可参与匹配。自身匹配可同时破笼并清动物；外部攻击优先破笼，不穿透。旁消无效。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300013,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/Coin",
+    "Title": "银币",
+    "Description": "可交换、可掉落，不参与匹配。旁消或直接攻击收集。银币会截断动物直线传播；横纵火箭不使用这条截断规则。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300014,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/Cupboard",
+    "Title": "饼干盒",
+    "Description": "固定2×2，所有部件共享命中和剩余饼干。同一攻击每盒只结算一次；开盖是否同时收集由关卡策略决定，最后一份才整块移除。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300015,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/CustomProducer",
+    "Title": "蜗牛专属生产口",
+    "Description": "按有效普通交换间隔补充最多一个待投额度。入口空、存量和总量限制均满足后才出生；普通掉落可以堵门，道具和奖励不推进间隔。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300016,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/DigCloud",
+    "Title": "掘地云",
+    "Description": "固定的最多三层云块，旁消或直接攻击削层。与宝石云使用独立目标；本节点不包含掘地模式的滚屏控制。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300017,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/GemCloud",
+    "Title": "宝石云",
+    "Description": "固定的最多三层障碍，旁消或直接攻击逐层削去。清完整块才累计一个宝石云目标；削层不冒充宝石收集。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300018,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/Gift",
+    "Title": "礼物",
+    "Description": "有效匹配或本格攻击获得配置的局内道具；旁消无效。道具奖励和随机状态属于同一次命令事务，失败会一起回滚。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300019,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/GlowFlower",
+    "Title": "荧光花",
+    "Description": "固定节点。旁消或有效攻击完成蓄积后，在稳定期移除并命中配置数量的合法目标；没有合法目标仍退出，不伪造伤害。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300020,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/GreyCuteBall",
+    "Title": "灰毛球",
+    "Description": "覆盖动物并阻止匹配与交换，但会随动物掉落。有效普通交换回合末最多跳到一个合法邻格；出生当命令不再跳动。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300021,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/Honey",
+    "Title": "蜂蜜",
+    "Description": "覆盖并锁住动物交换和掉落，但允许匹配。旁消或普通外攻先清覆盖；自身匹配及项目V1双鸟可继续清内部。后续独立攻击可再命中，同攻击重复范围不能穿透。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300022,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/HoneyBottle",
+    "Title": "蜂蜜罐",
+    "Description": "受击就绪后在稳定期向合法格散布蜂蜜。目标不足时只按配置给予目标信用，不虚构生成节点或额外分数。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300023,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/Ice",
+    "Title": "冰层",
+    "Description": "位于棋子下方，最多三层。本格有效消除或攻击削去一层；旁边消除无效。冰层目标按实际削去的层数累计。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300024,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/Icicle",
+    "Title": "冰柱边缘",
+    "Description": "位于相邻格之间，最多五层。端点本格匹配或攻击削层，旁消无效。存活时阻交换、掉落和动物直线；火箭可贯穿。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300025,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/MagicStone",
+    "Title": "魔法石",
+    "Description": "固定且不可清除。前两次有效命中蓄积，之后按配置方向释放攻击；项目V1限制同命令每石最多三次，下一命令重置。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300026,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/Mimosa",
+    "Title": "含羞草",
+    "Description": "固定头部，方向由关卡明确配置。有效普通交换末尾最多生长两节藤蔓；当命令受击后不生长。项目V1不把头部当作可清除目标。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300027,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/MimosaVine",
+    "Title": "含羞草藤蔓",
+    "Description": "真实覆盖物，锁住宿主交换和掉落。匹配截去命中节及其尾部；特效、道具或头部有效受击收回全蔓，外部攻击保护内部动物。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300028,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/Missile",
+    "Title": "花团／冰封导弹",
+    "Description": "可交换、可掉落，不参与匹配。旁消或攻击蓄满后，稳定期移除并攻击配置数量的合法目标；项目V1按稳定行列顺序选点。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300029,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/MusicBox",
+    "Title": "八音盒",
+    "Description": "盒体与纸带拥有真实路线身份。旁消或直接攻击每次从尾端收回一节；独立后续攻击继续。只有最后盒体退出才统计一个整盒目标。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300030,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/Octopus",
+    "Title": "章鱼",
+    "Description": "固定且普通攻击免疫。未冻结时作为毒液源，与现有毒液共同受全盘每回合最多蔓延一格的限制；当前不增加冻结技能来源。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300031,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/Pod",
+    "Title": "豆荚",
+    "Description": "可交换、可掉落，不参与匹配且不能被攻击清除。将它送进兼容的收集口才会计入出口收集目标。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300032,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/Roost",
+    "Title": "鸡窝",
+    "Description": "固定且不能直接收集。有效旁消或攻击蓄积，充满后在稳定期将合法普通动物染成黄色，再恢复耐久；不足目标时减少产出。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300033,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/SeaBear",
+    "Title": "海洋熊",
+    "Description": "隐藏在3×3冰层下，不占用动物格。整个占地区域冰层清空后在稳定期救出；只统计头部，不重复收集内部部件。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300034,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/SeaPenguin",
+    "Title": "海洋企鹅",
+    "Description": "隐藏在两格冰层下，横竖形态由关卡明确配置。完整占地的冰层清空后救出，不能通过直接攻击删除身体来冒充救援。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300035,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/SeaSeal",
+    "Title": "海洋海豹",
+    "Description": "隐藏在六格冰层下，横竖形态由关卡配置。全部占地冰层清空后原子救出；身体部件不重复累计目标。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300036,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/SingleTurnTile",
+    "Title": "翻转地块",
+    "Description": "固定覆盖物。露出时允许入格和攻击透传，闭合时保护本格。有效普通交换推进期限并到期翻面；道具和奖励不推进。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300037,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/Snail",
+    "Title": "蜗牛",
+    "Description": "沿专属路线逐格移动并消耗本路线的亮光，必要时与可移动动物互换。锁定、障碍和边阻挡可堵路；到显式收集终点才收集。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300038,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/SnailPath",
+    "Title": "蜗牛路径",
+    "Description": "真实动物在路线格清除时点亮所属路线。共享格分别点亮各条路线，但不能让多只蜗牛占同一内容格；移动只消费自身路线亮光。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300039,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/Snow",
+    "Title": "雪块",
+    "Description": "固定障碍，最多五层。旁边消除或直接攻击每次削去一层；独立后续攻击可继续削层。整块清完才收集一个雪块目标。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300040,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/SnowMonster",
+    "Title": "雪怪",
+    "Description": "固定2×2，四个冰锥独立受击。单只全部破冰后最多释放四次2×3区域攻击；同批多只就绪联合一次全盘，按项目V1合法目标策略执行。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300041,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/SpecialBox",
+    "Title": "特效宝箱",
+    "Description": "耐久清空后保持就绪，稳定期按已配置的权重原格生产。就绪时不可移动；真实出生节点再参与后续消除和表现。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300042,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/SugarJar",
+    "Title": "糖果罐",
+    "Description": "可交换、可掉落，最多三层；不参与动物匹配，也不随洗牌移动。旁消或直接攻击清完整罐后累计收集。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300043,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/SunFlask",
+    "Title": "阳光瓶",
+    "Description": "最多三层，旁消或攻击削层，最后一层清除后原位释放一次3×3攻击。是否允许交换和掉落由关卡显式配置，不由外观决定。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300044,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/SuperBlocker",
+    "Title": "无敌障碍",
+    "Description": "固定占格，不能匹配、交换或掉落。当前项目V1的普通特效和道具不能清除它；免疫攻击不会产生假减层或目标进度。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300045,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Entities/Venom",
+    "Title": "毒液",
+    "Description": "旁消或直接攻击可以清除。一次有效普通交换中没有清除毒液时，全盘最多蔓延一格；无合法位置则跳过。道具不推进蔓延回合。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300046,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Items/ForceSwap",
+    "Title": "强制交换",
+    "Description": "零步数交换相邻合法可移动动物，不要求产生匹配；仍遵守锁定、边阻挡等移动资格。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300047,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Items/Hammer",
+    "Title": "锤子",
+    "Description": "零步数命中目标格。覆盖或占格障碍优先，否则消除动物；正常处理冰层及实体免疫。失败不扣库存。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300048,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Items/RocketH",
+    "Title": "横向火箭",
+    "Description": "零步数对整行逐格有效攻击，不使用动物直线的银币截断规则；仍遵守分层命中和实体免疫。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300049,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Items/RocketV",
+    "Title": "纵向火箭",
+    "Description": "零步数对整列逐格有效攻击，不使用动物直线的银币截断规则；不会因为关闭列消除特效而取消真实攻击。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300050,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Items/Shuffle",
+    "Title": "洗牌",
+    "Description": "零步数重排合法可移动动物，保留颜色、特效和数量；固定障碍、豆荚和锁内动物不移动。成功提交后才扣库存。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300051,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Items/Wand",
+    "Title": "定向魔法棒",
+    "Description": "将合法普通动物变为直线，不立即触发。点击默认横向，拖动可指定纵向；既有特效、锁定和投放限制仍由规则校验。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300052,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Mechanisms/AttackRestriction",
+    "Title": "禁线攻击标记",
+    "Description": "保护本格各层不受动物直线及其旁消攻击，不截断扫线。双直线、直线炸弹及鸟线转换出的真实直线同属此类；炸弹、火箭、普通匹配不受影响。这是显式项目V1，不自动映射官方Firecracker。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300053,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Mechanisms/Collector",
+    "Title": "收集口",
+    "Description": "仅接收关卡明确允许的类型。豆荚或蜗牛等必须实际进入兼容出口，不能用攻击删除代替收集。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300054,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Mechanisms/DigWindow",
+    "Title": "挖地推进视窗",
+    "Description": "项目WindowGatesV1按显式原始实体门槛推进。仅当前九行可玩；未揭示和退场行不匹配、受击、掉落或反应。云层、云块、宝石和深度分别统计。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300055,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Mechanisms/MusicBox",
+    "Title": "八音盒路线",
+    "Description": "维护盒体与纸带的有序归属，按声明顺序从尾收向头；闭环声明不代表载荷轮转，不能当作传送带使用。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300056,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Mechanisms/Portal",
+    "Title": "传送门",
+    "Description": "按关卡显式配对连接掉落入口和出口。沿实际掉落图移动，不修改匹配范围；非法连接会拒绝加载。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300057,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Mechanisms/Producer",
+    "Title": "生成口",
+    "Description": "按显式队列和生产资格补充实体。颜色、库存和累计投放限制来自配置；未知生产规则不会被静默忽略。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300058,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Mechanisms/Rope",
+    "Title": "绳边",
+    "Description": "固定边机制，阻止跨边交换和掉落，不阻止两侧动物组成匹配，也不是占格可清除障碍。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300059,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Mechanisms/SeaFlag",
+    "Title": "海洋初始化标记",
+    "Description": "开局按显式数量和允许形态安放海洋生物；不是一个标记生成一只，也不是可攻击目标。正式救援仍以实际冰层和完整占地为准。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300060,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Mechanisms/SharedProduction",
+    "Title": "共享生产",
+    "Description": "多个生成口共享实际出生总量、存量和整步预算。成功普通交换推进门槛；道具不推进。有限前缀耗尽后才转共享规则，受限则普通补棋。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300061,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Mechanisms/SnailPath",
+    "Title": "蜗牛路线",
+    "Description": "维护独立亮光、队列与终点，按稳定路线和实体顺序处理争用，不超车或覆盖其他内容物。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300062,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Mechanisms/SpawnLimit",
+    "Title": "生产限制",
+    "Description": "存量上限和累计投放上限分别校验；达到限制时暂停对应生产，不悄悄替换为另一种实体或绕过计数。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300063,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Mechanisms/ThrowRestriction",
+    "Title": "投放标记",
+    "Description": "禁特/禁染分别禁止特殊转换和鸡窝染色；缓鸡/缓毒仅降低对应投放优先级，普通候选不足时仍可回退。标记固定在格，不改变匹配、攻击或掉落资格，关闭标识不改变规则。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300064,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Mechanisms/Transmission",
+    "Title": "传送带",
+    "Description": "有效普通交换后的稳定期前进一格。闭环原子轮转，开放线路遵守终点占用；固定层不随意搬动，道具和奖励不推进。",
+    "bAutoIntroduce": "true"
+  },
+  {
+    "ID": 1300065,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Specials/Bird",
+    "Title": "魔力鸟",
+    "Description": "与有色动物交换直接清该色；与直线或炸弹组合将合法同色动物转换并触发；双鸟全盘攻击。受击时选择数量最多的颜色，平局按颜色编号。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300066,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Specials/Bomb",
+    "Title": "炸弹",
+    "Description": "单个炸弹攻击3×3，双炸弹组合攻击5×5；同一攻击对同一障碍最多扣一层。改变视觉外扩不会扩大真实攻击范围。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300067,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Specials/LineH",
+    "Title": "横向直线",
+    "Description": "激活后沿真实横向传播路径攻击。可以跨空洞，但银币和有效边阻挡会截断；显示长度来自真实路径，不从特效外观推算伤害。",
+    "bAutoIntroduce": "false"
+  },
+  {
+    "ID": 1300068,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "FeatureId": "Specials/LineV",
+    "Title": "纵向直线",
+    "Description": "激活后沿真实纵向传播路径攻击。可以跨空洞，遵守银币和有效边截断；与其他特效交换可形成独立组合。",
+    "bAutoIntroduce": "false"
+  }
+]

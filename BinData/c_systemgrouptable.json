@@ -1,0 +1,4577 @@
+[
+  {
+    "ID": 1,
+    "SystemFunctionGroup": "MainHUD_BigWorld",
+    "SystemFunctionGroupCategory": 1,
+    "SystemFunctionTypeList": [
+      "UIController"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "UIController"
+    ],
+    "SwitchID": 1,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 2,
+    "SystemFunctionGroup": "MainHUD_MainMenu",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "MainMenu"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "MainMenu"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 2,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 3,
+    "SystemFunctionGroup": "MainHUD_CharacterShow",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "CharacterShow"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "CharacterShow"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 3,
+    "TransitionStyleID": 2,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": true
+  },
+  {
+    "ID": 4,
+    "SystemFunctionGroup": "MainHUD_BagShow",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "BagShow"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "BagShow"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 2,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 5,
+    "SystemFunctionGroup": "MainMenu_TeamShow",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "TeamShow"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "TeamShow"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 3,
+    "TransitionStyleID": 2,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 6,
+    "SystemFunctionGroup": "DetectiveGuide",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "DetectiveGuide",
+      "DailyActivity",
+      "GameStageUI",
+      "DungeonEntry",
+      "WantedPosterDailyActivity",
+      "DetectiveGuide_Abyss",
+      "DetectiveGuide_CharacterTutorial"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "DetectiveGuide"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 7,
+    "SystemFunctionGroup": "GachaUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "GachaUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "GachaUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 8,
+    "SystemFunctionGroup": "GachaResult",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "GachaResult"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "GachaResult"
+    ],
+    "SwitchID": 3,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "GachaUI"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 9,
+    "SystemFunctionGroup": "TaskPanel",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "TaskPanel"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "TaskPanel"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 10,
+    "SystemFunctionGroup": "SilverCreatureUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "SilverCreatureUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "SilverCreatureUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 11,
+    "SystemFunctionGroup": "BigMapPanel",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "BigMapPanel"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "BigMapPanel"
+    ],
+    "SwitchID": 16,
+    "SwitchParamID": 2,
+    "TransitionStyleID": 2,
+    "bNeedBlur": true,
+    "Irreversible": true,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 12,
+    "SystemFunctionGroup": "StoreUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "StoreUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "StoreUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 13,
+    "SystemFunctionGroup": "MailUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "MailUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "MailUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": true,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 14,
+    "SystemFunctionGroup": "Announcement",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "Announcement"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "Announcement"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 15,
+    "SystemFunctionGroup": "GameSettingUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "GameSettingUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "GameSettingUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 16,
+    "SystemFunctionGroup": "ActivityMainEntry",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "ActivityMain",
+      "SignInActivityUI",
+      "CommonActivityUI",
+      "ActivityExposure",
+      "ActivityTaskUI",
+      "ActivityLevelUI",
+      "ActivityCharacterTrialUI",
+      "ActivityAbyssGlimpseUI",
+      "MultiRewardActivityUI",
+      "Activity_SkinBlindBoxUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ActivityMain"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 17,
+    "SystemFunctionGroup": "RouletteUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "RouletteUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "RouletteUI"
+    ],
+    "SwitchID": 3,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "MainHUD_BigWorld",
+      "MainHUD_Story",
+      "MainHUD_WantedPoster",
+      "MainHUD_RomanticDate",
+      "MainHUD_HomeDecoration",
+      "MainHUD_StoryStealth"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 18,
+    "SystemFunctionGroup": "CommonDialog",
+    "SystemFunctionGroupCategory": 4,
+    "SystemFunctionTypeList": [
+      "CommonDialog"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "CommonDialog"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 19,
+    "SystemFunctionGroup": "PopupReviveTips",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "PopupReviveTips"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "PopupReviveTips"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "DependentGroups": [
+      "MainHUD_BigWorld"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 20,
+    "SystemFunctionGroup": "CommonStamina",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "CommonStamina"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "CommonStamina"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "DependentGroups": [
+      "DungeonsSettlementUI",
+      "DungeonsLvSelectUI",
+      "BigMapPanel",
+      "MainHUD_WantedPoster",
+      "ZombieWaveReadyUI",
+      "MainHUD_BagShow",
+      "DetectiveGuide",
+      "DungeonsRewardConfirmUI",
+      "WantedPosterRedeemRewardUI",
+      "IntelCenterUI",
+      "GameplayEntryUI",
+      "GinkgoCafe",
+      "BalatroEntranceUI",
+      "RedeemRewardUI",
+      "IntelSettlementUI",
+      "DeathUI"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 21,
+    "SystemFunctionGroup": "CommonPropsTips",
+    "SystemFunctionGroupCategory": 4,
+    "SystemFunctionTypeList": [
+      "CommonPropsTips"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "CommonPropsTips"
+    ],
+    "SwitchID": 6,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "WantedPosterRandomReward"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 22,
+    "SystemFunctionGroup": "ObtainItemsPopup",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "ObtainItems"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ObtainItems"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "DependentGroups": [
+      "MainHUD_BigWorld",
+      "MainHUD_BagShow",
+      "GachaUI",
+      "StoreUI",
+      "MailUI",
+      "BuffShopUI",
+      "SpecialShopUI",
+      "CommonShopUI",
+      "MonthCardReward",
+      "SignInActivityUI",
+      "ActivityMainEntry",
+      "DetectiveGuide",
+      "RegionalExplorationDetail",
+      "BigMapPanel",
+      "WantedPosterSettlement",
+      "MainHUD_CharacterShow",
+      "MainHUD_WantedPoster",
+      "WantedPosterAdventureUI",
+      "ItemComposeUI",
+      "CoreCollectionSubmitUI",
+      "DecomposeUI",
+      "AchievementMainUI",
+      "AchievementListUI",
+      "AbyssEntrance",
+      "RealtyShopUI",
+      "AffinityMainUI",
+      "AffinityGiftUI",
+      "GachaResult",
+      "WantedPosterEntranceUI",
+      "WantedPosterFail",
+      "LetterUI",
+      "ConfirmAndPauseUI",
+      "MainHUD_CharacterTutorial",
+      "MainHUD_Dungeon",
+      "ClueBoard",
+      "MainHUD_RomanticDate",
+      "IntelCenterUI",
+      "BigMonthCardUI",
+      "BeginnerGameStage",
+      "DeathUI",
+      "DungeonsRewardConfirmUI",
+      "VehicleUI",
+      "LevelRewardUI",
+      "GinkgoCafe",
+      "HomesteadHandbookUI",
+      "HomesteadButlerSkillRewardGainUI",
+      "MainHUD_HomeDecoration",
+      "FollowRewardUI",
+      "MainHUD_CombatTutorial",
+      "WantedPosterRedeemRewardUI"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 23,
+    "SystemFunctionGroup": "ObtainRareItemsPopup",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "ObtainRareItems"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ObtainRareItems"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "DependentGroups": [
+      "MainHUD_BigWorld",
+      "MainHUD_BagShow",
+      "GachaUI",
+      "StoreUI",
+      "MailUI",
+      "BuffShopUI",
+      "SpecialShopUI",
+      "CommonShopUI",
+      "MonthCardReward",
+      "SignInActivityUI",
+      "ActivityMainEntry",
+      "DetectiveGuide",
+      "RegionalExplorationDetail",
+      "BigMapPanel",
+      "WantedPosterSettlement",
+      "MainHUD_CharacterShow",
+      "MainHUD_WantedPoster",
+      "WantedPosterAdventureUI",
+      "ItemComposeUI",
+      "CoreCollectionSubmitUI",
+      "DecomposeUI",
+      "AchievementMainUI",
+      "AchievementListUI",
+      "AbyssEntrance",
+      "RealtyShopUI",
+      "AffinityMainUI",
+      "AffinityGiftUI",
+      "GachaResult",
+      "LetterUI",
+      "MainHUD_RomanticDate",
+      "BeginnerGameStage",
+      "VehicleUI",
+      "HomesteadHandbookUI",
+      "HomesteadButlerSkillRewardGainUI",
+      "MainHUD_HomeDecoration",
+      "MainHUD_MainMenu"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 24,
+    "SystemFunctionGroup": "ShopBuySequence",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "ShopBuySequence"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ShopBuySequence"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 2,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 25,
+    "SystemFunctionGroup": "OutsideShopUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "OutsideShopUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "OutsideShopUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 26,
+    "SystemFunctionGroup": "BuffShopUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "BuffShopUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "BuffShopUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": true,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 27,
+    "SystemFunctionGroup": "SpecialShopUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "SpecialShopUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "SpecialShopUI"
+    ],
+    "SwitchID": 4,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": true,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 28,
+    "SystemFunctionGroup": "CommonShopUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "CommonShopUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "CommonShopUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": true,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 29,
+    "SystemFunctionGroup": "NextDayCharacter",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "NextDayCharacter"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "NextDayCharacter"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 30,
+    "SystemFunctionGroup": "GemUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "GemUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "GemUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 31,
+    "SystemFunctionGroup": "CaseBoard",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "CaseBoard"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "CaseBoard"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 32,
+    "SystemFunctionGroup": "DungeonsRewardDetailsUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "DungeonsRewardDetailsUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "DungeonsRewardDetailsUI"
+    ],
+    "SwitchID": 7,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "DetectiveGuide"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 33,
+    "SystemFunctionGroup": "DungeonsLvSelectUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "DungeonsLvSelectUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "DungeonsLvSelectUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 34,
+    "SystemFunctionGroup": "DungeonsFightUI",
+    "SystemFunctionGroupCategory": 4,
+    "SystemFunctionTypeList": [
+      "DungeonsFightUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "DungeonsFightUI"
+    ],
+    "SwitchID": 7,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 35,
+    "SystemFunctionGroup": "DungeonsSettlementUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "DungeonsSettlementUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "DungeonsSettlementUI"
+    ],
+    "SwitchID": 8,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 36,
+    "SystemFunctionGroup": "HouseUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "HouseUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "HouseUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 37,
+    "SystemFunctionGroup": "GuideTipsUI",
+    "SystemFunctionGroupCategory": 4,
+    "SystemFunctionTypeList": [
+      "GuideTipsUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "GuideTipsUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 38,
+    "SystemFunctionGroup": "MonthCardReward",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "MonthCardReward"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "MonthCardReward"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 39,
+    "SystemFunctionGroup": "MonthCardRules",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "MonthCardRules"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "MonthCardRules"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 40,
+    "SystemFunctionGroup": "MidUpPopTask",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "MidUpPopTask"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "MidUpPopTask"
+    ],
+    "SwitchID": 3,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "MainHUD_BigWorld"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 41,
+    "SystemFunctionGroup": "WantedPosterFullScreenNotice",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "WantedPosterFullScreenNotice"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterFullScreenNotice"
+    ],
+    "SwitchID": 12,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "MainHUD_WantedPoster"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 42,
+    "SystemFunctionGroup": "ScenarioMutex",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "ScenarioMutex"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ScenarioMutex"
+    ],
+    "SwitchID": 7,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 43,
+    "SystemFunctionGroup": "ScenarioFloating",
+    "SystemFunctionGroupCategory": 4,
+    "SystemFunctionTypeList": [
+      "ScenarioFloating"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ScenarioFloating"
+    ],
+    "SwitchID": 7,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 44,
+    "SystemFunctionGroup": "SignInActivityUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "SignInActivityUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "SignInActivityUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 45,
+    "SystemFunctionGroup": "RegionalExplorationTotal",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "RegionalExplorationTotal"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "RegionalExplorationTotal"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 46,
+    "SystemFunctionGroup": "RegionalExplorationDetail",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "RegionalExplorationDetail"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "RegionalExplorationDetail"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 47,
+    "SystemFunctionGroup": "TaskPopup",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "TaskPopup"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "TaskPopup"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 48,
+    "SystemFunctionGroup": "ZombieWaveReadyUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "ZombieWaveReadyUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ZombieWaveReadyUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 49,
+    "SystemFunctionGroup": "ZombieWaveFightUI",
+    "SystemFunctionGroupCategory": 4,
+    "SystemFunctionTypeList": [
+      "ZombieWaveFightUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ZombieWaveFightUI"
+    ],
+    "SwitchID": 7,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 50,
+    "SystemFunctionGroup": "ZombieWaveSettlementUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "ZombieWaveSettlementUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ZombieWaveSettlementUI"
+    ],
+    "SwitchID": 8,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 51,
+    "SystemFunctionGroup": "WantedPosterEnterUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "WantedPosterEnterUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterEnterUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 52,
+    "SystemFunctionGroup": "MainHUD_WantedPoster",
+    "SystemFunctionGroupCategory": 1,
+    "SystemFunctionTypeList": [
+      "UIController"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "UIController"
+    ],
+    "SwitchID": 1,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 53,
+    "SystemFunctionGroup": "WantedPosterRedeemRewardUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "WantedPosterRedeemRewardUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterRedeemRewardUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 54,
+    "SystemFunctionGroup": "WantedPosterRandomReward",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "WantedPosterRandomReward"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterRandomReward"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 55,
+    "SystemFunctionGroup": "WantedPosterSettlement",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "WantedPosterSettlement"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterSettlement"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "DependentGroups": [
+      "WantedPosterPause",
+      "WantedPosterFail",
+      "WantedPosterEntranceUI",
+      "MainHUD_WantedPoster",
+      "WantedPosterSecondComfirm",
+      "WantedPosterFail",
+      "ConfirmAndPauseUI"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 56,
+    "SystemFunctionGroup": "WantedPosterPause",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "WantedPosterPause"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterPause"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 57,
+    "SystemFunctionGroup": "WantedPosterMapUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "WantedPosterMapUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterMapUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 58,
+    "SystemFunctionGroup": "WantedPosterFail",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "WantedPosterFail"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterFail"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 59,
+    "SystemFunctionGroup": "WantedPosterSecondComfirm",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "WantedPosterSecondComfirm"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterSecondComfirm"
+    ],
+    "SwitchID": 6,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "WantedPosterPause",
+      "WantedPosterFail",
+      "WantedPosterEntranceUI",
+      "WantedPosterSettlement",
+      "ConfirmAndPauseUI",
+      "DeathUI"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 60,
+    "SystemFunctionGroup": "WantedPosterRewardTip",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "WantedPosterRewardTip"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterRewardTip"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "DependentGroups": [
+      "MainHUD_WantedPoster",
+      "WantedPosterAdventureUI",
+      "WantedPosterBlessingShopUI",
+      "WantedPosterBionicsShopUI",
+      "WantedPosterRelicShopUI",
+      "WantedPosterGemShopUI"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 61,
+    "SystemFunctionGroup": "WantedPosterDetailDesc",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "WantedPosterDetailDesc"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterDetailDesc"
+    ],
+    "SwitchID": 6,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "MainHUD_WantedPoster",
+      "WantedPosterEnterUI",
+      "WantedPosterBlessingShopUI",
+      "WantedPosterPause",
+      "WantedPosterFail",
+      "WantedPosterEntranceUI",
+      "ConfirmAndPauseUI",
+      "WantedPosterGemChoiceUI",
+      "WantedPosterBackground",
+      "WantedPoster_TalentUI"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 62,
+    "SystemFunctionGroup": "WantedPoster_ViewBuildEntry",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "WantedPosterViewBuild",
+      "WantedPosterViewBlessingBuild",
+      "WantedPosterViewCreatureBuild",
+      "WantedPosterViewBuildRelic"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterViewBuild"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 63,
+    "SystemFunctionGroup": "WantedPosterAdventureUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "WantedPosterAdventureUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterAdventureUI"
+    ],
+    "SwitchID": 12,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 64,
+    "SystemFunctionGroup": "WantedPosterBlessingShopUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "WantedPosterBlessingShopUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterBlessingShopUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 65,
+    "SystemFunctionGroup": "WantedPosterBionicsShopUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "WantedPosterBionicsShopUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterBionicsShopUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 66,
+    "SystemFunctionGroup": "WantedPosterRelicShopUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "WantedPosterRelicShopUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterRelicShopUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 67,
+    "SystemFunctionGroup": "WantedPosterReviveUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "WantedPosterReviveUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterReviveUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 68,
+    "SystemFunctionGroup": "BondLevelTip",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "BondLevelTip"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "BondLevelTip"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 69,
+    "SystemFunctionGroup": "CaseInspect",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "CaseInspect"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "CaseInspect"
+    ],
+    "SwitchID": 7,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 70,
+    "SystemFunctionGroup": "SneakFail",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "SneakFail"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "SneakFail"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 71,
+    "SystemFunctionGroup": "GraphicHandBook",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "GraphicHandBook"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "GraphicHandBook"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 72,
+    "SystemFunctionGroup": "ElementAbnormalShow",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "ElementAbnormal"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ElementAbnormal"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 73,
+    "SystemFunctionGroup": "RealEstate",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "RealEstate"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "RealEstate"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 74,
+    "SystemFunctionGroup": "GetAwayFromStuck",
+    "SystemFunctionGroupCategory": 4,
+    "SystemFunctionTypeList": [
+      "GetAwayFromStuck"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "GetAwayFromStuck"
+    ],
+    "SwitchID": 7,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 75,
+    "SystemFunctionGroup": "AnnotationPopup",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "AnnotationPopup"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "AnnotationPopup"
+    ],
+    "SwitchID": 6,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "ElementAbnormal",
+      "WantedPosterRandomReward",
+      "WantedPosterBionicsShopUI",
+      "WantedPosterGemChoiceUI",
+      "WantedPosterGemShopUI",
+      "WantedPosterEntranceUI",
+      "HilbertActivatorBagUI",
+      "ConfirmAndPauseUI",
+      "WantedPosterBackground",
+      "Balatro",
+      "BalatroEntranceUI"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 76,
+    "SystemFunctionGroup": "WantedPosterBattlePassUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "WantedPosterBattlePassUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterBattlePassUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 77,
+    "SystemFunctionGroup": "CharacterAcquisitionUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "CharacterAcquisitionUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "CharacterAcquisitionUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "DependentGroups": [
+      "ActivityMainEntry",
+      "GachaUI",
+      "MailUI",
+      "MainHUD_BigWorld",
+      "CommonShopUI",
+      "SignInActivityUI",
+      "MainHUD_RomanticDate"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 78,
+    "SystemFunctionGroup": "HouseSequence",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "HouseSequence"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "HouseSequence"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 2,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 79,
+    "SystemFunctionGroup": "ClueBoard",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "ClueBoard"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ClueBoard"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 80,
+    "SystemFunctionGroup": "ExitDialog",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "ExitDialog"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ExitDialog"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 81,
+    "SystemFunctionGroup": "GameTimeControlUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "GameTimeControlUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "GameTimeControlUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 2,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 82,
+    "SystemFunctionGroup": "GameplaySystemDispatcher",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "GameplaySystemDispatcher"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "GameplaySystemDispatcher"
+    ],
+    "SwitchID": 9,
+    "SwitchParamID": 4,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 83,
+    "SystemFunctionGroup": "MainHUD_Dungeon",
+    "SystemFunctionGroupCategory": 1,
+    "SystemFunctionTypeList": [
+      "UIController"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "UIController"
+    ],
+    "SwitchID": 1,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 84,
+    "SystemFunctionGroup": "MainHUD_MindPalace",
+    "SystemFunctionGroupCategory": 1,
+    "SystemFunctionTypeList": [
+      "UIController"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "UIController"
+    ],
+    "SwitchID": 1,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 85,
+    "SystemFunctionGroup": "MainHUD_Story",
+    "SystemFunctionGroupCategory": 1,
+    "SystemFunctionTypeList": [
+      "UIController"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "UIController"
+    ],
+    "SwitchID": 1,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 86,
+    "SystemFunctionGroup": "MainHUD_ZombieWave",
+    "SystemFunctionGroupCategory": 1,
+    "SystemFunctionTypeList": [
+      "UIController"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "UIController"
+    ],
+    "SwitchID": 1,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 87,
+    "SystemFunctionGroup": "OutsideShopUIDependent",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "OutsideShopUIDependent"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "OutsideShopUIDependent"
+    ],
+    "SwitchID": 3,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "ShopBuySequence"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 88,
+    "SystemFunctionGroup": "WantedPosterTaskBranchUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "WantedPosterTaskBranchUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterTaskBranchUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 89,
+    "SystemFunctionGroup": "CharacterDealActivityUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "CharacterDealActivityUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "CharacterDealActivityUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 90,
+    "SystemFunctionGroup": "MainMenu_TeamShow_Dungeon",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "TeamShow_Dungeon"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "TeamShow_Dungeon"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 3,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 91,
+    "SystemFunctionGroup": "FeatureInfo",
+    "SystemFunctionGroupCategory": 4,
+    "SystemFunctionTypeList": [
+      "FeatureInfo"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "FeatureInfo"
+    ],
+    "SwitchID": 7,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 92,
+    "SystemFunctionGroup": "MainMenu_TeamShow_WantedPoster",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "TeamShow_WantedPoster"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "TeamShow_WantedPoster"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 3,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 93,
+    "SystemFunctionGroup": "WantedPosterRewardTipMutex",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "WantedPosterRewardTip"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterRewardTip"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 94,
+    "SystemFunctionGroup": "ItemComposeUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "ItemComposeUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ItemComposeUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 95,
+    "SystemFunctionGroup": "DeathUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "DeathUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "DeathUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 96,
+    "SystemFunctionGroup": "OutsideAttributeDisplayList",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "OutsideAttributeDisplayList"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "OutsideAttributeDisplayList"
+    ],
+    "SwitchID": 3,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "MainHUD_CharacterShow",
+      "MainHUD_WantedPoster",
+      "WantedPosterRandomReward",
+      "WantedPosterBionicsShopUI",
+      "WantedPosterGemChoiceUI",
+      "WantedPosterGemShopUI",
+      "WantedPosterEntranceUI",
+      "HilbertActivatorBagUI",
+      "WantedPosterBackground"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 97,
+    "SystemFunctionGroup": "NewBeeGuide",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "Guide"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "Guide"
+    ],
+    "SwitchID": 6,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 98,
+    "SystemFunctionGroup": "CommonActivityUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "CommonActivityUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "CommonActivityUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 99,
+    "SystemFunctionGroup": "ConfirmAndPauseUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "ConfirmAndPauseUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ConfirmAndPauseUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 100,
+    "SystemFunctionGroup": "AffinityMainUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "AffinityMainUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "AffinityMainUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 2,
+    "TransitionStyleID": 5,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 101,
+    "SystemFunctionGroup": "AffinityGiftUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "AffinityGiftUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "AffinityGiftUI"
+    ],
+    "SwitchID": 12,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 5,
+    "bNeedBlur": false,
+    "Irreversible": true,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 102,
+    "SystemFunctionGroup": "CoreCollectionSubmitUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "CoreCollectionSubmitUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "CoreCollectionSubmitUI"
+    ],
+    "SwitchID": 12,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 103,
+    "SystemFunctionGroup": "BookCollectionContentUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "BookCollectionContentUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "BookCollectionContentUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 104,
+    "SystemFunctionGroup": "CompendiumUIModule",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "CompendiumUIMain",
+      "CompendiumUIEquipment",
+      "CompendiumUIBook",
+      "CompendiumUIInformation",
+      "CompendiumUIGossip"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "CompendiumUIMain"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 105,
+    "SystemFunctionGroup": "StreetRestorationUI",
+    "SystemFunctionGroupCategory": 4,
+    "SystemFunctionTypeList": [
+      "StreetRestorationUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "StreetRestorationUI"
+    ],
+    "SwitchID": 13,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 106,
+    "SystemFunctionGroup": "HorseRaceTrackUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "HorseRaceTrackUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "HorseRaceTrackUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 107,
+    "SystemFunctionGroup": "HorseRaceRiderUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "HorseRaceRiderUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "HorseRaceRiderUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 108,
+    "SystemFunctionGroup": "DecomposeUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "DecomposeUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "DecomposeUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 109,
+    "SystemFunctionGroup": "MotiveAcquisitionUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "MotiveAcquisitionUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "MotiveAcquisitionUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "DependentGroups": [
+      "ActivityMainEntry",
+      "GachaUI",
+      "MailUI",
+      "MainHUD_BigWorld",
+      "CommonShopUI",
+      "SignInActivityUI",
+      "MainHUD_RomanticDate"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 110,
+    "SystemFunctionGroup": "MainHUD_Photo",
+    "SystemFunctionGroupCategory": 1,
+    "SystemFunctionTypeList": [
+      "PhotoUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "PhotoUI"
+    ],
+    "SwitchID": 15,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 111,
+    "SystemFunctionGroup": "MiddlePopupSystemUnlockUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "MiddlePopupSystemUnlockUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "MiddlePopupSystemUnlockUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "DependentGroups": [
+      "MainHUD_BigWorld",
+      "MainHUD_Story",
+      "MainHUD_WantedPoster",
+      "MainHUD_RomanticDate",
+      "MainHUD_StoryStealth"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 112,
+    "SystemFunctionGroup": "AbyssEntrance",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "AbyssEntrance"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "AbyssEntrance"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 113,
+    "SystemFunctionGroup": "AbyssFormation",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "AbyssFormation"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "AbyssFormation"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 114,
+    "SystemFunctionGroup": "AbyssSettlementUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "AbyssSettlementUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "AbyssSettlementUI"
+    ],
+    "SwitchID": 8,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 115,
+    "SystemFunctionGroup": "SilverCreatureCompendiumUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "SilverCreatureCompendiumUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "SilverCreatureCompendiumUI"
+    ],
+    "SwitchID": 3,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 116,
+    "SystemFunctionGroup": "DungeonsRewardConfirmUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "DungeonsRewardConfirmUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "DungeonsRewardConfirmUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 117,
+    "SystemFunctionGroup": "EquipmentFilterUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "EquipmentFilterUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "EquipmentFilterUI"
+    ],
+    "SwitchID": 3,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "MainHUD_CharacterShow",
+      "MainHUD_BagShow",
+      "DecomposeUI"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 118,
+    "SystemFunctionGroup": "AchievementMainUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "AchievementMainUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "AchievementMainUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 119,
+    "SystemFunctionGroup": "AchievementListUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "AchievementListUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "AchievementListUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 120,
+    "SystemFunctionGroup": "SkipUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "SkipUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "SkipUI"
+    ],
+    "SwitchID": 3,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "ShopBuySequence"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 121,
+    "SystemFunctionGroup": "MainHUD_HorseRace",
+    "SystemFunctionGroupCategory": 1,
+    "SystemFunctionTypeList": [
+      "UIController",
+      "InteractUIActionList",
+      "PreciousItemTip",
+      "NormalItemGetList",
+      "NavigationTrack",
+      "ControllerQuit",
+      "HorseRaceHUD_PlayerInfo",
+      "HorseRaceHUD_RankList",
+      "HorseRaceHUD_StaminaBar",
+      "OperationTip",
+      "HorseRaceHUD_Jump"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "UIController"
+    ],
+    "SwitchID": 1,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 122,
+    "SystemFunctionGroup": "HorseRaceBeginningUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "HorseRaceBeginningUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "HorseRaceBeginningUI"
+    ],
+    "SwitchID": 7,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 123,
+    "SystemFunctionGroup": "HorseRaceEndUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "HorseRaceEndUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "HorseRaceEndUI"
+    ],
+    "SwitchID": 7,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": true,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 124,
+    "SystemFunctionGroup": "HorseRaceBigCountdown",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "HorseRaceBigCountdown"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "HorseRaceBigCountdown"
+    ],
+    "SwitchID": 7,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": true,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 125,
+    "SystemFunctionGroup": "WantedPosterEntranceUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "WantedPosterEntranceUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterEntranceUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 126,
+    "SystemFunctionGroup": "DungeonBattleEndAnimation",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "DungeonBattleEndAnimation"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "DungeonBattleEndAnimation"
+    ],
+    "SwitchID": 7,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 127,
+    "SystemFunctionGroup": "HuntProcessBoardUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "HuntProcessBoardUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "HuntProcessBoardUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 128,
+    "SystemFunctionGroup": "HilbertActivatorBagUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "HilbertActivatorBagUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "HilbertActivatorBagUI"
+    ],
+    "SwitchID": 12,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 129,
+    "SystemFunctionGroup": "WantedPoster_TalentUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "SFT_WP_TalentUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "SFT_WP_TalentUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 130,
+    "SystemFunctionGroup": "RealtySystem",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "RealtySystem"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "RealtySystem"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 4,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 131,
+    "SystemFunctionGroup": "HuntBillboardUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "HuntBillboardUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "HuntBillboardUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 132,
+    "SystemFunctionGroup": "HuntDetailUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "HuntDetailUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "HuntDetailUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "DependentGroups": [
+      "HuntBillboardUI",
+      "HuntProcessBoardUI"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 133,
+    "SystemFunctionGroup": "WantedPosterGemShopUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "WantedPosterGemShopUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterGemShopUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 134,
+    "SystemFunctionGroup": "WantedPosterGemChoiceUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "WantedPosterGemChoiceUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterGemChoiceUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 135,
+    "SystemFunctionGroup": "RealtySystemDetailUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "RealtySystemDetailUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "RealtySystemDetailUI"
+    ],
+    "SwitchID": 12,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 136,
+    "SystemFunctionGroup": "RealtyShopUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "RealtyShopUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "RealtyShopUI"
+    ],
+    "SwitchID": 4,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 137,
+    "SystemFunctionGroup": "HilbertActivatorBagDependent",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "HilbertActivatorBagUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "HilbertActivatorBagUI"
+    ],
+    "SwitchID": 12,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "WantedPosterGemShopUI",
+      "WantedPosterGemChoiceUI",
+      "WantedPosterBackground",
+      "MainHUD_WantedPoster"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 138,
+    "SystemFunctionGroup": "RealtyLevelUpRewardUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "RealtyLevelUpRewardUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "RealtyLevelUpRewardUI"
+    ],
+    "SwitchID": 3,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "RealtySystem"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 139,
+    "SystemFunctionGroup": "UrbanMemoryObtainItemsUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "UrbanMemoryObtainItemsUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "UrbanMemoryObtainItemsUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": true,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 140,
+    "SystemFunctionGroup": "ActivityTaskUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "ActivityTaskUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ActivityTaskUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 141,
+    "SystemFunctionGroup": "ActivityLevelUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "ActivityLevelUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ActivityLevelUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 142,
+    "SystemFunctionGroup": "WantedPosterCredit",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "WantedPosterCredit"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterCredit"
+    ],
+    "SwitchID": 3,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "WantedPosterEntranceUI"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 143,
+    "SystemFunctionGroup": "MainEquipmentFilterUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "MainEquipmentFilterUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "MainEquipmentFilterUI"
+    ],
+    "SwitchID": 3,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "MainHUD_CharacterShow",
+      "MainHUD_BagShow",
+      "DecomposeUI"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 144,
+    "SystemFunctionGroup": "IntelCenterUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "IntelCenterUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "IntelCenterUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 145,
+    "SystemFunctionGroup": "GameplayEntryUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "GameplayEntryUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "GameplayEntryUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 146,
+    "SystemFunctionGroup": "CharacterNetworkUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "CharacterNetworkUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "CharacterNetworkUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 147,
+    "SystemFunctionGroup": "IntelRealtyUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "IntelRealtyUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "IntelRealtyUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 148,
+    "SystemFunctionGroup": "IntelShopUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "IntelShopUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "IntelShopUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 149,
+    "SystemFunctionGroup": "Balatro",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "Balatro"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "Balatro"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 150,
+    "SystemFunctionGroup": "GinkgoCafe",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "GinkgoCafe"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "GinkgoCafe"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 151,
+    "SystemFunctionGroup": "CutBread",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "CutBread"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "CutBread"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 152,
+    "SystemFunctionGroup": "MotiveFilterUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "MotiveFilterUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "MotiveFilterUI"
+    ],
+    "SwitchID": 3,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "MainHUD_CharacterShow",
+      "MainHUD_BagShow",
+      "DecomposeUI"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 153,
+    "SystemFunctionGroup": "TeleportLoadUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "SFT_TeleportLoadUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "SFT_TeleportLoadUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 154,
+    "SystemFunctionGroup": "LetterUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "LetterUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "LetterUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": true,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 155,
+    "SystemFunctionGroup": "Dependent_DungeonBattleEndAnimation",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "DungeonBattleEndAnimation"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "DungeonBattleEndAnimation"
+    ],
+    "SwitchID": 6,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "MainHUD_Dungeon",
+      "MainHUD_BigWorld"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 156,
+    "SystemFunctionGroup": "WantedPosterTeamRecommendUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "SFT_WantedPosterTeamRecommendUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "SFT_WantedPosterTeamRecommendUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "DependentGroups": [
+      "WantedPosterEntranceUI"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 157,
+    "SystemFunctionGroup": "IntelligenceCenterDispatchUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "SFT_IntelCenterDepatchUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "SFT_IntelCenterDepatchUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 158,
+    "SystemFunctionGroup": "BalatroEntranceUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "BalatroEntranceUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "BalatroEntranceUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 159,
+    "SystemFunctionGroup": "CharacterMotivePreviewUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "SFT_MotivePreviewUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "SFT_MotivePreviewUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 160,
+    "SystemFunctionGroup": "MainHUD_EncounterBattle",
+    "SystemFunctionGroupCategory": 1,
+    "SystemFunctionTypeList": [
+      "UIController"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "UIController"
+    ],
+    "SwitchID": 1,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 161,
+    "SystemFunctionGroup": "MainHUD_TaskLantern",
+    "SystemFunctionGroupCategory": 1,
+    "SystemFunctionTypeList": [
+      "UIController"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "UIController"
+    ],
+    "SwitchID": 1,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 162,
+    "SystemFunctionGroup": "MainHUD_CharacterTutorial",
+    "SystemFunctionGroupCategory": 1,
+    "SystemFunctionTypeList": [
+      "UIController"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "UIController"
+    ],
+    "SwitchID": 1,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 163,
+    "SystemFunctionGroup": "SafeDepositBoxUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "SafeDepositBoxUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "SafeDepositBoxUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": true,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 164,
+    "SystemFunctionGroup": "IntelSettlementUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "IntelSettlementUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "IntelSettlementUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": true,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 165,
+    "SystemFunctionGroup": "MainHUD_Observe",
+    "SystemFunctionGroupCategory": 1,
+    "SystemFunctionTypeList": [
+      "UIController"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "UIController"
+    ],
+    "SwitchID": 1,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 166,
+    "SystemFunctionGroup": "HuntBagUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "HuntDetailUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "HuntDetailUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 167,
+    "SystemFunctionGroup": "MainHUD_RomanticDate",
+    "SystemFunctionGroupCategory": 1,
+    "SystemFunctionTypeList": [
+      "UIController"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "UIController"
+    ],
+    "SwitchID": 1,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 168,
+    "SystemFunctionGroup": "AffinityInteractionUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "AffinityInteractionUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "AffinityInteractionUI"
+    ],
+    "SwitchID": 12,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 169,
+    "SystemFunctionGroup": "WantedPosterBackground",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "WantedPosterBackground"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterBackground"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 170,
+    "SystemFunctionGroup": "RedeemRewardUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "RedeemRewardUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "RedeemRewardUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 171,
+    "SystemFunctionGroup": "PhotoUIFloating",
+    "SystemFunctionGroupCategory": 4,
+    "SystemFunctionTypeList": [
+      "PhotoUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "PhotoUI"
+    ],
+    "SwitchID": 7,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 172,
+    "SystemFunctionGroup": "SpecialTopSkipUI",
+    "SystemFunctionGroupCategory": 4,
+    "SystemFunctionTypeList": [
+      "SpecialTopSkipUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "SpecialTopSkipUI"
+    ],
+    "SwitchID": 7,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 173,
+    "SystemFunctionGroup": "MainHUD_StoryTrackUI",
+    "SystemFunctionGroupCategory": 1,
+    "SystemFunctionTypeList": [
+      "UIController"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "UIController"
+    ],
+    "SwitchID": 1,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 174,
+    "SystemFunctionGroup": "DungeonJump",
+    "SystemFunctionGroupCategory": 4,
+    "SystemFunctionTypeList": [
+      "DungeonJump"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "DungeonJump"
+    ],
+    "SwitchID": 1,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 175,
+    "SystemFunctionGroup": "StreetRestorationPopup",
+    "SystemFunctionGroupCategory": 4,
+    "SystemFunctionTypeList": [
+      "StreetRestorationPopup"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "StreetRestorationPopup"
+    ],
+    "SwitchID": 4,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 176,
+    "SystemFunctionGroup": "WantedPosterGemRouteUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "WantedPosterGemRouteUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "WantedPosterGemRouteUI"
+    ],
+    "SwitchID": 6,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "WantedPosterBackground",
+      "HilbertActivatorBagUI",
+      "WantedPosterGemShopUI"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 177,
+    "SystemFunctionGroup": "MainHUD_DungeonTest",
+    "SystemFunctionGroupCategory": 1,
+    "SystemFunctionTypeList": [
+      "UIController"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "UIController"
+    ],
+    "SwitchID": 1,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 178,
+    "SystemFunctionGroup": "DungeonTestUI_Entrance",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "DTUI_Entrance"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "DTUI_Entrance"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 2,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 179,
+    "SystemFunctionGroup": "DungeonTestUI_Pause",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "DTUI_Pause"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "DTUI_Pause"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 180,
+    "SystemFunctionGroup": "DungeonTestUI_Victory",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "DTUI_Victory"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "DTUI_Victory"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 181,
+    "SystemFunctionGroup": "DungeonTestUI_Defeated",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "DTUI_Defeated"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "DTUI_Defeated"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 182,
+    "SystemFunctionGroup": "MainHUD_TrainCarBattle",
+    "SystemFunctionGroupCategory": 1,
+    "SystemFunctionTypeList": [
+      "UIController"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "UIController"
+    ],
+    "SwitchID": 1,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 183,
+    "SystemFunctionGroup": "BigMonthCardUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "BigMonthCardUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "BigMonthCardUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 184,
+    "SystemFunctionGroup": "FriendUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "FriendUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "FriendUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 185,
+    "SystemFunctionGroup": "GoodsClickPopupUI",
+    "SystemFunctionGroupCategory": 4,
+    "SystemFunctionTypeList": [
+      "GoodsClickPopupUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "GoodsClickPopupUI"
+    ],
+    "SwitchID": 7,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "StoreUI",
+      "CommonShopUI"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 186,
+    "SystemFunctionGroup": "RenameUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "RenameUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "RenameUI"
+    ],
+    "SwitchID": 3,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "ProfileUI",
+      "SocializationUI"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 187,
+    "SystemFunctionGroup": "ProfileUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "ProfileUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ProfileUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 188,
+    "SystemFunctionGroup": "ProfileEditUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "ProfileEditUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ProfileEditUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 189,
+    "SystemFunctionGroup": "ProfilePreviewUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "ProfilePreviewUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ProfilePreviewUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 190,
+    "SystemFunctionGroup": "SocializationUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "SocializationUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "SocializationUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 191,
+    "SystemFunctionGroup": "ActivityCharacterTrialUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "ActivityCharacterTrialUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ActivityCharacterTrialUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 192,
+    "SystemFunctionGroup": "GameDungeonSettlementUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "SFT_GameDungeonSettlementUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "SFT_GameDungeonSettlementUI"
+    ],
+    "SwitchID": 8,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 193,
+    "SystemFunctionGroup": "CharacterFilterUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "CharacterFilterUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "CharacterFilterUI"
+    ],
+    "SwitchID": 3,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "MainHUD_CharacterShow",
+      "AffinityMainUI",
+      "AbyssFormation",
+      "MainMenu_TeamShow",
+      "MainMenu_TeamShow_Dungeon",
+      "MainMenu_TeamShow_WantedPoster",
+      "SocializationUI",
+      "ProfileUI",
+      "WantedPosterEntranceUI",
+      "CharacterGuideBook"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 194,
+    "SystemFunctionGroup": "GemFilterUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "GemFilterUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "GemFilterUI"
+    ],
+    "SwitchID": 3,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "GemUI",
+      "MainMenu_TeamShow",
+      "MainMenu_TeamShow_Dungeon",
+      "MainMenu_TeamShow_WantedPoster",
+      "AbyssFormation"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 195,
+    "SystemFunctionGroup": "SelectGiftUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "SelectGiftUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "SelectGiftUI"
+    ],
+    "SwitchID": 6,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "MainHUD_BigWorld",
+      "MainHUD_BagShow",
+      "GachaUI"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 196,
+    "SystemFunctionGroup": "ChatUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "ChatUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ChatUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 197,
+    "SystemFunctionGroup": "ConsumableFilterUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "ConsumableFilterUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ConsumableFilterUI"
+    ],
+    "SwitchID": 3,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "MainHUD_BagShow"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 198,
+    "SystemFunctionGroup": "CharacterGuideBook",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "CharacterGuideBook"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "CharacterGuideBook"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 199,
+    "SystemFunctionGroup": "BigMonthCardGradeUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "BigMonthCardGradeUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "BigMonthCardGradeUI"
+    ],
+    "SwitchID": 3,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "DependentGroups": [
+      "BigMonthCardUI"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 200,
+    "SystemFunctionGroup": "ChatInitiateUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "ChatInitiateUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ChatInitiateUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 201,
+    "SystemFunctionGroup": "CharacterTrialUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "CharacterTrialUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "CharacterTrialUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 202,
+    "SystemFunctionGroup": "FriendBlackUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "FriendBlackUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "FriendBlackUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 203,
+    "SystemFunctionGroup": "FriendApplyUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "FriendApplyUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "FriendApplyUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 204,
+    "SystemFunctionGroup": "FriendSearchUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "FriendSearchUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "FriendSearchUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 205,
+    "SystemFunctionGroup": "GemLinkUI",
+    "SystemFunctionGroupCategory": 4,
+    "SystemFunctionTypeList": [
+      "SFT_GemLink"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "SFT_GemLink"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 206,
+    "SystemFunctionGroup": "LockpickingUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "LockpickingUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "LockpickingUI"
+    ],
+    "SwitchID": 11,
+    "SwitchParamID": 2,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 207,
+    "SystemFunctionGroup": "BeginnerGameStage",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "BeginnerGameStage"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "BeginnerGameStage"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 209,
+    "SystemFunctionGroup": "VehicleUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "VehicleUI",
+      "HorseSkillTreeUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "VehicleUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 3,
+    "TransitionStyleID": 2,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 210,
+    "SystemFunctionGroup": "BattleTutorialInfoUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "BattleTutorialInfoUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "BattleTutorialInfoUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 211,
+    "SystemFunctionGroup": "ItemExchange",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "ItemExchange"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ItemExchange"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "DependentGroups": [
+      "MainHUD_BigWorld",
+      "MainHUD_BagShow",
+      "GachaUI",
+      "StoreUI",
+      "MailUI",
+      "BuffShopUI",
+      "SpecialShopUI",
+      "CommonShopUI",
+      "MonthCardReward",
+      "SignInActivityUI",
+      "ActivityMainEntry",
+      "DetectiveGuide",
+      "RegionalExplorationDetail",
+      "BigMapPanel",
+      "WantedPosterSettlement",
+      "MainHUD_CharacterShow",
+      "MainHUD_WantedPoster",
+      "WantedPosterAdventureUI",
+      "ItemComposeUI",
+      "CoreCollectionSubmitUI",
+      "DecomposeUI",
+      "AchievementMainUI",
+      "AchievementListUI",
+      "AbyssEntrance",
+      "RealtyShopUI",
+      "AffinityMainUI",
+      "AffinityGiftUI",
+      "GachaResult",
+      "WantedPosterEntranceUI",
+      "WantedPosterFail",
+      "LetterUI",
+      "ConfirmAndPauseUI",
+      "MainHUD_CharacterTutorial",
+      "MainHUD_Dungeon",
+      "ClueBoard",
+      "MainHUD_RomanticDate",
+      "IntelCenterUI",
+      "BigMonthCardUI",
+      "BeginnerGameStage",
+      "HuntBillboardUI"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 212,
+    "SystemFunctionGroup": "LevelDetailInfo",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "LevelDetailInfo"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "LevelDetailInfo"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "WantedPosterEntranceUI",
+      "HuntProcessBoardUI",
+      "BigMapPanel"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 213,
+    "SystemFunctionGroup": "CharacterTrialUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "CharacterTrialUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "CharacterTrialUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 214,
+    "SystemFunctionGroup": "DungeonsSelectRewardUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "DungeonsSelectRewardUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "DungeonsSelectRewardUI"
+    ],
+    "SwitchID": 3,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "DungeonsLvSelectUI"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 215,
+    "SystemFunctionGroup": "AccessPathUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "AccessPathUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "AccessPathUI"
+    ],
+    "SwitchID": 3,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "CharacterSkin",
+      "MainHUD_CharacterShow"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 216,
+    "SystemFunctionGroup": "ExplorationAbilityUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "ExplorationAbilityUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ExplorationAbilityUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 217,
+    "SystemFunctionGroup": "MainHUD_CameraActionHide",
+    "SystemFunctionGroupCategory": 1,
+    "SystemFunctionTypeList": [
+      "UIController"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "UIController"
+    ],
+    "SwitchID": 1,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 218,
+    "SystemFunctionGroup": "MainHUD_ProjectionPuzzle",
+    "SystemFunctionGroupCategory": 1,
+    "SystemFunctionTypeList": [
+      "UIController"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "UIController"
+    ],
+    "SwitchID": 1,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 219,
+    "SystemFunctionGroup": "HomesteadHandbookUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "HomesteadHandbookUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "HomesteadHandbookUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 220,
+    "SystemFunctionGroup": "HomesteadButlerUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "HomesteadButlerUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "HomesteadButlerUI"
+    ],
+    "SwitchID": 12,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 221,
+    "SystemFunctionGroup": "CommonMaskingUI",
+    "SystemFunctionGroupCategory": 4,
+    "SystemFunctionTypeList": [
+      "CommonMaskingUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "CommonMaskingUI"
+    ],
+    "SwitchID": 3,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 222,
+    "SystemFunctionGroup": "ProjectionPuzzleMainUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "ProjectionPuzzleMainUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ProjectionPuzzleMainUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 223,
+    "SystemFunctionGroup": "CharacterNameReveal",
+    "SystemFunctionGroupCategory": 4,
+    "SystemFunctionTypeList": [
+      "SFT_NameReveal"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "SFT_NameReveal"
+    ],
+    "SwitchID": 7,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 224,
+    "SystemFunctionGroup": "CharacterSkin",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "CharacterSkin"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "CharacterSkin"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 3,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 225,
+    "SystemFunctionGroup": "MainHUD_HomeDecoration",
+    "SystemFunctionGroupCategory": 1,
+    "SystemFunctionTypeList": [
+      "UIController",
+      "PreciousItemTip",
+      "NormalItemGetList"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "UIController"
+    ],
+    "SwitchID": 1,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 226,
+    "SystemFunctionGroup": "HomesteadButlerSkillUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "HomesteadButlerSkillUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "HomesteadButlerSkillUI"
+    ],
+    "SwitchID": 12,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 227,
+    "SystemFunctionGroup": "HomesteadButlerSkillRewardGainUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "HomesteadButlerSkillRewardGainUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "HomesteadButlerSkillRewardGainUI"
+    ],
+    "SwitchID": 12,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 228,
+    "SystemFunctionGroup": "HuntNodeMonsterDetailUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "HuntNodeMonsterDetailUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "HuntNodeMonsterDetailUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "DependentGroups": [
+      "HuntBillboardUI",
+      "HuntProcessBoardUI"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 229,
+    "SystemFunctionGroup": "HuntSettlementUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "HuntSettlementUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "HuntSettlementUI"
+    ],
+    "SwitchID": 8,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": true,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 230,
+    "SystemFunctionGroup": "HomesteadDecorationUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "HomesteadDecorationUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "HomesteadDecorationUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 231,
+    "SystemFunctionGroup": "LevelRewardUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "LevelRewardUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "LevelRewardUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 232,
+    "SystemFunctionGroup": "SkinBlindBoxShowUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "SkinBlindBoxShowUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "SkinBlindBoxShowUI"
+    ],
+    "SwitchID": 3,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "DependentGroups": [
+      "ActivityMainEntry"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 233,
+    "SystemFunctionGroup": "ItemUseUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "ItemUseUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ItemUseUI"
+    ],
+    "SwitchID": 3,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "DependentGroups": [
+      "MainHUD_BagShow"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 234,
+    "SystemFunctionGroup": "ChooseReward",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "ChooseReward"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ChooseReward"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "DependentGroups": [
+      "WantedPosterEntranceUI"
+    ],
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 235,
+    "SystemFunctionGroup": "HomesteadInteractSelectCharUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "HomesteadInteractSelectCharUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "HomesteadInteractSelectCharUI"
+    ],
+    "SwitchID": 12,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 236,
+    "SystemFunctionGroup": "FollowRewardUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "FollowRewardUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "FollowRewardUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 237,
+    "SystemFunctionGroup": "NewspaperMainUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "NewspaperMainUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "NewspaperMainUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 238,
+    "SystemFunctionGroup": "NewspaperHistoryUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "NewspaperHistoryUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "NewspaperHistoryUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 239,
+    "SystemFunctionGroup": "DuctUnlockUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "DuctUnlockUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "DuctUnlockUI"
+    ],
+    "SwitchID": 12,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 240,
+    "SystemFunctionGroup": "MainHUD_CombatTutorial",
+    "SystemFunctionGroupCategory": 1,
+    "SystemFunctionTypeList": [
+      "UIController"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "UIController"
+    ],
+    "SwitchID": 1,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 241,
+    "SystemFunctionGroup": "AniPopRankUI",
+    "SystemFunctionGroupCategory": 3,
+    "SystemFunctionTypeList": [
+      "AniPopRankUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "AniPopRankUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 242,
+    "SystemFunctionGroup": "FireworksUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "FireworksUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "FireworksUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 243,
+    "SystemFunctionGroup": "FireworksTubeUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "FireworksTube",
+      "FireworksTubeUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "FireworksTubeUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 244,
+    "SystemFunctionGroup": "MainHUD_StoryStealth",
+    "SystemFunctionGroupCategory": 1,
+    "SystemFunctionTypeList": [
+      "UIController"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "UIController"
+    ],
+    "SwitchID": 1,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": false,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 245,
+    "SystemFunctionGroup": "AnipopSettlementUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "AnipopSettlementUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "AnipopSettlementUI"
+    ],
+    "SwitchID": 5,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  },
+  {
+    "ID": 246,
+    "SystemFunctionGroup": "ActivityGameplayIntegrationUI",
+    "SystemFunctionGroupCategory": 2,
+    "SystemFunctionTypeList": [
+      "ActivityGameplayIntegrationUI"
+    ],
+    "SystemFunctionTypeActiveList": [
+      "ActivityGameplayIntegrationUI"
+    ],
+    "SwitchID": 2,
+    "SwitchParamID": 1,
+    "TransitionStyleID": 1,
+    "bNeedBlur": true,
+    "Irreversible": false,
+    "CloseOnDisconnect": false
+  }
+]

@@ -1,0 +1,610 @@
+[
+  {
+    "ID": 100001,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.ClearDurationSeconds",
+    "NumberValue": 0.16
+  },
+  {
+    "ID": 100002,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.ClearEndScale",
+    "NumberValue": 0.2
+  },
+  {
+    "ID": 100003,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.CollectDurationSeconds",
+    "NumberValue": 0.38
+  },
+  {
+    "ID": 100004,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.CoverHopDurationSeconds",
+    "NumberValue": 0.24
+  },
+  {
+    "ID": 100005,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.CoverHopHeightCells",
+    "NumberValue": 0.3
+  },
+  {
+    "ID": 100006,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.ExpireDurationSeconds",
+    "NumberValue": 0.32
+  },
+  {
+    "ID": 100007,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.ExpireRiseCells",
+    "NumberValue": 1.2
+  },
+  {
+    "ID": 100008,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.FallAccelerationCellsPerSecondSquared",
+    "NumberValue": 70
+  },
+  {
+    "ID": 100009,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.FallCurve",
+    "TextValue": "QuadraticIn"
+  },
+  {
+    "ID": 100010,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.FallMaxDurationSeconds",
+    "NumberValue": 0.36
+  },
+  {
+    "ID": 100011,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.FallMinDurationSeconds",
+    "NumberValue": 0.1
+  },
+  {
+    "ID": 100012,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.HitDurationSeconds",
+    "NumberValue": 0.1
+  },
+  {
+    "ID": 100013,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.ImmuneScale",
+    "NumberValue": 0.94
+  },
+  {
+    "ID": 100014,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.InvalidSwapOutSeconds",
+    "NumberValue": 0.1
+  },
+  {
+    "ID": 100015,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.InvalidSwapReturnSeconds",
+    "NumberValue": 0.13
+  },
+  {
+    "ID": 100016,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.LandingDurationSeconds",
+    "NumberValue": 0.08
+  },
+  {
+    "ID": 100017,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.LandingScale",
+    "NumberValue": 1.08
+  },
+  {
+    "ID": 100018,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.MechanismDurationSeconds",
+    "NumberValue": 0.2
+  },
+  {
+    "ID": 100019,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.PortalFadeInSeconds",
+    "NumberValue": 0.08
+  },
+  {
+    "ID": 100020,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.PortalFadeOutSeconds",
+    "NumberValue": 0.06
+  },
+  {
+    "ID": 100021,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.PortalHiddenTravelSeconds",
+    "NumberValue": 0.04
+  },
+  {
+    "ID": 100022,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.RewardGapSeconds",
+    "NumberValue": 0.1
+  },
+  {
+    "ID": 100023,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.RouteMoveCurve",
+    "TextValue": "SmoothStep"
+  },
+  {
+    "ID": 100024,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.RouteMoveDurationSeconds",
+    "NumberValue": 0.26
+  },
+  {
+    "ID": 100025,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.RouteQueueStepCurve",
+    "TextValue": "SmoothStep"
+  },
+  {
+    "ID": 100026,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.RouteQueueStepDurationSeconds",
+    "NumberValue": 0.2
+  },
+  {
+    "ID": 100027,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.RouteRetractCurve",
+    "TextValue": "SmoothStep"
+  },
+  {
+    "ID": 100028,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.RouteRetractDurationSeconds",
+    "NumberValue": 0.24
+  },
+  {
+    "ID": 100029,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.SpawnStaggerSeconds",
+    "NumberValue": 0.025
+  },
+  {
+    "ID": 100030,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.SwapCurve",
+    "TextValue": "CubicOut"
+  },
+  {
+    "ID": 100031,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.SwapDurationSeconds",
+    "NumberValue": 0.16
+  },
+  {
+    "ID": 100032,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.TransformDurationSeconds",
+    "NumberValue": 0.14
+  },
+  {
+    "ID": 100033,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Actions.WaveGapSeconds",
+    "NumberValue": 0.04
+  },
+  {
+    "ID": 100034,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Audio.MergeWindowSeconds",
+    "NumberValue": 0.06
+  },
+  {
+    "ID": 100035,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Audio.bEnabled",
+    "BooleanValue": "false"
+  },
+  {
+    "ID": 100036,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "DigCamera.Curve",
+    "TextValue": "SmoothStep"
+  },
+  {
+    "ID": 100037,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "DigCamera.DurationSeconds",
+    "NumberValue": 0.55
+  },
+  {
+    "ID": 100038,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Guide.bEnabled",
+    "BooleanValue": "true"
+  },
+  {
+    "ID": 100039,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "HUD.GoalCollectEffectId",
+    "TextValue": "GoalCollect"
+  },
+  {
+    "ID": 100040,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "HUD.GoalFlyArcHeightCells",
+    "NumberValue": 0.8
+  },
+  {
+    "ID": 100041,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "HUD.GoalFlyDurationSeconds",
+    "NumberValue": 0.38
+  },
+  {
+    "ID": 100042,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "HUD.GoalFlyEndScale",
+    "NumberValue": 0.35
+  },
+  {
+    "ID": 100043,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "HUD.LowMovesThreshold",
+    "NumberValue": 3
+  },
+  {
+    "ID": 100044,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "HUD.LowMovesTint",
+    "R": 1,
+    "G": 0.18,
+    "B": 0.18,
+    "A": 1
+  },
+  {
+    "ID": 100045,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "HUD.ObstacleIntroSeconds",
+    "NumberValue": 4
+  },
+  {
+    "ID": 100046,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "HUD.ResultDelaySeconds",
+    "NumberValue": 0.2
+  },
+  {
+    "ID": 100047,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "HUD.ScoreCountDurationSeconds",
+    "NumberValue": 0.18
+  },
+  {
+    "ID": 100048,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "HUD.StarFeedbackDurationSeconds",
+    "NumberValue": 0.25
+  },
+  {
+    "ID": 100049,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "HUD.StarFeedbackScale",
+    "NumberValue": 1.18
+  },
+  {
+    "ID": 100050,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "HUD.TextTint",
+    "R": 0.9,
+    "G": 0.95,
+    "B": 1,
+    "A": 1
+  },
+  {
+    "ID": 100051,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "HUDGraphics.GoalCompletedTintMultiplier",
+    "R": 1,
+    "G": 1,
+    "B": 1,
+    "A": 1
+  },
+  {
+    "ID": 100052,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "HUDGraphics.GoalPulseDurationSeconds",
+    "NumberValue": 0.22
+  },
+  {
+    "ID": 100053,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "HUDGraphics.GoalPulseScale",
+    "NumberValue": 1.18
+  },
+  {
+    "ID": 100054,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "HUDGraphics.StarLitResourceId",
+    "TextValue": "Match3.HUD.Star"
+  },
+  {
+    "ID": 100055,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "HUDGraphics.StarLitTint",
+    "R": 1,
+    "G": 0.78,
+    "B": 0.16,
+    "A": 1
+  },
+  {
+    "ID": 100056,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "HUDGraphics.StarPulseDurationSeconds",
+    "NumberValue": 0.28
+  },
+  {
+    "ID": 100057,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "HUDGraphics.StarPulseScale",
+    "NumberValue": 1.25
+  },
+  {
+    "ID": 100058,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "HUDGraphics.StarUnlitResourceId",
+    "TextValue": "Match3.HUD.Star"
+  },
+  {
+    "ID": 100059,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "HUDGraphics.StarUnlitTint",
+    "R": 0.16,
+    "G": 0.2,
+    "B": 0.27,
+    "A": 1
+  },
+  {
+    "ID": 100060,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "HUDGraphics.bEnabled",
+    "BooleanValue": "true"
+  },
+  {
+    "ID": 100061,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Input.AxisLockDistanceCells",
+    "NumberValue": 0.08
+  },
+  {
+    "ID": 100062,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Input.CancelReturnDurationSeconds",
+    "NumberValue": 0.1
+  },
+  {
+    "ID": 100063,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Input.ClickToleranceCells",
+    "NumberValue": 0.12
+  },
+  {
+    "ID": 100064,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Input.DragDeadZoneCells",
+    "NumberValue": 0.05
+  },
+  {
+    "ID": 100065,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Input.DragFollowRatio",
+    "NumberValue": 0.65
+  },
+  {
+    "ID": 100066,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Input.HintIdleSeconds",
+    "NumberValue": 5
+  },
+  {
+    "ID": 100067,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Input.MaxDragPreviewDistanceCells",
+    "NumberValue": 0.22
+  },
+  {
+    "ID": 100068,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Input.SwapTriggerDistanceCells",
+    "NumberValue": 0.3
+  },
+  {
+    "ID": 100069,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Input.bEnableDragPreview",
+    "BooleanValue": "true"
+  },
+  {
+    "ID": 100070,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Inventory.FlightArcHeightCells",
+    "NumberValue": 0.8
+  },
+  {
+    "ID": 100071,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Inventory.FlightDurationSeconds",
+    "NumberValue": 0.42
+  },
+  {
+    "ID": 100072,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Inventory.FlightEndScale",
+    "NumberValue": 0.35
+  },
+  {
+    "ID": 100073,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Inventory.RewardEffectId",
+    "TextValue": "GiftRewardFlight"
+  },
+  {
+    "ID": 100074,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Result.CompletedTint",
+    "R": 0.55,
+    "G": 1,
+    "B": 0.72,
+    "A": 1
+  },
+  {
+    "ID": 100075,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Result.IncompleteTint",
+    "R": 1,
+    "G": 0.78,
+    "B": 0.5,
+    "A": 1
+  },
+  {
+    "ID": 100076,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Result.LostTint",
+    "R": 1,
+    "G": 0.65,
+    "B": 0.38,
+    "A": 1
+  },
+  {
+    "ID": 100077,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "Result.WonTint",
+    "R": 0.35,
+    "G": 1,
+    "B": 0.65,
+    "A": 1
+  },
+  {
+    "ID": 100078,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "VisualStateBindings.MaxDecorations",
+    "NumberValue": 16
+  },
+  {
+    "ID": 100079,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "Key": "VisualStateBindings.bEnableMouseHover",
+    "BooleanValue": "true"
+  },
+  {
+    "ID": 100080,
+    "ScopeKind": "Platform",
+    "ScopeId": "Mobile",
+    "Key": "Input.DragDeadZoneCells",
+    "NumberValue": 0.06
+  },
+  {
+    "ID": 100081,
+    "ScopeKind": "Platform",
+    "ScopeId": "Mobile",
+    "Key": "Input.SwapTriggerDistanceCells",
+    "NumberValue": 0.32
+  },
+  {
+    "ID": 100082,
+    "ScopeKind": "Platform",
+    "ScopeId": "Mobile",
+    "Key": "VisualStateBindings.MaxDecorations",
+    "NumberValue": 8
+  },
+  {
+    "ID": 100083,
+    "ScopeKind": "Platform",
+    "ScopeId": "Mobile",
+    "Key": "VisualStateBindings.bEnableMouseHover",
+    "BooleanValue": "false"
+  }
+]

@@ -1,0 +1,61 @@
+[
+  {
+    "ID": 110,
+    "DisplayPriority": 1,
+    "TransID": 1011400001,
+    "TabIconPath": "/Game/UI/Common/Atlas/Icon/Title/icon_title_DailyActive.icon_title_DailyActive",
+    "FeatureKey": "DailyMission",
+    "SubModuleName": "DetectiveGuideDailyActivity",
+    "WidgetName": "UMG_DetectiveGuide_DailyActive_Main",
+    "ShouldJumpAtStartFunctionName": "ShouldJumpAtStart_DailyActive",
+    "RedDotEnum": 4002
+  },
+  {
+    "ID": 109,
+    "DisplayPriority": 3,
+    "TransID": 1010600013,
+    "TabIconPath": "/Game/UI/Common/Atlas/Icon/Title/icon_title_Experience.icon_title_Experience",
+    "ItemIDListOfCurrencyList": [
+      770003
+    ],
+    "SubModuleName": "DetectiveGuideDungeon",
+    "WidgetName": "UMG_DetectiveGuideUI_DungeonPanel",
+    "GetDeActiveParamsFunctionName": "GetDeActiveParams_Dungeon",
+    "ShouldJumpAtStartFunctionName": "ShouldJumpAtStart_Dungeon",
+    "RedDotEnum": 6001
+  },
+  {
+    "ID": 132,
+    "DisplayPriority": 4,
+    "TransID": 1910000052,
+    "TabIconPath": "/Game/UI/Common/Atlas/Icon/Title/icon_title_HilbertHotel.icon_title_HilbertHotel",
+    "FeatureKey": "WantedPoster",
+    "ItemIDListOfCurrencyList": [
+      770003
+    ],
+    "SubModuleName": "DetectiveGuideWantedPoster",
+    "WidgetName": "UMG_DetectiveGuide_WantedPoster_New",
+    "RedDotEnum": 16003
+  },
+  {
+    "ID": 182,
+    "DisplayPriority": 5,
+    "TransID": 1880000171,
+    "TabIconPath": "/Game/UI/Common/Atlas/Icon/Title/icon_title_Rewatch.icon_title_Rewatch",
+    "SubModuleName": "DetectiveGuideAbyss",
+    "WidgetName": "UMG_DetectiveGuideUI_AbyssPanel",
+    "GetDeActiveParamsFunctionName": "GetDeActiveParams_Abyss",
+    "ShouldJumpAtStartFunctionName": "ShouldJumpAtStart_Abyss",
+    "RedDotEnum": 18001
+  },
+  {
+    "ID": 243,
+    "DisplayPriority": 6,
+    "TransID": 1010600108,
+    "TabIconPath": "/Game/UI/Common/Atlas/Icon/Title/icon_title_battle.icon_title_battle",
+    "SubModuleName": "DetectiveGuideCharacterTutorial",
+    "WidgetName": "UMG_CharBattleTutorial_LevelTutorial",
+    "GetDeActiveParamsFunctionName": "GetDeActiveParams_CharacterTutorial",
+    "ShouldJumpAtStartFunctionName": "ShouldJumpAtStart_CharacterTutorial"
+  }
+]

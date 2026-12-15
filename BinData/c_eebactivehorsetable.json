@@ -1,0 +1,62 @@
+[
+  {
+    "ID": 3,
+    "EventName": "NPCEncounter",
+    "EventTime": 0.6
+  },
+  {
+    "ID": 4,
+    "EventName": "WallStart"
+  },
+  {
+    "ID": 5,
+    "EventName": "NPCFlowHide",
+    "EventParam": [
+      "0"
+    ]
+  },
+  {
+    "ID": 7,
+    "EventName": "StartBattleArea",
+    "EventTime": 0.5,
+    "PreEvent": 3
+  },
+  {
+    "ID": 11,
+    "EventName": "EnterFight",
+    "PreEvent": 7
+  },
+  {
+    "ID": 8,
+    "EventName": "NPCShowFX",
+    "EventParam": [
+      "0"
+    ],
+    "PreEventDelayTime": 0.5
+  },
+  {
+    "ID": 9,
+    "EventName": "NPCShowFX",
+    "EventParam": [
+      "1"
+    ],
+    "PreEvent": 8
+  },
+  {
+    "ID": 10,
+    "EventName": "EnterBattleOnHorse",
+    "PreEventDelayTime": 0
+  },
+  {
+    "ID": 12,
+    "EventName": "PlayAudioEvents",
+    "EventParam": [
+      "30012",
+      "30064"
+    ]
+  },
+  {
+    "ID": 13,
+    "EventName": "StartBattleBegin"
+  }
+]

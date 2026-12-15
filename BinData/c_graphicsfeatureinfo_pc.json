@@ -1,0 +1,933 @@
+[
+  {
+    "ID": 100001,
+    "ExeOrder": 1,
+    "Feature0": [
+      "sg.AntiAliasingQuality 1"
+    ],
+    "Feature1": [
+      "sg.AntiAliasingQuality 1"
+    ],
+    "Feature2": [
+      "sg.AntiAliasingQuality 1"
+    ],
+    "Feature3": [
+      "sg.AntiAliasingQuality 1"
+    ],
+    "Feature4": [
+      "sg.AntiAliasingQuality 1"
+    ],
+    "LinkageTrigger": [
+      101009,
+      101007,
+      101018,
+      101011,
+      101124,
+      101125
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100002,
+    "ExeOrder": 5,
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100003,
+    "ExeOrder": 6,
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100004,
+    "ExeOrder": 7,
+    "Platforms": [
+      "Win64",
+      "PS5"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100005,
+    "ExeOrder": 7,
+    "Platforms": [
+      "Win64",
+      "PS5"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100006,
+    "ExeOrder": 7,
+    "Platforms": [
+      "Win64",
+      "PS5"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100101,
+    "ExeOrder": 8,
+    "Feature0": [
+      "t.MaxFPS 30"
+    ],
+    "Feature1": [
+      "t.MaxFPS 60"
+    ],
+    "Feature2": [
+      "t.MaxFPS 240"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100103,
+    "ExeOrder": 8,
+    "Feature0": [
+      "r.VSync 1"
+    ],
+    "Feature1": [
+      "r.VSync 0"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100105,
+    "OptionLoad": [
+      100,
+      80,
+      50,
+      30,
+      10
+    ],
+    "ExeOrder": 2,
+    "Feature0": [
+      "sg.EffectsQuality 4"
+    ],
+    "Feature1": [
+      "sg.EffectsQuality 3"
+    ],
+    "Feature2": [
+      "sg.EffectsQuality 2"
+    ],
+    "Feature3": [
+      "sg.EffectsQuality 1"
+    ],
+    "Feature4": [
+      "sg.EffectsQuality 0"
+    ],
+    "LinkageTrigger": [
+      101014,
+      101015
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": true
+  },
+  {
+    "ID": 100106,
+    "OptionLoad": [
+      100,
+      80,
+      50,
+      30,
+      10
+    ],
+    "ExeOrder": 4,
+    "Feature0": [
+      "sg.ShadowQuality 4"
+    ],
+    "Feature1": [
+      "sg.ShadowQuality 3"
+    ],
+    "Feature2": [
+      "sg.ShadowQuality 2"
+    ],
+    "Feature3": [
+      "sg.ShadowQuality 1"
+    ],
+    "Feature4": [
+      "sg.ShadowQuality 0"
+    ],
+    "LinkageTrigger": [
+      101012
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": true
+  },
+  {
+    "ID": 100107,
+    "OptionLoad": [
+      200,
+      150,
+      110,
+      80,
+      40,
+      0
+    ],
+    "ExeOrder": 3,
+    "Feature0": [
+      "sg.GlobalIlluminationQuality 5"
+    ],
+    "Feature1": [
+      "sg.GlobalIlluminationQuality 4"
+    ],
+    "Feature2": [
+      "sg.GlobalIlluminationQuality 3"
+    ],
+    "Feature3": [
+      "sg.GlobalIlluminationQuality 2"
+    ],
+    "Feature4": [
+      "sg.GlobalIlluminationQuality 1"
+    ],
+    "Feature5": [
+      "sg.GlobalIlluminationQuality 0"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": true
+  },
+  {
+    "ID": 100108,
+    "OptionLoad": [
+      50,
+      35,
+      25,
+      10
+    ],
+    "ExeOrder": 8,
+    "Feature0": [
+      "sg.PostProcessQuality 3"
+    ],
+    "Feature1": [
+      "sg.PostProcessQuality 2"
+    ],
+    "Feature2": [
+      "sg.PostProcessQuality 1"
+    ],
+    "Feature3": [
+      "sg.PostProcessQuality 0"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": true
+  },
+  {
+    "ID": 100109,
+    "ExeOrder": 8,
+    "Feature0": [
+      "r.AntiAliasingMethod 4",
+      "r.NGX.DLSS.Enable 1",
+      "r.FidelityFX.FSR.Enabled 0",
+      "r.xess.enabled 0"
+    ],
+    "Feature1": [
+      "r.AntiAliasingMethod 4",
+      "r.NGX.DLSS.Enable 0",
+      "r.FidelityFX.FSR.Enabled 0",
+      "r.xess.enabled 1"
+    ],
+    "Feature2": [
+      "r.AntiAliasingMethod 4",
+      "r.NGX.DLSS.Enable 0",
+      "r.FidelityFX.FSR.Enabled 0",
+      "r.xess.enabled 0"
+    ],
+    "Feature3": [
+      "r.AntiAliasingMethod 4",
+      "r.NGX.DLSS.Enable 0",
+      "r.FidelityFX.FSR.Enabled 1",
+      "r.xess.enabled 0"
+    ],
+    "Feature4": [
+      "r.AntiAliasingMethod 2",
+      "r.NGX.DLSS.Enable 0",
+      "r.FidelityFX.FSR.Enabled 0",
+      "r.xess.enabled 0"
+    ],
+    "LinkageTrigger": [
+      101125
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100111,
+    "ExeOrder": 8,
+    "Feature0": [
+      "r.MotionBlurQuality 4",
+      "r.MotionBlur.HalfResGather 0"
+    ],
+    "Feature1": [
+      "r.MotionBlurQuality 3",
+      "r.MotionBlur.HalfResGather 0"
+    ],
+    "Feature2": [
+      "r.MotionBlurQuality 3",
+      "r.MotionBlur.HalfResGather 1"
+    ],
+    "Feature3": [
+      "r.MotionBlurQuality 2",
+      "r.MotionBlur.HalfResGather 1"
+    ],
+    "Feature4": [
+      "r.MotionBlurQuality 2",
+      "r.MotionBlur.HalfResGather 1"
+    ],
+    "Feature5": [
+      "r.MotionBlurQuality 1",
+      "r.MotionBlur.HalfResGather 1"
+    ],
+    "Feature6": [
+      "r.MotionBlurQuality 1",
+      "r.MotionBlur.HalfResGather 1"
+    ],
+    "Feature7": [
+      "r.MotionBlurQuality 0",
+      "r.MotionBlur.HalfResGather 1"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100114,
+    "OptionLoad": [
+      150,
+      0
+    ],
+    "ExeOrder": 13,
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100115,
+    "OptionLoad": [
+      25,
+      15,
+      10,
+      0
+    ],
+    "ExeOrder": 1,
+    "Feature0": [
+      "sg.ViewDistanceQuality 4"
+    ],
+    "Feature1": [
+      "sg.ViewDistanceQuality 3"
+    ],
+    "Feature2": [
+      "sg.ViewDistanceQuality 2"
+    ],
+    "Feature3": [
+      "sg.ViewDistanceQuality 1"
+    ],
+    "Feature4": [
+      "sg.ViewDistanceQuality 0"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": true
+  },
+  {
+    "ID": 100116,
+    "OptionLoad": [
+      25,
+      15,
+      10,
+      0
+    ],
+    "ExeOrder": 10,
+    "Feature0": [
+      "r.Fog 1",
+      "r.Fog.DistributionMapSampleCount 5",
+      "r.VolumetricFog 1",
+      "r.VolumetricFog.GridPixelSize 16",
+      "r.VolumetricFog.GridSizeZ 128",
+      "r.VolumetricFog.HistoryMissSupersampleCount 16",
+      "r.VolumetricFog.FogScattering 1",
+      "r.VolumetricFog.LightScattering 1",
+      "r.LocalFogVolume 1",
+      "r.LocalFogVolume.HalfResolution 0",
+      "r.LocalFogVolume.ApplyOnTranslucent 1"
+    ],
+    "Feature1": [
+      "r.Fog 1",
+      "r.Fog.DistributionMapSampleCount 5",
+      "r.VolumetricFog 1",
+      "r.VolumetricFog.GridPixelSize 16",
+      "r.VolumetricFog.GridSizeZ 64",
+      "r.VolumetricFog.HistoryMissSupersampleCount 8",
+      "r.VolumetricFog.FogScattering 1",
+      "r.VolumetricFog.LightScattering 1",
+      "r.LocalFogVolume 1",
+      "r.LocalFogVolume.HalfResolution 1",
+      "r.LocalFogVolume.ApplyOnTranslucent 1"
+    ],
+    "Feature2": [
+      "r.Fog 1",
+      "r.Fog.DistributionMapSampleCount 1",
+      "r.VolumetricFog 1",
+      "r.VolumetricFog.GridPixelSize 32",
+      "r.VolumetricFog.GridSizeZ 64",
+      "r.VolumetricFog.HistoryMissSupersampleCount 4",
+      "r.VolumetricFog.FogScattering 1",
+      "r.VolumetricFog.LightScattering 0",
+      "r.LocalFogVolume 0",
+      "r.LocalFogVolume.HalfResolution 1",
+      "r.LocalFogVolume.ApplyOnTranslucent 0"
+    ],
+    "Feature3": [
+      "r.Fog 1",
+      "r.Fog.DistributionMapSampleCount 3",
+      "r.VolumetricFog 0",
+      "r.LocalFogVolume 0"
+    ],
+    "Feature4": [
+      "r.Fog 1",
+      "r.Fog.DistributionMapSampleCount 1",
+      "r.VolumetricFog 0",
+      "r.LocalFogVolume 0"
+    ],
+    "Feature5": [
+      "r.Fog 1",
+      "r.Fog.DistributionMapSampleCount 0",
+      "r.VolumetricFog 0",
+      "r.LocalFogVolume 0"
+    ],
+    "Feature6": [
+      "r.Fog 0",
+      "r.VolumetricFog 0",
+      "r.LocalFogVolume 0"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": true
+  },
+  {
+    "ID": 100117,
+    "OptionLoad": [
+      20,
+      15,
+      10,
+      0
+    ],
+    "ExeOrder": 10,
+    "Feature0": [
+      "r.LightShaftQuality 1",
+      "r.LightShaftDownSampleFactor 1",
+      "r.LightShaftBlurPasses 4",
+      "r.LightShaftRenderToSeparateTranslucency 1"
+    ],
+    "Feature1": [
+      "r.LightShaftQuality 1",
+      "r.LightShaftDownSampleFactor 2",
+      "r.LightShaftBlurPasses 3",
+      "r.LightShaftRenderToSeparateTranslucency 0"
+    ],
+    "Feature2": [
+      "r.LightShaftQuality 1",
+      "r.LightShaftDownSampleFactor 2",
+      "r.LightShaftBlurPasses 2",
+      "r.LightShaftRenderToSeparateTranslucency 0"
+    ],
+    "Feature3": [
+      "r.LightShaftQuality 0"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": true
+  },
+  {
+    "ID": 100118,
+    "OptionLoad": [
+      200,
+      150,
+      110,
+      80,
+      40,
+      0
+    ],
+    "ExeOrder": 1,
+    "Feature0": [
+      "sg.ReflectionQuality 5"
+    ],
+    "Feature1": [
+      "sg.ReflectionQuality 4"
+    ],
+    "Feature2": [
+      "sg.ReflectionQuality 3"
+    ],
+    "Feature3": [
+      "sg.ReflectionQuality 2"
+    ],
+    "Feature4": [
+      "sg.ReflectionQuality 1"
+    ],
+    "Feature5": [
+      "sg.ReflectionQuality 0"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": true
+  },
+  {
+    "ID": 100201,
+    "ExeOrder": 12,
+    "Feature0": [
+      "r.ScreenPercentage 90",
+      "r.NGX.DLSS.Preset 11",
+      "r.XeSS.Quality 5"
+    ],
+    "Feature1": [
+      "r.ScreenPercentage 75",
+      "r.NGX.DLSS.Preset 11",
+      "r.XeSS.Quality 3"
+    ],
+    "Feature2": [
+      "r.ScreenPercentage 66.66",
+      "r.NGX.DLSS.Preset 11",
+      "r.XeSS.Quality 2"
+    ],
+    "Feature3": [
+      "r.ScreenPercentage 50",
+      "r.NGX.DLSS.Preset 13",
+      "r.XeSS.Quality 1"
+    ],
+    "Feature4": [
+      "r.ScreenPercentage 33.33",
+      "r.NGX.DLSS.Preset 12",
+      "r.XeSS.Quality 0"
+    ],
+    "LinkageTrigger": [
+      100205,
+      101124
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100205,
+    "OptionLoad": [
+      250,
+      190,
+      130,
+      100,
+      70,
+      60,
+      40,
+      25
+    ],
+    "ExeOrder": 12,
+    "Feature0": [
+      "r.BaseHeightScreenPercentage 0 1600",
+      "r.RayTracing.BaseHeightScreenPercentage 0 1440"
+    ],
+    "Feature1": [
+      "r.BaseHeightScreenPercentage 0 1440",
+      "r.RayTracing.BaseHeightScreenPercentage 0 1280"
+    ],
+    "Feature2": [
+      "r.BaseHeightScreenPercentage 0 1280",
+      "r.RayTracing.BaseHeightScreenPercentage 0 1200"
+    ],
+    "Feature3": [
+      "r.BaseHeightScreenPercentage 0 1080",
+      "r.RayTracing.BaseHeightScreenPercentage 0 1080"
+    ],
+    "Feature4": [
+      "r.BaseHeightScreenPercentage 0 960",
+      "r.RayTracing.BaseHeightScreenPercentage 0 720"
+    ],
+    "Feature5": [
+      "r.BaseHeightScreenPercentage 0 720",
+      "r.RayTracing.BaseHeightScreenPercentage 0 540"
+    ],
+    "Feature6": [
+      "r.BaseHeightScreenPercentage 0 540",
+      "r.RayTracing.BaseHeightScreenPercentage 0 480"
+    ],
+    "Feature7": [
+      "r.BaseHeightScreenPercentage 0 480",
+      "r.RayTracing.BaseHeightScreenPercentage 0 360"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100202,
+    "ExeOrder": 13,
+    "Feature0": [
+      "r.Streamline.DLSSG.Enable 0",
+      "r.FidelityFX.FI.Enabled 0",
+      "r.XeFG.Enabled 0"
+    ],
+    "Feature1": [
+      "r.Streamline.DLSSG.Enable 1",
+      "r.FidelityFX.FI.Enabled 0",
+      "r.XeFG.Enabled 0"
+    ],
+    "Feature2": [
+      "r.Streamline.DLSSG.Enable 0",
+      "r.FidelityFX.FI.Enabled 0",
+      "r.XeFG.Enabled 1"
+    ],
+    "Feature3": [
+      "r.Streamline.DLSSG.Enable 0",
+      "r.FidelityFX.FI.Enabled 1",
+      "r.XeFG.Enabled 0"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100203,
+    "ExeOrder": 13,
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100125,
+    "OptionLoad": [
+      40,
+      0
+    ],
+    "ExeOrder": 1,
+    "Feature0": [
+      "r.DepthOfFieldQuality 2"
+    ],
+    "Feature1": [
+      "r.DepthOfFieldQuality 0"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100206,
+    "ExeOrder": 14,
+    "Feature0": [
+      "r.Streamline.DLSSG.Enable 3"
+    ],
+    "Feature1": [
+      "r.Streamline.DLSSG.Enable 1",
+      "r.Streamline.DLSSG.FramesToGenerate 1",
+      "r.XeFG.MaxInterpolatedFrames 1"
+    ],
+    "Feature2": [
+      "r.Streamline.DLSSG.Enable 1",
+      "r.Streamline.DLSSG.FramesToGenerate 2",
+      "r.XeFG.MaxInterpolatedFrames 2"
+    ],
+    "Feature3": [
+      "r.Streamline.DLSSG.Enable 1",
+      "r.Streamline.DLSSG.FramesToGenerate 3",
+      "r.XeFG.MaxInterpolatedFrames 3"
+    ],
+    "Feature4": [
+      "r.Streamline.DLSSG.Enable 1",
+      "r.Streamline.DLSSG.FramesToGenerate 4"
+    ],
+    "Feature5": [
+      "r.Streamline.DLSSG.Enable 1",
+      "r.Streamline.DLSSG.FramesToGenerate 5"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100123,
+    "OptionLoad": [
+      30,
+      24,
+      18,
+      12,
+      6,
+      0
+    ],
+    "ExeOrder": 1,
+    "Feature0": [
+      "sg.texturequality 4"
+    ],
+    "Feature1": [
+      "sg.texturequality 3"
+    ],
+    "Feature2": [
+      "sg.texturequality 2"
+    ],
+    "Feature3": [
+      "sg.texturequality 1"
+    ],
+    "Feature4": [
+      "sg.texturequality 0"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": true
+  },
+  {
+    "ID": 101007,
+    "ExeOrder": 1,
+    "Feature0": [
+      "r.CustomScreenPercentage 0"
+    ],
+    "Feature1": [
+      "r.CustomScreenPercentage 0"
+    ],
+    "Feature2": [
+      "r.CustomScreenPercentage 0"
+    ],
+    "Feature3": [
+      "r.CustomScreenPercentage 0"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 101009,
+    "ExeOrder": 15,
+    "Feature0": [
+      "r.Nanite 1",
+      "r.Shadow.Virtual.Enable 1",
+      "r.Shadow.BatchPerObjectShadowProjection.Enable 1",
+      "r.Shadow.BatchSpotLights.ActiveThreshold 0"
+    ],
+    "Feature1": [
+      "r.Nanite 0",
+      "r.Shadow.Virtual.Enable 0",
+      "r.Shadow.BatchPerObjectShadowProjection.Enable 1",
+      "r.Shadow.BatchSpotLights.ActiveThreshold 0"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100120,
+    "ExeOrder": 1,
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100131,
+    "ExeOrder": 1,
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 101011,
+    "ExeOrder": 1,
+    "Feature0": [
+      "wp.Runtime.SpatialHashLoadingRangeScale=(MainGrid=1.0,Middle=1.0)"
+    ],
+    "Feature1": [
+      "wp.Runtime.SpatialHashLoadingRangeScale=(MainGrid=0.85,Middle=1.0)"
+    ],
+    "Feature2": [
+      "wp.Runtime.SpatialHashLoadingRangeScale=(MainGrid=0.85,Middle=0.85)"
+    ],
+    "Feature3": [
+      "wp.Runtime.SpatialHashLoadingRangeScale=(MainGrid=0.85,Middle=0.7)"
+    ],
+    "Feature4": [
+      "wp.Runtime.SpatialHashLoadingRangeScale=(MainGrid=0.7,Middle=0.7)"
+    ],
+    "Feature5": [
+      "wp.Runtime.SpatialHashLoadingRangeScale=(MainGrid=0.5,Middle=0.7)"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 101012,
+    "ExeOrder": 14,
+    "Feature0": [
+      "r.Shadow.PerObjectCastShadow.FilterMethod 1",
+      "r.Shadow.StaticMeshLODBias 1",
+      "r.LightMaxDrawDistanceUseXY 1"
+    ],
+    "Feature1": [
+      "r.Shadow.PerObjectCastShadow.FilterMethod 0",
+      "r.Shadow.BatchPerObjectShadowProjection.BleedShadow 1",
+      "r.Shadow.StaticMeshLODBias 1",
+      "r.LightMaxDrawDistanceUseXY 1"
+    ],
+    "Feature2": [
+      "r.Shadow.PerObjectCastShadow.FilterMethod 0",
+      "r.Shadow.BatchPerObjectShadowProjection.BleedShadow 0",
+      "r.Shadow.StaticMeshLODBias 1",
+      "r.LightMaxDrawDistanceUseXY 0"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 101014,
+    "ExeOrder": 15,
+    "Feature0": [
+      "fx.Niagara.QualityLevel 3"
+    ],
+    "Feature1": [
+      "fx.Niagara.QualityLevel 2"
+    ],
+    "Feature2": [
+      "fx.Niagara.QualityLevel 1"
+    ],
+    "Feature3": [
+      "fx.Niagara.QualityLevel 0"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 101015,
+    "ExeOrder": 15,
+    "Feature0": [
+      "r.EmitterSpawnRateScale 1.0"
+    ],
+    "Feature1": [
+      "r.EmitterSpawnRateScale 0.9"
+    ],
+    "Feature2": [
+      "r.EmitterSpawnRateScale 0.8"
+    ],
+    "Feature3": [
+      "r.EmitterSpawnRateScale 0.6"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 101016,
+    "ExeOrder": 1,
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 101017,
+    "ExeOrder": 1,
+    "Feature0": [
+      "r.Nanite.DisableForever 1"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 101018,
+    "ExeOrder": 2,
+    "Feature0": [
+      "r.MaterialQualityLevel 1",
+      "r.DetailMode 3"
+    ],
+    "Feature1": [
+      "r.MaterialQualityLevel 0",
+      "r.DetailMode 2"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100122,
+    "ExeOrder": 1,
+    "Feature0": [
+      "r.MotionBlurQuality 4",
+      "r.MotionBlur.HalfResGather 0"
+    ],
+    "Feature1": [
+      "r.MotionBlurQuality 0"
+    ],
+    "Platforms": [
+      "PS5"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 101124,
+    "ExeOrder": 13,
+    "Feature0": [
+      "r.RefractionQuality 1"
+    ],
+    "Feature1": [
+      "r.NGX.DLSS.Preset 6",
+      "r.RefractionQuality 0"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 101125,
+    "ExeOrder": 14,
+    "Feature0": [
+      "r.AntiAliasingMethod 4"
+    ],
+    "Feature1": [
+      "r.AntiAliasingMethod 2"
+    ],
+    "Platforms": [
+      "Win64"
+    ],
+    "GCQualityToCustom": false
+  }
+]

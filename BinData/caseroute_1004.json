@@ -1,0 +1,146 @@
+[
+  {
+    "ID": 1,
+    "StartNodeName": "MainStage",
+    "EndNodeName": "1004301",
+    "Remark": "Board_Conclusion"
+  },
+  {
+    "ID": 2,
+    "StartNodeName": "MainStage",
+    "EndNodeName": "1004302",
+    "Remark": "Board_Conclusion"
+  },
+  {
+    "ID": 3,
+    "StartNodeName": "1004301",
+    "EndNodeName": "1004201",
+    "PathPointIDList": [
+      14
+    ],
+    "PostPathPointIDList": [
+      14
+    ],
+    "Remark": "Conclusion_Clue"
+  },
+  {
+    "ID": 4,
+    "StartNodeName": "1004301",
+    "EndNodeName": "1004202",
+    "Remark": "Conclusion_Clue"
+  },
+  {
+    "ID": 5,
+    "StartNodeName": "1004301",
+    "EndNodeName": "1004203",
+    "PathPointIDList": [
+      14
+    ],
+    "PostPathPointIDList": [
+      14
+    ],
+    "Remark": "Conclusion_Clue"
+  },
+  {
+    "ID": 6,
+    "StartNodeName": "1004201",
+    "EndNodeName": "1004303",
+    "PathPointIDList": [
+      16
+    ],
+    "PrePathPointIDList": [
+      16
+    ],
+    "Remark": "Clue_Conclusion"
+  },
+  {
+    "ID": 7,
+    "StartNodeName": "1004202",
+    "EndNodeName": "1004303",
+    "Remark": "Clue_Conclusion"
+  },
+  {
+    "ID": 8,
+    "StartNodeName": "1004303",
+    "EndNodeName": "1004305",
+    "PathPointIDList": [
+      18
+    ],
+    "PrePathPointIDList": [
+      18
+    ],
+    "Remark": "Conclusion_Conclusion"
+  },
+  {
+    "ID": 9,
+    "StartNodeName": "1004304",
+    "EndNodeName": "1004305",
+    "PathPointIDList": [
+      18
+    ],
+    "PrePathPointIDList": [
+      18
+    ],
+    "Remark": "Conclusion_Conclusion"
+  },
+  {
+    "ID": 10,
+    "StartNodeName": "1004302",
+    "EndNodeName": "1004204",
+    "PathPointIDList": [
+      15
+    ],
+    "PostPathPointIDList": [
+      15
+    ],
+    "Remark": "Conclusion_Clue"
+  },
+  {
+    "ID": 11,
+    "StartNodeName": "1004302",
+    "EndNodeName": "1004205",
+    "PathPointIDList": [
+      15
+    ],
+    "PostPathPointIDList": [
+      15
+    ],
+    "Remark": "Conclusion_Clue"
+  },
+  {
+    "ID": 12,
+    "StartNodeName": "1004203",
+    "EndNodeName": "1004303",
+    "PathPointIDList": [
+      16
+    ],
+    "PrePathPointIDList": [
+      16
+    ],
+    "Remark": "Clue_Conclusion"
+  },
+  {
+    "ID": 13,
+    "StartNodeName": "1004204",
+    "EndNodeName": "1004304",
+    "PathPointIDList": [
+      17
+    ],
+    "PrePathPointIDList": [
+      17
+    ],
+    "Remark": "Clue_Conclusion"
+  },
+  {
+    "ID": 14,
+    "StartNodeName": "1004205",
+    "EndNodeName": "1004304",
+    "PathPointIDList": [
+      17
+    ],
+    "PrePathPointIDList": [
+      17
+    ],
+    "Remark": "Clue_Conclusion"
+  }
+]

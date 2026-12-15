@@ -1,0 +1,2071 @@
+[
+  {
+    "ID": 25,
+    "TextID": 0,
+    "SpeakerID": 0,
+    "CameraCurveIDs": [
+      14
+    ],
+    "ContentTime": 1,
+    "bChangeContentTime": false,
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "CameraCurveDelayTimes": [
+      0
+    ],
+    "bCancelCameraPostProcessing": false,
+    "TODPresetID": 20,
+    "bPersistentTOD": false,
+    "bNotInterruptAnim": false,
+    "bAddStreamingSource": false
+  },
+  {
+    "ID": 1,
+    "TextID": 0,
+    "SpeakerID": 12,
+    "CameraCurveIDs": [
+      1,
+      15
+    ],
+    "ContentTime": 3,
+    "bChangeContentTime": false,
+    "AnimationStateSpeakerIDs": [
+      38,
+      12
+    ],
+    "AnimationStates": [
+      "Sit",
+      "Sit"
+    ],
+    "UIStyle": 10000,
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "ShiftedSpeakerIDs": [
+      1,
+      38,
+      3619,
+      12
+    ],
+    "ShiftedToSlotIDs": [
+      0,
+      4,
+      0,
+      4
+    ],
+    "ShiftedTimes": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "ShiftStartSlotIDs": [
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "ShiftDelayTimes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "AnimationStateDelayTimes": [
+      0,
+      0
+    ],
+    "CameraCurveDelayTimes": [
+      0,
+      1.466667
+    ],
+    "PostProcessingProfileNameIDs": [
+      5
+    ],
+    "PostProcessingConfigIDs": [
+      1
+    ],
+    "PostProcessingDelayTimes": [
+      0
+    ],
+    "bCancelCameraPostProcessing": false,
+    "ResetPhysicsSpeakerIDs": [
+      38
+    ],
+    "ResetPhysicsDelayTimes": [
+      0
+    ],
+    "ShiftProgressCurveIDs": [
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "TODPresetID": 20,
+    "bPersistentTOD": true,
+    "ShiftPositionModes": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "TranslateSpeeds": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bNotInterruptAnim": false,
+    "AnimRootCurveIDs": [
+      3,
+      14,
+      2,
+      13
+    ],
+    "AnimStateBlendTimes": [
+      0,
+      0
+    ],
+    "AnimStateBlendInTypes": [
+      0,
+      0
+    ],
+    "bAddStreamingSource": false
+  },
+  {
+    "ID": 2,
+    "TextID": 0,
+    "SpeakerID": 12,
+    "CameraCurveIDs": [
+      16
+    ],
+    "ContentTime": 3,
+    "bChangeContentTime": false,
+    "UIStyle": 10000,
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "CameraCurveDelayTimes": [
+      0
+    ],
+    "PostProcessingProfileNameIDs": [
+      5
+    ],
+    "PostProcessingConfigIDs": [
+      2
+    ],
+    "PostProcessingDelayTimes": [
+      0
+    ],
+    "bCancelCameraPostProcessing": false,
+    "bPersistentTOD": false,
+    "bNotInterruptAnim": false,
+    "bAddStreamingSource": false
+  },
+  {
+    "ID": 3,
+    "TextID": 3,
+    "SpeakerID": 12,
+    "CameraCurveIDs": [
+      10
+    ],
+    "ContentTime": 7,
+    "bChangeContentTime": false,
+    "SpeakerName": 3,
+    "EmotionSpeakerIDs": [
+      12
+    ],
+    "Emotions": [
+      "Sad"
+    ],
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "EmotionDelayTimes": [
+      0
+    ],
+    "CameraCurveDelayTimes": [
+      0
+    ],
+    "PostProcessingProfileNameIDs": [
+      5
+    ],
+    "PostProcessingConfigIDs": [
+      3
+    ],
+    "PostProcessingDelayTimes": [
+      0
+    ],
+    "bCancelCameraPostProcessing": false,
+    "bPlayMouthAnim": [
+      true
+    ],
+    "bPersistentTOD": false,
+    "LookAtCurveIDs": [
+      1
+    ],
+    "LookAtCurveSpeakerIDs": [
+      12
+    ],
+    "LookAtCurveDelayTimes": [
+      0
+    ],
+    "EmotionActionSpeakerIDs": [
+      12
+    ],
+    "EmotionActionDelayTimes": [
+      0
+    ],
+    "EmotionActionModes": [
+      3
+    ],
+    "DesiredEmotionActions": [
+      "None"
+    ],
+    "EmotionActionBlendInTimes": [
+      0.2
+    ],
+    "EmotionActionBlendOutTimes": [
+      0.3
+    ],
+    "EmotionActionLoopWinks": [
+      false
+    ],
+    "EmotionActionWinkIntervalTimes": [
+      0.5
+    ],
+    "EmotionActionPlayRates": [
+      1
+    ],
+    "bNotInterruptAnim": false,
+    "EmotionActionPreStates": [
+      "Natural"
+    ],
+    "EmotionActionCurStates": [
+      "Sad"
+    ],
+    "EmotionStateBlendTimes": [
+      0
+    ],
+    "EmotionStateBlendInTypes": [
+      0
+    ],
+    "bAddStreamingSource": false,
+    "EmotionActionBlendInTypes": [
+      0
+    ],
+    "EmotionActionBlendOutTypes": [
+      0
+    ],
+    "EmotionActionPlayRanges": [
+      {
+        "items": [
+          "FVector2D",
+          "0.000000",
+          "0.000000"
+        ]
+      }
+    ]
+  },
+  {
+    "ID": 4,
+    "TextID": 4,
+    "SpeakerID": 38,
+    "CameraCurveIDs": [
+      2
+    ],
+    "ContentTime": 6.483333,
+    "bChangeContentTime": false,
+    "SpeakerName": 113,
+    "EmotionSpeakerIDs": [
+      38
+    ],
+    "Emotions": [
+      "Hate"
+    ],
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "ShiftedSpeakerIDs": [
+      38,
+      12
+    ],
+    "ShiftedToSlotIDs": [
+      4,
+      4
+    ],
+    "ShiftedTimes": [
+      6.483333,
+      6.483333
+    ],
+    "ShiftStartSlotIDs": [
+      -1,
+      -1
+    ],
+    "ShiftDelayTimes": [
+      0,
+      0
+    ],
+    "EmotionDelayTimes": [
+      1.75
+    ],
+    "CameraCurveDelayTimes": [
+      0
+    ],
+    "PostProcessingProfileNameIDs": [
+      5
+    ],
+    "PostProcessingConfigIDs": [
+      4
+    ],
+    "PostProcessingDelayTimes": [
+      0
+    ],
+    "bCancelCameraPostProcessing": false,
+    "bPlayMouthAnim": [
+      true
+    ],
+    "ResetPhysicsSpeakerIDs": [
+      38,
+      12
+    ],
+    "ResetPhysicsDelayTimes": [
+      0,
+      0
+    ],
+    "ShiftProgressCurveIDs": [
+      -1,
+      -1
+    ],
+    "bPersistentTOD": false,
+    "EmotionActionSpeakerIDs": [
+      38
+    ],
+    "EmotionActionDelayTimes": [
+      1.75
+    ],
+    "EmotionActionModes": [
+      3
+    ],
+    "DesiredEmotionActions": [
+      "None"
+    ],
+    "EmotionActionBlendInTimes": [
+      0.2
+    ],
+    "EmotionActionBlendOutTimes": [
+      0.3
+    ],
+    "EmotionActionLoopWinks": [
+      false
+    ],
+    "EmotionActionWinkIntervalTimes": [
+      0.5
+    ],
+    "ShiftPositionModes": [
+      5,
+      5
+    ],
+    "TranslateSpeeds": [
+      0,
+      0
+    ],
+    "EmotionActionPlayRates": [
+      1
+    ],
+    "bNotInterruptAnim": false,
+    "EmotionActionPreStates": [
+      "Natural"
+    ],
+    "EmotionActionCurStates": [
+      "Hate"
+    ],
+    "AnimRootCurveIDs": [
+      11,
+      15
+    ],
+    "EmotionStateBlendTimes": [
+      0
+    ],
+    "EmotionStateBlendInTypes": [
+      0
+    ],
+    "bAddStreamingSource": false,
+    "EmotionActionBlendInTypes": [
+      0
+    ],
+    "EmotionActionBlendOutTypes": [
+      0
+    ],
+    "EmotionActionPlayRanges": [
+      {
+        "items": [
+          "FVector2D",
+          "0.000000",
+          "0.000000"
+        ]
+      }
+    ]
+  },
+  {
+    "ID": 5,
+    "TextID": 0,
+    "SpeakerID": 38,
+    "CameraCurveIDs": [
+      11
+    ],
+    "ContentTime": 3,
+    "bChangeContentTime": false,
+    "EmotionSpeakerIDs": [
+      38
+    ],
+    "Emotions": [
+      "Smile"
+    ],
+    "UIStyle": 10000,
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "ShiftedSpeakerIDs": [
+      38
+    ],
+    "ShiftedToSlotIDs": [
+      4
+    ],
+    "ShiftedTimes": [
+      3
+    ],
+    "ShiftStartSlotIDs": [
+      -1
+    ],
+    "ShiftDelayTimes": [
+      0
+    ],
+    "EmotionDelayTimes": [
+      1.583333
+    ],
+    "CameraCurveDelayTimes": [
+      0
+    ],
+    "PostProcessingProfileNameIDs": [
+      5
+    ],
+    "PostProcessingConfigIDs": [
+      5
+    ],
+    "PostProcessingDelayTimes": [
+      0
+    ],
+    "bCancelCameraPostProcessing": false,
+    "bPlayMouthAnim": [
+      true
+    ],
+    "ResetPhysicsSpeakerIDs": [
+      38
+    ],
+    "ResetPhysicsDelayTimes": [
+      0
+    ],
+    "ShiftProgressCurveIDs": [
+      -1
+    ],
+    "bPersistentTOD": false,
+    "LookAtCurveIDs": [
+      2
+    ],
+    "LookAtCurveSpeakerIDs": [
+      38
+    ],
+    "LookAtCurveDelayTimes": [
+      0
+    ],
+    "EmotionActionSpeakerIDs": [
+      38
+    ],
+    "EmotionActionDelayTimes": [
+      1.583333
+    ],
+    "EmotionActionModes": [
+      3
+    ],
+    "DesiredEmotionActions": [
+      "None"
+    ],
+    "EmotionActionBlendInTimes": [
+      0.2
+    ],
+    "EmotionActionBlendOutTimes": [
+      0.3
+    ],
+    "EmotionActionLoopWinks": [
+      false
+    ],
+    "EmotionActionWinkIntervalTimes": [
+      0.5
+    ],
+    "ShiftPositionModes": [
+      5
+    ],
+    "TranslateSpeeds": [
+      0
+    ],
+    "EmotionActionPlayRates": [
+      1
+    ],
+    "bNotInterruptAnim": false,
+    "EmotionActionPreStates": [
+      "Hate"
+    ],
+    "EmotionActionCurStates": [
+      "Smile"
+    ],
+    "AnimRootCurveIDs": [
+      6
+    ],
+    "EmotionStateBlendTimes": [
+      0
+    ],
+    "EmotionStateBlendInTypes": [
+      0
+    ],
+    "bAddStreamingSource": false,
+    "EmotionActionBlendInTypes": [
+      0
+    ],
+    "EmotionActionBlendOutTypes": [
+      0
+    ],
+    "EmotionActionPlayRanges": [
+      {
+        "items": [
+          "FVector2D",
+          "0.000000",
+          "0.000000"
+        ]
+      }
+    ]
+  },
+  {
+    "ID": 6,
+    "TextID": 6,
+    "SpeakerID": 38,
+    "CameraCurveIDs": [
+      12
+    ],
+    "ContentTime": 4.15,
+    "bChangeContentTime": false,
+    "SpeakerName": 113,
+    "BodyAnimationSpeakerIDs": [
+      38
+    ],
+    "BodyAnimationTableIndices": [
+      0
+    ],
+    "BodyAnimationIsLoops": [
+      0
+    ],
+    "AnimationStateSpeakerIDs": [
+      38
+    ],
+    "AnimationStates": [
+      "Natural"
+    ],
+    "AnimActionSpeakerIDs": [
+      38
+    ],
+    "AnimActions": [
+      "None"
+    ],
+    "BodyAnimationBlendTimes": [
+      0.4,
+      0
+    ],
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "BodyAnimationDelayTimes": [
+      3.1
+    ],
+    "ShiftedSpeakerIDs": [
+      38
+    ],
+    "ShiftedToSlotIDs": [
+      0
+    ],
+    "ShiftedTimes": [
+      2.55
+    ],
+    "ShiftStartSlotIDs": [
+      -1
+    ],
+    "ShiftDelayTimes": [
+      1.6
+    ],
+    "AnimationStateDelayTimes": [
+      1.6
+    ],
+    "CameraCurveDelayTimes": [
+      1.6
+    ],
+    "AnimationActionDelayTimes": [
+      0.633333
+    ],
+    "bCancelCameraPostProcessing": false,
+    "ResetPhysicsSpeakerIDs": [
+      38
+    ],
+    "ResetPhysicsDelayTimes": [
+      1.6
+    ],
+    "ShiftProgressCurveIDs": [
+      -1
+    ],
+    "BodyAnimationPlayRates": [
+      1
+    ],
+    "BodyAnimationPlayRanges": [
+      {
+        "items": [
+          "FVector2D",
+          "2.033333",
+          "3.083333"
+        ]
+      }
+    ],
+    "AnimActionPlayRates": [
+      1
+    ],
+    "ActionModes": [
+      5
+    ],
+    "AnimActionBlendTimes": [
+      0.3,
+      0.3
+    ],
+    "bPersistentTOD": false,
+    "LookAtCurveIDs": [
+      3,
+      4
+    ],
+    "LookAtCurveSpeakerIDs": [
+      38,
+      38
+    ],
+    "LookAtCurveDelayTimes": [
+      0,
+      1.6
+    ],
+    "ShiftPositionModes": [
+      5
+    ],
+    "TranslateSpeeds": [
+      0
+    ],
+    "AnimActionPlayRanges": [
+      {
+        "items": [
+          "FVector2D",
+          "0.000000",
+          "0.000000"
+        ]
+      }
+    ],
+    "bNotInterruptAnim": false,
+    "AnimActionBlendOutTypes": [
+      0
+    ],
+    "AnimActionBlendInTypes": [
+      0
+    ],
+    "AnimActionPreStates": [
+      "Sit"
+    ],
+    "AnimActionCurStates": [
+      "Sit"
+    ],
+    "AnimRootCurveIDs": [
+      7
+    ],
+    "AnimStateBlendTimes": [
+      0
+    ],
+    "AnimStateBlendInTypes": [
+      0
+    ],
+    "bAddStreamingSource": false
+  },
+  {
+    "ID": 7,
+    "TextID": 0,
+    "SpeakerID": 3619,
+    "CameraCurveIDs": [
+      3
+    ],
+    "ContentTime": 3,
+    "bChangeContentTime": false,
+    "BodyAnimationSpeakerIDs": [
+      3619
+    ],
+    "BodyAnimationTableIndices": [
+      2
+    ],
+    "BodyAnimationIsLoops": [
+      0
+    ],
+    "UIStyle": 10000,
+    "BodyAnimationBlendTimes": [
+      0,
+      0
+    ],
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "BodyAnimationDelayTimes": [
+      0
+    ],
+    "ShiftedSpeakerIDs": [
+      3619
+    ],
+    "ShiftedToSlotIDs": [
+      4
+    ],
+    "ShiftedTimes": [
+      2.25
+    ],
+    "ShiftStartSlotIDs": [
+      -1
+    ],
+    "ShiftDelayTimes": [
+      0
+    ],
+    "CameraCurveDelayTimes": [
+      0
+    ],
+    "bCancelCameraPostProcessing": false,
+    "ResetPhysicsSpeakerIDs": [
+      3619
+    ],
+    "ResetPhysicsDelayTimes": [
+      0
+    ],
+    "ShiftProgressCurveIDs": [
+      -1
+    ],
+    "BodyAnimationPlayRates": [
+      0.8
+    ],
+    "BodyAnimationPlayRanges": [
+      {
+        "items": [
+          "FVector2D",
+          "1.183333",
+          "2.973333"
+        ]
+      }
+    ],
+    "bPersistentTOD": false,
+    "ShiftPositionModes": [
+      5
+    ],
+    "TranslateSpeeds": [
+      0
+    ],
+    "bNotInterruptAnim": false,
+    "AnimRootCurveIDs": [
+      8
+    ],
+    "bAddStreamingSource": false
+  },
+  {
+    "ID": 8,
+    "TextID": 8,
+    "SpeakerID": 3619,
+    "CameraCurveIDs": [
+      13,
+      4
+    ],
+    "ContentTime": 7.55,
+    "bChangeContentTime": false,
+    "SpeakerName": 1083,
+    "BodyAnimationSpeakerIDs": [
+      3619,
+      3619
+    ],
+    "BodyAnimationTableIndices": [
+      3,
+      4
+    ],
+    "BodyAnimationIsLoops": [
+      0,
+      0
+    ],
+    "BodyAnimationBlendTimes": [
+      0,
+      0.4,
+      0.3,
+      0
+    ],
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "BodyAnimationDelayTimes": [
+      0,
+      6.783333
+    ],
+    "ShiftedSpeakerIDs": [
+      3619
+    ],
+    "ShiftedToSlotIDs": [
+      4
+    ],
+    "ShiftedTimes": [
+      7.55
+    ],
+    "ShiftStartSlotIDs": [
+      -1
+    ],
+    "ShiftDelayTimes": [
+      0
+    ],
+    "CameraCurveDelayTimes": [
+      0,
+      3.033333
+    ],
+    "bCancelCameraPostProcessing": false,
+    "ResetPhysicsSpeakerIDs": [
+      3619
+    ],
+    "ResetPhysicsDelayTimes": [
+      0
+    ],
+    "ShiftProgressCurveIDs": [
+      -1
+    ],
+    "BodyAnimationPlayRates": [
+      1,
+      1
+    ],
+    "BodyAnimationPlayRanges": [
+      {
+        "items": [
+          "FVector2D",
+          "4.633333",
+          "7.666667"
+        ]
+      },
+      {
+        "items": [
+          "FVector2D",
+          "0.000000",
+          "1.600000"
+        ]
+      }
+    ],
+    "bPersistentTOD": false,
+    "ShiftPositionModes": [
+      5
+    ],
+    "TranslateSpeeds": [
+      0
+    ],
+    "bNotInterruptAnim": false,
+    "AnimRootCurveIDs": [
+      17
+    ],
+    "bAddStreamingSource": false
+  },
+  {
+    "ID": 9,
+    "TextID": 9,
+    "SpeakerID": 3619,
+    "CameraCurveIDs": [
+      19
+    ],
+    "ContentTime": 8.85,
+    "bChangeContentTime": false,
+    "SpeakerName": 1083,
+    "BodyAnimationSpeakerIDs": [
+      3619
+    ],
+    "BodyAnimationTableIndices": [
+      1
+    ],
+    "BodyAnimationIsLoops": [
+      0
+    ],
+    "BodyAnimationBlendTimes": [
+      0,
+      0
+    ],
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "BodyAnimationDelayTimes": [
+      0.833333
+    ],
+    "ShiftedSpeakerIDs": [
+      3619
+    ],
+    "ShiftedToSlotIDs": [
+      4
+    ],
+    "ShiftedTimes": [
+      8.016666
+    ],
+    "ShiftStartSlotIDs": [
+      -1
+    ],
+    "ShiftDelayTimes": [
+      0.833333
+    ],
+    "CameraCurveDelayTimes": [
+      0.833333
+    ],
+    "bCancelCameraPostProcessing": false,
+    "ResetPhysicsSpeakerIDs": [
+      3619
+    ],
+    "ResetPhysicsDelayTimes": [
+      0.833333
+    ],
+    "ShiftProgressCurveIDs": [
+      -1
+    ],
+    "BodyAnimationPlayRates": [
+      0.7
+    ],
+    "BodyAnimationPlayRanges": [
+      {
+        "items": [
+          "FVector2D",
+          "1.213333",
+          "6.825000"
+        ]
+      }
+    ],
+    "bPersistentTOD": false,
+    "ShiftPositionModes": [
+      5
+    ],
+    "TranslateSpeeds": [
+      0
+    ],
+    "bNotInterruptAnim": false,
+    "AnimRootCurveIDs": [
+      20
+    ],
+    "bAddStreamingSource": false
+  },
+  {
+    "ID": 10,
+    "TextID": 10,
+    "SpeakerID": 3619,
+    "CameraCurveIDs": [
+      18
+    ],
+    "ContentTime": 3.25,
+    "bChangeContentTime": false,
+    "SpeakerName": 1083,
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "ShiftedSpeakerIDs": [
+      3619
+    ],
+    "ShiftedToSlotIDs": [
+      4
+    ],
+    "ShiftedTimes": [
+      3.25
+    ],
+    "ShiftStartSlotIDs": [
+      -1
+    ],
+    "ShiftDelayTimes": [
+      0
+    ],
+    "CameraCurveDelayTimes": [
+      0
+    ],
+    "bCancelCameraPostProcessing": false,
+    "ResetPhysicsSpeakerIDs": [
+      3619
+    ],
+    "ResetPhysicsDelayTimes": [
+      0
+    ],
+    "ShiftProgressCurveIDs": [
+      -1
+    ],
+    "bPersistentTOD": false,
+    "ShiftPositionModes": [
+      5
+    ],
+    "TranslateSpeeds": [
+      0
+    ],
+    "bNotInterruptAnim": false,
+    "AnimRootCurveIDs": [
+      19
+    ],
+    "bAddStreamingSource": false
+  },
+  {
+    "ID": 11,
+    "TextID": 11,
+    "SpeakerID": 3619,
+    "CameraCurveIDs": [
+      20
+    ],
+    "ContentTime": 7.183333,
+    "bChangeContentTime": false,
+    "SpeakerName": 1083,
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "CameraCurveDelayTimes": [
+      0
+    ],
+    "bCancelCameraPostProcessing": false,
+    "bPersistentTOD": false,
+    "bNotInterruptAnim": false,
+    "bAddStreamingSource": false
+  },
+  {
+    "ID": 12,
+    "TextID": 0,
+    "SpeakerID": 1,
+    "CameraCurveIDs": [
+      5
+    ],
+    "ContentTime": 3,
+    "bChangeContentTime": false,
+    "AnimationStateSpeakerIDs": [
+      1
+    ],
+    "AnimationStates": [
+      "SitChinRest"
+    ],
+    "UIStyle": 10000,
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "ShiftedSpeakerIDs": [
+      1
+    ],
+    "ShiftedToSlotIDs": [
+      4
+    ],
+    "ShiftedTimes": [
+      3
+    ],
+    "ShiftStartSlotIDs": [
+      -1
+    ],
+    "ShiftDelayTimes": [
+      0
+    ],
+    "AnimationStateDelayTimes": [
+      0
+    ],
+    "CameraCurveDelayTimes": [
+      0
+    ],
+    "bCancelCameraPostProcessing": false,
+    "ResetPhysicsSpeakerIDs": [
+      1
+    ],
+    "ResetPhysicsDelayTimes": [
+      0
+    ],
+    "ShiftProgressCurveIDs": [
+      -1
+    ],
+    "bPersistentTOD": false,
+    "ShiftPositionModes": [
+      5
+    ],
+    "TranslateSpeeds": [
+      0
+    ],
+    "bNotInterruptAnim": false,
+    "AnimRootCurveIDs": [
+      26
+    ],
+    "AnimStateBlendTimes": [
+      0
+    ],
+    "AnimStateBlendInTypes": [
+      0
+    ],
+    "bAddStreamingSource": false,
+    "DisableWorldActorDelayTimes": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "DisableWorldActorUOLPaths": [
+      "uobj://actor?payload0=/Temp/Game/ArtRes/EnvRes/OpenWorld/PeerageDistrict/LevelInstance/Buildings/Building_Special/STATS/LI_WP_LA_PD_STATS_A_03_LevelInstance_2f7d11a0a18e862e_0.LI_WP_LA_PD_STATS_A_03:PersistentLevel.StaticMeshActor_UAID_74563CC788874AE102_2043508244",
+      "uobj://actor?payload0=/Temp/Game/ArtRes/EnvRes/OpenWorld/PeerageDistrict/LevelInstance/Buildings/Building_Special/STATS/LI_WP_LA_PD_STATS_A_03_LevelInstance_2f7d11a0a18e862e_0.LI_WP_LA_PD_STATS_A_03:PersistentLevel.StaticMeshActor_UAID_74563CC788874AE102_2043542250",
+      "uobj://actor?payload0=/Temp/Game/ArtRes/EnvRes/OpenWorld/PeerageDistrict/LevelInstance/Buildings/Building_Special/STATS/LI_WP_LA_PD_STATS_A_03_LevelInstance_2f7d11a0a18e862e_0.LI_WP_LA_PD_STATS_A_03:PersistentLevel.StaticMeshActor_UAID_74563CC788874AE102_2043514245",
+      "uobj://actor?payload0=/Temp/Game/ArtRes/EnvRes/OpenWorld/PeerageDistrict/LevelInstance/Buildings/Building_Special/STATS/LI_WP_LA_PD_STATS_A_03_LevelInstance_2f7d11a0a18e862e_0.LI_WP_LA_PD_STATS_A_03:PersistentLevel.StaticMeshActor_UAID_74563CC788874AE102_2043537249",
+      "uobj://actor?payload0=/Temp/Game/ArtRes/EnvRes/OpenWorld/PeerageDistrict/LevelInstance/Buildings/Building_Special/STATS/LI_WP_LA_PD_STATS_A_03_LevelInstance_2f7d11a0a18e862e_0.LI_WP_LA_PD_STATS_A_03:PersistentLevel.StaticMeshActor_UAID_74563CC788874AE102_2043520246"
+    ]
+  },
+  {
+    "ID": 13,
+    "TextID": 13,
+    "SpeakerID": 1,
+    "CameraCurveIDs": [
+      24,
+      25
+    ],
+    "ContentTime": 5.35,
+    "bChangeContentTime": false,
+    "SpeakerName": 1,
+    "AnimationStateSpeakerIDs": [
+      1
+    ],
+    "AnimationStates": [
+      "Natural"
+    ],
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "ShiftedSpeakerIDs": [
+      1
+    ],
+    "ShiftedToSlotIDs": [
+      4
+    ],
+    "ShiftedTimes": [
+      5.35
+    ],
+    "ShiftStartSlotIDs": [
+      -1
+    ],
+    "ShiftDelayTimes": [
+      0
+    ],
+    "AnimationStateDelayTimes": [
+      0
+    ],
+    "CameraCurveDelayTimes": [
+      0,
+      2.966667
+    ],
+    "PostProcessingProfileNameIDs": [
+      5
+    ],
+    "PostProcessingConfigIDs": [
+      13
+    ],
+    "PostProcessingDelayTimes": [
+      0
+    ],
+    "bCancelCameraPostProcessing": false,
+    "ResetPhysicsSpeakerIDs": [
+      1
+    ],
+    "ResetPhysicsDelayTimes": [
+      0
+    ],
+    "ShiftProgressCurveIDs": [
+      -1
+    ],
+    "bPersistentTOD": false,
+    "ShiftPositionModes": [
+      5
+    ],
+    "TranslateSpeeds": [
+      0
+    ],
+    "bNotInterruptAnim": false,
+    "AnimRootCurveIDs": [
+      27
+    ],
+    "AnimStateBlendTimes": [
+      0
+    ],
+    "AnimStateBlendInTypes": [
+      0
+    ],
+    "bAddStreamingSource": false
+  },
+  {
+    "ID": 14,
+    "TextID": 14,
+    "SpeakerID": 1,
+    "CameraCurveIDs": [
+      26,
+      27
+    ],
+    "ContentTime": 11.516666,
+    "bChangeContentTime": false,
+    "SpeakerName": 1,
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "CameraCurveDelayTimes": [
+      0,
+      7.2
+    ],
+    "PostProcessingProfileNameIDs": [
+      5
+    ],
+    "PostProcessingConfigIDs": [
+      14
+    ],
+    "PostProcessingDelayTimes": [
+      0
+    ],
+    "bCancelCameraPostProcessing": false,
+    "bPersistentTOD": false,
+    "bNotInterruptAnim": false,
+    "bAddStreamingSource": false
+  },
+  {
+    "ID": 15,
+    "TextID": 15,
+    "SpeakerID": 1,
+    "CameraCurveIDs": [
+      28
+    ],
+    "ContentTime": 8.783334,
+    "bChangeContentTime": false,
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "CameraCurveDelayTimes": [
+      3.383333
+    ],
+    "PostProcessingProfileNameIDs": [
+      5
+    ],
+    "PostProcessingConfigIDs": [
+      15
+    ],
+    "PostProcessingDelayTimes": [
+      0
+    ],
+    "bCancelCameraPostProcessing": false,
+    "bPersistentTOD": false,
+    "bNotInterruptAnim": false,
+    "bAddStreamingSource": false
+  },
+  {
+    "ID": 16,
+    "TextID": 0,
+    "SpeakerID": 1,
+    "CameraCurveIDs": [
+      29
+    ],
+    "ContentTime": 3,
+    "bChangeContentTime": false,
+    "UIStyle": 10000,
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "CameraCurveDelayTimes": [
+      0
+    ],
+    "PostProcessingProfileNameIDs": [
+      5
+    ],
+    "PostProcessingConfigIDs": [
+      16
+    ],
+    "PostProcessingDelayTimes": [
+      0
+    ],
+    "bCancelCameraPostProcessing": false,
+    "bPersistentTOD": false,
+    "bNotInterruptAnim": false,
+    "bAddStreamingSource": false
+  },
+  {
+    "ID": 17,
+    "TextID": 17,
+    "SpeakerID": 1,
+    "CameraCurveIDs": [
+      7,
+      30
+    ],
+    "ContentTime": 7.1,
+    "bChangeContentTime": false,
+    "SpeakerName": 1,
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "ShiftedSpeakerIDs": [
+      1
+    ],
+    "ShiftedToSlotIDs": [
+      4
+    ],
+    "ShiftedTimes": [
+      7.1
+    ],
+    "ShiftStartSlotIDs": [
+      -1
+    ],
+    "ShiftDelayTimes": [
+      0
+    ],
+    "CameraCurveDelayTimes": [
+      0,
+      6.083333
+    ],
+    "PostProcessingProfileNameIDs": [
+      5
+    ],
+    "PostProcessingConfigIDs": [
+      17
+    ],
+    "PostProcessingDelayTimes": [
+      0
+    ],
+    "bCancelCameraPostProcessing": false,
+    "ResetPhysicsSpeakerIDs": [
+      1
+    ],
+    "ResetPhysicsDelayTimes": [
+      0
+    ],
+    "ShiftProgressCurveIDs": [
+      -1
+    ],
+    "bPersistentTOD": false,
+    "ShiftPositionModes": [
+      5
+    ],
+    "TranslateSpeeds": [
+      0
+    ],
+    "bNotInterruptAnim": false,
+    "AnimRootCurveIDs": [
+      28
+    ],
+    "bAddStreamingSource": false
+  },
+  {
+    "ID": 18,
+    "TextID": 18,
+    "SpeakerID": 1,
+    "ContentTime": 6.533333,
+    "bChangeContentTime": false,
+    "SpeakerName": 1,
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "bCancelCameraPostProcessing": false,
+    "bPersistentTOD": false,
+    "bNotInterruptAnim": false,
+    "bAddStreamingSource": false
+  },
+  {
+    "ID": 19,
+    "TextID": 0,
+    "SpeakerID": 38,
+    "CameraCurveIDs": [
+      21
+    ],
+    "ContentTime": 3,
+    "bChangeContentTime": false,
+    "UIStyle": 10000,
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "ShiftedSpeakerIDs": [
+      38
+    ],
+    "ShiftedToSlotIDs": [
+      4
+    ],
+    "ShiftedTimes": [
+      3
+    ],
+    "ShiftStartSlotIDs": [
+      -1
+    ],
+    "ShiftDelayTimes": [
+      0
+    ],
+    "CameraCurveDelayTimes": [
+      0
+    ],
+    "PostProcessingProfileNameIDs": [
+      5
+    ],
+    "PostProcessingConfigIDs": [
+      19
+    ],
+    "PostProcessingDelayTimes": [
+      0
+    ],
+    "bCancelCameraPostProcessing": false,
+    "ResetPhysicsSpeakerIDs": [
+      38
+    ],
+    "ResetPhysicsDelayTimes": [
+      0
+    ],
+    "ShiftProgressCurveIDs": [
+      -1
+    ],
+    "bPersistentTOD": false,
+    "ShiftPositionModes": [
+      5
+    ],
+    "TranslateSpeeds": [
+      0
+    ],
+    "bNotInterruptAnim": false,
+    "AnimRootCurveIDs": [
+      22
+    ],
+    "bAddStreamingSource": false
+  },
+  {
+    "ID": 20,
+    "TextID": 20,
+    "SpeakerID": 38,
+    "CameraCurveIDs": [
+      22
+    ],
+    "ContentTime": 4.633333,
+    "bChangeContentTime": false,
+    "SpeakerName": 113,
+    "BodyAnimationSpeakerIDs": [
+      38
+    ],
+    "BodyAnimationTableIndices": [
+      0
+    ],
+    "BodyAnimationIsLoops": [
+      0
+    ],
+    "BodyAnimationBlendTimes": [
+      0,
+      0
+    ],
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "BodyAnimationDelayTimes": [
+      0
+    ],
+    "ShiftedSpeakerIDs": [
+      38
+    ],
+    "ShiftedToSlotIDs": [
+      4
+    ],
+    "ShiftedTimes": [
+      4.633333
+    ],
+    "ShiftStartSlotIDs": [
+      -1
+    ],
+    "ShiftDelayTimes": [
+      0
+    ],
+    "CameraCurveDelayTimes": [
+      0
+    ],
+    "bCancelCameraPostProcessing": false,
+    "ResetPhysicsSpeakerIDs": [
+      38
+    ],
+    "ResetPhysicsDelayTimes": [
+      0
+    ],
+    "ShiftProgressCurveIDs": [
+      -1
+    ],
+    "BodyAnimationPlayRates": [
+      1
+    ],
+    "BodyAnimationPlayRanges": [
+      {
+        "items": [
+          "FVector2D",
+          "0.000000",
+          "4.633333"
+        ]
+      }
+    ],
+    "bPersistentTOD": false,
+    "ShiftPositionModes": [
+      5
+    ],
+    "TranslateSpeeds": [
+      0
+    ],
+    "bNotInterruptAnim": false,
+    "AnimRootCurveIDs": [
+      21
+    ],
+    "bAddStreamingSource": false,
+    "DisableWorldActorDelayTimes": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "DisableWorldActorUOLPaths": [
+      "uobj://actor?payload0=/Temp/Game/ArtRes/EnvRes/OpenWorld/PeerageDistrict/LevelInstance/Buildings/Building_Special/STATS/LI_WP_LA_PD_STATS_A_03_LevelInstance_2f7d11a0a18e862e_0.LI_WP_LA_PD_STATS_A_03:PersistentLevel.StaticMeshActor_UAID_74563CC788874AE102_2043514245",
+      "uobj://actor?payload0=/Temp/Game/ArtRes/EnvRes/OpenWorld/PeerageDistrict/LevelInstance/Buildings/Building_Special/STATS/LI_WP_LA_PD_STATS_A_03_LevelInstance_2f7d11a0a18e862e_0.LI_WP_LA_PD_STATS_A_03:PersistentLevel.StaticMeshActor_UAID_74563CC788874AE102_2043508244",
+      "uobj://actor?payload0=/Temp/Game/ArtRes/EnvRes/OpenWorld/PeerageDistrict/LevelInstance/Buildings/Building_Special/STATS/LI_WP_LA_PD_STATS_A_03_LevelInstance_2f7d11a0a18e862e_0.LI_WP_LA_PD_STATS_A_03:PersistentLevel.StaticMeshActor_UAID_74563CC788874AE102_2043542250",
+      "uobj://actor?payload0=/Temp/Game/ArtRes/EnvRes/OpenWorld/PeerageDistrict/LevelInstance/Buildings/Building_Special/STATS/LI_WP_LA_PD_STATS_A_03_LevelInstance_2f7d11a0a18e862e_0.LI_WP_LA_PD_STATS_A_03:PersistentLevel.StaticMeshActor_UAID_74563CC788874AE102_2043520246",
+      "uobj://actor?payload0=/Temp/Game/ArtRes/EnvRes/OpenWorld/PeerageDistrict/LevelInstance/Buildings/Building_Special/STATS/LI_WP_LA_PD_STATS_A_03_LevelInstance_2f7d11a0a18e862e_0.LI_WP_LA_PD_STATS_A_03:PersistentLevel.StaticMeshActor_UAID_74563CC788874AE102_2043537249"
+    ]
+  },
+  {
+    "ID": 26,
+    "TextID": 26,
+    "SpeakerID": 1,
+    "bChangeContentTime": false,
+    "UIStyle": 10001,
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "bCancelCameraPostProcessing": false,
+    "bPersistentTOD": false,
+    "bNotInterruptAnim": false,
+    "bAddStreamingSource": false
+  },
+  {
+    "ID": 21,
+    "TextID": 0,
+    "SpeakerID": 38,
+    "CameraCurveIDs": [
+      23
+    ],
+    "ContentTime": 3,
+    "bChangeContentTime": false,
+    "BodyAnimationSpeakerIDs": [
+      38
+    ],
+    "BodyAnimationTableIndices": [
+      5
+    ],
+    "BodyAnimationIsLoops": [
+      0
+    ],
+    "UIStyle": 10000,
+    "BodyAnimationBlendTimes": [
+      0,
+      0
+    ],
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "BodyAnimationDelayTimes": [
+      0
+    ],
+    "ShiftedSpeakerIDs": [
+      1,
+      38
+    ],
+    "ShiftedToSlotIDs": [
+      4,
+      4
+    ],
+    "ShiftedTimes": [
+      3,
+      3
+    ],
+    "ShiftStartSlotIDs": [
+      -1,
+      -1
+    ],
+    "ShiftDelayTimes": [
+      0,
+      0
+    ],
+    "CameraCurveDelayTimes": [
+      0
+    ],
+    "PostProcessingProfileNameIDs": [
+      5
+    ],
+    "PostProcessingConfigIDs": [
+      21
+    ],
+    "PostProcessingDelayTimes": [
+      0
+    ],
+    "bCancelCameraPostProcessing": false,
+    "ResetPhysicsSpeakerIDs": [
+      1,
+      38
+    ],
+    "ResetPhysicsDelayTimes": [
+      0,
+      0
+    ],
+    "ShiftProgressCurveIDs": [
+      -1,
+      -1
+    ],
+    "BodyAnimationPlayRates": [
+      1
+    ],
+    "BodyAnimationPlayRanges": [
+      {
+        "items": [
+          "FVector2D",
+          "2.450000",
+          "5.450000"
+        ]
+      }
+    ],
+    "bPersistentTOD": false,
+    "ShiftPositionModes": [
+      5,
+      5
+    ],
+    "TranslateSpeeds": [
+      0,
+      0
+    ],
+    "bNotInterruptAnim": false,
+    "AnimRootCurveIDs": [
+      23,
+      24
+    ],
+    "bAddStreamingSource": false
+  },
+  {
+    "ID": 22,
+    "TextID": 22,
+    "SpeakerID": 1,
+    "CameraCurveIDs": [
+      9
+    ],
+    "ContentTime": 4.4,
+    "bChangeContentTime": false,
+    "SpeakerName": 1,
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "CameraCurveDelayTimes": [
+      0
+    ],
+    "PostProcessingProfileNameIDs": [
+      5
+    ],
+    "PostProcessingConfigIDs": [
+      22
+    ],
+    "PostProcessingDelayTimes": [
+      0
+    ],
+    "bCancelCameraPostProcessing": false,
+    "bPersistentTOD": false,
+    "bNotInterruptAnim": false,
+    "bAddStreamingSource": false
+  },
+  {
+    "ID": 23,
+    "TextID": 0,
+    "SpeakerID": 1,
+    "CameraCurveIDs": [
+      6
+    ],
+    "ContentTime": 3,
+    "bChangeContentTime": false,
+    "UIStyle": 10000,
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "ShiftedSpeakerIDs": [
+      1
+    ],
+    "ShiftedToSlotIDs": [
+      4
+    ],
+    "ShiftedTimes": [
+      3
+    ],
+    "ShiftStartSlotIDs": [
+      -1
+    ],
+    "ShiftDelayTimes": [
+      0
+    ],
+    "CameraCurveDelayTimes": [
+      0
+    ],
+    "PostProcessingProfileNameIDs": [
+      5
+    ],
+    "PostProcessingConfigIDs": [
+      23
+    ],
+    "PostProcessingDelayTimes": [
+      0
+    ],
+    "bCancelCameraPostProcessing": false,
+    "ResetPhysicsSpeakerIDs": [
+      1
+    ],
+    "ResetPhysicsDelayTimes": [
+      0
+    ],
+    "ShiftProgressCurveIDs": [
+      -1
+    ],
+    "bPersistentTOD": false,
+    "ShiftPositionModes": [
+      5
+    ],
+    "TranslateSpeeds": [
+      0
+    ],
+    "bNotInterruptAnim": false,
+    "AnimRootCurveIDs": [
+      25
+    ],
+    "bAddStreamingSource": false
+  },
+  {
+    "ID": 24,
+    "TextID": 0,
+    "SpeakerID": 1,
+    "ContentTime": 3,
+    "bChangeContentTime": false,
+    "UIStyle": 10000,
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "bCancelCameraPostProcessing": false,
+    "bPersistentTOD": false,
+    "bNotInterruptAnim": false,
+    "bAddStreamingSource": false
+  },
+  {
+    "ID": 2000,
+    "TextID": 0,
+    "bChangeContentTime": false,
+    "EmotionSpeakerIDs": [
+      1,
+      38,
+      3619,
+      12
+    ],
+    "Emotions": [
+      "Natural",
+      "Natural",
+      "Natural",
+      "Natural"
+    ],
+    "bAllLookAtSpeaker": false,
+    "CharacterPosition": {
+      "items": [
+        "FVector",
+        ""
+      ]
+    },
+    "CharacterRotation": {
+      "items": [
+        "FRotator",
+        ""
+      ]
+    },
+    "EmotionDelayTimes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bCancelCameraPostProcessing": false,
+    "bPlayMouthAnim": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "TODPresetID": 20,
+    "bPersistentTOD": false,
+    "bNotInterruptAnim": false,
+    "EmotionStateBlendTimes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "EmotionStateBlendInTypes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bAddStreamingSource": false
+  }
+]

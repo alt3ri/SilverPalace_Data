@@ -1,0 +1,91 @@
+[
+  {
+    "ID": 28,
+    "NodeDriveType": 2,
+    "NodeContentType": 1,
+    "NodeContent": 28,
+    "NextNodes": [
+      29
+    ],
+    "bAutoNext": false,
+    "bNodeEndWait": false,
+    "bHideSkip": false,
+    "bNotAutoChoose": false,
+    "bForbidAutoPlay": false,
+    "bReopenStartNode": false
+  },
+  {
+    "ID": 29,
+    "NodeDriveType": 2,
+    "NodeContentType": 1,
+    "NodeContent": 29,
+    "NextNodes": [
+      30
+    ],
+    "bAutoNext": false,
+    "bNodeEndWait": false,
+    "bHideSkip": false,
+    "bNotAutoChoose": false,
+    "bForbidAutoPlay": false,
+    "bReopenStartNode": false
+  },
+  {
+    "ID": 30,
+    "NodeDriveType": 2,
+    "NodeContentType": 1,
+    "NodeContent": 30,
+    "NextNodes": [
+      31
+    ],
+    "bAutoNext": false,
+    "bNodeEndWait": false,
+    "bHideSkip": false,
+    "bNotAutoChoose": false,
+    "bForbidAutoPlay": false,
+    "bReopenStartNode": false
+  },
+  {
+    "ID": 31,
+    "NodeDriveType": 2,
+    "NodeContentType": 1,
+    "NodeContent": 31,
+    "NextNodes": [
+      1000
+    ],
+    "bAutoNext": false,
+    "bNodeEndWait": false,
+    "bHideSkip": false,
+    "bNotAutoChoose": false,
+    "bForbidAutoPlay": false,
+    "bReopenStartNode": false
+  },
+  {
+    "ID": 1000,
+    "NodeDriveType": 2,
+    "NodeContentType": 3,
+    "NodeContent": 0,
+    "IsJumpNode": 1,
+    "SkipSynopsis": 999,
+    "bAutoNext": false,
+    "bNodeEndWait": false,
+    "bHideSkip": false,
+    "bNotAutoChoose": false,
+    "bForbidAutoPlay": false,
+    "bReopenStartNode": false
+  },
+  {
+    "ID": 2000,
+    "NodeDriveType": 1,
+    "NodeContentType": 1,
+    "NodeContent": 2000,
+    "NextNodes": [
+      28
+    ],
+    "bAutoNext": false,
+    "bNodeEndWait": false,
+    "bHideSkip": false,
+    "bNotAutoChoose": false,
+    "bForbidAutoPlay": false,
+    "bReopenStartNode": false
+  }
+]

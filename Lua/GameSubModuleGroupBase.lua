@@ -1,0 +1,2 @@
+local GameSubModuleGroupBase = {}
+return GameSubModuleGroupBase

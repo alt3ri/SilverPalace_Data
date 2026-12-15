@@ -1,0 +1,2 @@
+local s_CSM_C_Compendium_BookHandler = _SP.MakeClass("Module/CommonSubModule/SubModule_Compendium/ModuleSystem/Handler/s_CSM_C_Compendium_TypeHandler")
+return s_CSM_C_Compendium_BookHandler

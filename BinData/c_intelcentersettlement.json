@@ -1,0 +1,38 @@
+[
+  {
+    "ID": 1,
+    "SystemFunctionType": 240,
+    "IsWin": true,
+    "TitleIconPath": "/Game/UI/Common/Atlas/Icon/InterlCenter/T_CompleteSettlement_Balatro.T_CompleteSettlement_Balatro",
+    "Slot_InGameInfo_Widget": "UMG_Balatro_InGameInfo",
+    "Slot_Subtitle_Widget": "UMG_Balatro_Subtitle_V2",
+    "Slot_Bg_Widget": "UMG_Balatro_Bg_Complete"
+  },
+  {
+    "ID": 2,
+    "SystemFunctionType": 240,
+    "IsWin": false,
+    "TitleIconPath": "/Game/UI/Common/Atlas/Icon/InterlCenter/T_InterruptSettlement_Balatro.T_InterruptSettlement_Balatro",
+    "Slot_InGameInfo_Widget": "UMG_Balatro_InGameInfo",
+    "Slot_Subtitle_Widget": "UMG_Balatro_Subtitle_V2",
+    "Slot_Bg_Widget": "UMG_Balatro_Bg_Interrupt"
+  },
+  {
+    "ID": 3,
+    "SystemFunctionType": 241,
+    "IsWin": true,
+    "TitleIconPath": "/Game/UI/Common/Atlas/Icon/InterlCenter/T_CompleteSettlement_Coffee.T_CompleteSettlement_Coffee",
+    "Slot_InGameInfo_Widget": "UMG_CoffeeMake_Settlement_Info",
+    "Slot_Subtitle_Widget": "UMG_Coffee_Subtitle",
+    "Slot_Bg_Widget": "UMG_Coffee_Bg_Complete"
+  },
+  {
+    "ID": 4,
+    "SystemFunctionType": 241,
+    "IsWin": false,
+    "TitleIconPath": "/Game/UI/Common/Atlas/Icon/InterlCenter/T_InterruptSettlement_Coffee.T_InterruptSettlement_Coffee",
+    "Slot_InGameInfo_Widget": "UMG_CoffeeMake_Settlement_Info",
+    "Slot_Subtitle_Widget": "UMG_Coffee_Subtitle",
+    "Slot_Bg_Widget": "UMG_Coffee_Bg_Interrupt"
+  }
+]

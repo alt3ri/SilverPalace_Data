@@ -1,0 +1,26 @@
+[
+  {
+    "ID": 1,
+    "DestroyStateID": 1999,
+    "ServerLockStateID": 1002,
+    "ServerUnlockedStateID": 0,
+    "ServerUnlockLogicEvent": "LogicEvent_CollectActive",
+    "LockStateID": 1001,
+    "LockLogicEvent": "LogicEvent_CollectLock",
+    "UnlockLogicEvent": "LogicEvent_CollectUnLock",
+    "OperatedInitialStateID": 1992,
+    "OperatedStateID": 1991,
+    "FlyStateID": 0,
+    "FlyTime": 1,
+    "AutoOperateLogicEvent": "LogicEvent_CollectAutoOperate",
+    "FlyLogicEvent": "LogicEvent_StartMotionCollectableObject",
+    "CollectSuccessLogicEvent": "LogicEvent_CollectSuccess",
+    "RestartOnCollectFailedKey": "LogicEvent_CollectFail",
+    "AutoCollectRange": 3000,
+    "AutoCollectNum": 10,
+    "ExceedLimitTipsID": 1810110001,
+    "PreloadAssetPath": "/Game/InteractableObjectActor/Collectable/Chest/BP_InteractableActorCollectable_ChestSmall.BP_InteractableActorCollectable_ChestSmall_C;/Game/InteractableObjectActor/Collectable/Chest/BP_InteractableActorCollectable_ChestMedium.BP_InteractableActorCollectable_ChestMedium_C;/Game/InteractableObjectActor/Collectable/Chest/BP_InteractableActorCollectable_ChestLarge.BP_InteractableActorCollectable_ChestLarge_C",
+    "StartLockPickingStateID": 666,
+    "ExitInteractiveState": 99
+  }
+]

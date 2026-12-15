@@ -1,0 +1,39 @@
+[
+  {
+    "ID": 3,
+    "EventName": "WallStart"
+  },
+  {
+    "ID": 4,
+    "EventName": "NPCFlowHide",
+    "EventParam": [
+      "0"
+    ]
+  },
+  {
+    "ID": 6,
+    "EventName": "StartBattleArea",
+    "EventTime": 0.5
+  },
+  {
+    "ID": 7,
+    "EventName": "EnterFight",
+    "PreEvent": 6
+  },
+  {
+    "ID": 8,
+    "EventName": "PlayerEnterBattleGE",
+    "EventTime": 0.5
+  },
+  {
+    "ID": 12,
+    "EventName": "PlayAudioEvents",
+    "EventParam": [
+      "30012"
+    ]
+  },
+  {
+    "ID": 13,
+    "EventName": "StartBattleBegin"
+  }
+]

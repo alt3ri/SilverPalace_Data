@@ -1,0 +1,80 @@
+[
+  {
+    "ID": 1,
+    "StartNodeName": "MainStage",
+    "EndNodeName": "2007301",
+    "Remark": "Board_Conclusion"
+  },
+  {
+    "ID": 2,
+    "StartNodeName": "2007301",
+    "EndNodeName": "2007201",
+    "Remark": "Conclusion_Clue"
+  },
+  {
+    "ID": 3,
+    "StartNodeName": "2007201",
+    "EndNodeName": "2007302",
+    "Remark": "Clue_Conclusion"
+  },
+  {
+    "ID": 4,
+    "StartNodeName": "2007302",
+    "EndNodeName": "2007202",
+    "PathPointIDList": [
+      14
+    ],
+    "PostPathPointIDList": [
+      14
+    ],
+    "Remark": "Conclusion_Clue"
+  },
+  {
+    "ID": 5,
+    "StartNodeName": "2007302",
+    "EndNodeName": "2007204",
+    "PathPointIDList": [
+      14
+    ],
+    "PostPathPointIDList": [
+      14
+    ],
+    "Remark": "Conclusion_Clue"
+  },
+  {
+    "ID": 6,
+    "StartNodeName": "2007202",
+    "EndNodeName": "2007303",
+    "PathPointIDList": [
+      15
+    ],
+    "PrePathPointIDList": [
+      15
+    ],
+    "Remark": "Clue_Conclusion"
+  },
+  {
+    "ID": 7,
+    "StartNodeName": "2007204",
+    "EndNodeName": "2007303",
+    "PathPointIDList": [
+      15
+    ],
+    "PrePathPointIDList": [
+      15
+    ],
+    "Remark": "Clue_Conclusion"
+  },
+  {
+    "ID": 8,
+    "StartNodeName": "2007303",
+    "EndNodeName": "2007206",
+    "Remark": "Conclusion_Clue"
+  },
+  {
+    "ID": 9,
+    "StartNodeName": "2007206",
+    "EndNodeName": "2007304",
+    "Remark": "Clue_Conclusion"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "ID": 1,
+    "EventName": "Holding_StartBattle"
+  },
+  {
+    "ID": 3,
+    "EventName": "WallStart",
+    "PreEvent": 1
+  },
+  {
+    "ID": 4,
+    "EventName": "NPCFlowHide",
+    "EventParam": [
+      "0"
+    ]
+  },
+  {
+    "ID": 6,
+    "EventName": "StartBattleArea",
+    "PreEvent": 1
+  },
+  {
+    "ID": 7,
+    "EventName": "EnterFight",
+    "PreEvent": 6
+  },
+  {
+    "ID": 8,
+    "EventName": "Holding_LockInput"
+  },
+  {
+    "ID": 12,
+    "EventName": "PlayAudioEvents",
+    "EventParam": [
+      "30012"
+    ],
+    "PreEvent": 1
+  },
+  {
+    "ID": 13,
+    "EventName": "StartBattleBegin"
+  }
+]

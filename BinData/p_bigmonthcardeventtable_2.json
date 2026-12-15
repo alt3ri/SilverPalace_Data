@@ -1,0 +1,258 @@
+[
+  {
+    "ID": 20001,
+    "EventPeriod": 1,
+    "SubType": 21,
+    "NeedCount": 1,
+    "AddExp": 200,
+    "IsChargeShow": false,
+    "EventDesc": 1040500012,
+    "SortWeight": 1
+  },
+  {
+    "ID": 20002,
+    "EventPeriod": 1,
+    "SubType": 22,
+    "NeedCount": 1,
+    "AddExp": 200,
+    "IsChargeShow": false,
+    "EventDesc": 1040500013,
+    "JumpID": 10105,
+    "SortWeight": 2
+  },
+  {
+    "ID": 20003,
+    "EventPeriod": 1,
+    "SubType": 67,
+    "NeedCount": 2000,
+    "Args": [
+      "1"
+    ],
+    "AddExp": 300,
+    "IsChargeShow": false,
+    "PreCondition": 28,
+    "EventDesc": 1040500014,
+    "SortWeight": 3
+  },
+  {
+    "ID": 20004,
+    "EventPeriod": 1,
+    "SubType": 167,
+    "NeedCount": 3,
+    "Args": [
+      "0",
+      "3"
+    ],
+    "AddExp": 300,
+    "IsChargeShow": false,
+    "EventDesc": 1040500015,
+    "JumpID": 10105,
+    "SortWeight": 4
+  },
+  {
+    "ID": 20005,
+    "EventPeriod": 2,
+    "SubType": 138,
+    "NeedCount": 4,
+    "AddExp": 1000,
+    "IsChargeShow": false,
+    "EventDesc": 1040500016,
+    "SortWeight": 1
+  },
+  {
+    "ID": 20006,
+    "EventPeriod": 2,
+    "SubType": 113,
+    "NeedCount": 3,
+    "Args": [
+      "2"
+    ],
+    "AddExp": 800,
+    "IsChargeShow": false,
+    "PreCondition": 9,
+    "EventDesc": 1040500017,
+    "JumpID": 12001,
+    "SortWeight": 2
+  },
+  {
+    "ID": 20007,
+    "EventPeriod": 2,
+    "SubType": 33,
+    "NeedCount": 5,
+    "AddExp": 1000,
+    "IsChargeShow": false,
+    "PreCondition": 38,
+    "EventDesc": 1040500018,
+    "SortWeight": 3
+  },
+  {
+    "ID": 20008,
+    "EventPeriod": 2,
+    "SubType": 124,
+    "NeedCount": 5,
+    "AddExp": 1000,
+    "IsChargeShow": false,
+    "PreCondition": 21,
+    "EventDesc": 1040500019,
+    "JumpID": 13302,
+    "SortWeight": 4
+  },
+  {
+    "ID": 20009,
+    "EventPeriod": 2,
+    "SubType": 114,
+    "NeedCount": 200,
+    "Args": [
+      "0"
+    ],
+    "AddExp": 1000,
+    "IsChargeShow": false,
+    "PreCondition": 28,
+    "EventDesc": 1040500020,
+    "JumpID": 13401,
+    "SortWeight": 5
+  },
+  {
+    "ID": 20010,
+    "EventPeriod": 2,
+    "SubType": 25,
+    "NeedCount": 10,
+    "Args": [
+      "0"
+    ],
+    "AddExp": 800,
+    "IsChargeShow": false,
+    "EventDesc": 1040500021,
+    "SortWeight": 6
+  },
+  {
+    "ID": 20011,
+    "EventPeriod": 2,
+    "SubType": 22,
+    "NeedCount": 720,
+    "Args": [
+      "1"
+    ],
+    "AddExp": 800,
+    "IsChargeShow": false,
+    "EventDesc": 1040500022,
+    "JumpID": 10105,
+    "SortWeight": 7
+  },
+  {
+    "ID": 20012,
+    "EventPeriod": 2,
+    "SubType": 31,
+    "NeedCount": 5,
+    "AddExp": 800,
+    "IsChargeShow": false,
+    "EventDesc": 1040500023,
+    "JumpID": 13303,
+    "SortWeight": 8
+  },
+  {
+    "ID": 20013,
+    "EventPeriod": 3,
+    "SubType": 172,
+    "NeedCount": 100000,
+    "Args": [
+      "1"
+    ],
+    "AddExp": 2000,
+    "IsChargeShow": false,
+    "EventDesc": 1040500024,
+    "SortWeight": 1
+  },
+  {
+    "ID": 20014,
+    "EventPeriod": 3,
+    "SubType": 4,
+    "NeedCount": 1,
+    "Args": [
+      "11026"
+    ],
+    "AddExp": 2500,
+    "IsChargeShow": false,
+    "EventDesc": 1040500025,
+    "SortWeight": 2
+  },
+  {
+    "ID": 20015,
+    "EventPeriod": 3,
+    "SubType": 173,
+    "NeedCount": 3,
+    "AddExp": 2000,
+    "IsChargeShow": false,
+    "PreCondition": 38,
+    "EventDesc": 1040500026,
+    "JumpID": 10613,
+    "SortWeight": 3
+  },
+  {
+    "ID": 20016,
+    "EventPeriod": 3,
+    "SubType": 106,
+    "NeedCount": 5,
+    "AddExp": 2000,
+    "IsChargeShow": false,
+    "PreCondition": 41,
+    "EventDesc": 1040500027,
+    "JumpID": 14002,
+    "SortWeight": 4
+  },
+  {
+    "ID": 20017,
+    "EventPeriod": 3,
+    "SubType": 174,
+    "NeedCount": 5,
+    "AddExp": 2000,
+    "IsChargeShow": false,
+    "PreCondition": 40,
+    "EventDesc": 1040500028,
+    "JumpID": 14001,
+    "SortWeight": 5
+  },
+  {
+    "ID": 20018,
+    "EventPeriod": 3,
+    "SubType": 28,
+    "NeedCount": 3,
+    "AddExp": 2500,
+    "IsChargeShow": false,
+    "PreCondition": 8,
+    "EventDesc": 1040500029,
+    "JumpID": 10106,
+    "SortWeight": 6
+  },
+  {
+    "ID": 20019,
+    "EventPeriod": 3,
+    "SubType": 57,
+    "NeedCount": 1,
+    "Args": [
+      "1000",
+      "1006"
+    ],
+    "AddExp": 2500,
+    "IsChargeShow": false,
+    "PreCondition": 37,
+    "EventDesc": 1040500030,
+    "JumpID": 20701,
+    "SortWeight": 7
+  },
+  {
+    "ID": 20020,
+    "EventPeriod": 3,
+    "SubType": 56,
+    "NeedCount": 24,
+    "Args": [
+      "1000"
+    ],
+    "AddExp": 2500,
+    "IsChargeShow": false,
+    "PreCondition": 37,
+    "EventDesc": 1040500031,
+    "JumpID": 20701,
+    "SortWeight": 8
+  }
+]

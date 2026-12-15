@@ -1,0 +1,246 @@
+[
+  {
+    "ID": 1,
+    "Function": 1,
+    "OpenWidgets": [
+      "UMG_CharacterIdentity"
+    ],
+    "Title": 1010900084,
+    "IconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Identity.T_Title_Character_Identity",
+    "FocusIconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Identity.T_Title_Character_Identity",
+    "ShowMainFrame": true
+  },
+  {
+    "ID": 2,
+    "Function": 2,
+    "SystemFunctionType": 247,
+    "OpenWidgets": [
+      "UMG_CharacterTalent"
+    ],
+    "Title": 1010900086,
+    "IconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_TalentSkill.T_Title_Character_TalentSkill",
+    "FocusIconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_TalentSkill.T_Title_Character_TalentSkill",
+    "ShowMainFrame": true
+  },
+  {
+    "ID": 3,
+    "Function": 3,
+    "SystemFunctionType": 248,
+    "OpenWidgets": [
+      "UMG_CharacterMotive"
+    ],
+    "Title": 1010900085,
+    "IconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Motive.T_Title_Character_Motive",
+    "FocusIconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Motive.T_Title_Character_Motive",
+    "ShowMainFrame": true
+  },
+  {
+    "ID": 4,
+    "Function": 4,
+    "SystemFunctionType": 249,
+    "OpenWidgets": [
+      "UMG_CharacterEquipment"
+    ],
+    "Title": 1010900136,
+    "IconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Equipment.T_Title_Character_Equipment",
+    "FocusIconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Equipment.T_Title_Character_Equipment",
+    "ShowMainFrame": true
+  },
+  {
+    "ID": 5,
+    "Function": 5,
+    "SystemFunctionType": 250,
+    "OpenWidgets": [
+      "UMG_CharacterConstellation"
+    ],
+    "Title": 1622010001,
+    "IconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Constellation.T_Title_Character_Constellation",
+    "FocusIconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Constellation.T_Title_Character_Constellation",
+    "ShowMainFrame": true
+  },
+  {
+    "ID": 6,
+    "Function": 6,
+    "OpenWidgets": [
+      "UMG_CharacterShow_CharList"
+    ],
+    "KeepWidgets": [
+      "UMG_CharacterIdentity",
+      "UMG_CharacterTalent",
+      "UMG_CharacterMotive",
+      "UMG_CharacterEquipment",
+      "UMG_CharacterConstellation"
+    ],
+    "ShowMainFrame": false
+  },
+  {
+    "ID": 7,
+    "Function": 7,
+    "OpenWidgets": [
+      "UMG_CharacterIdentity_UpgradeUI"
+    ],
+    "KeepWidgets": [
+      "UMG_CharacterIdentity_Ascend",
+      "UMG_CharacterIdentity_Enhance"
+    ],
+    "Title": 1010900084,
+    "IconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Identity.T_Title_Character_Identity",
+    "FocusIconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Identity.T_Title_Character_Identity",
+    "ShowMainFrame": false
+  },
+  {
+    "ID": 8,
+    "Function": 8,
+    "OpenWidgets": [
+      "UMG_CharacterIdentity_UpgradeUI"
+    ],
+    "KeepWidgets": [
+      "UMG_CharacterIdentity_Enhance",
+      "UMG_CharacterIdentity_Ascend"
+    ],
+    "Title": 1010900084,
+    "IconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Identity.T_Title_Character_Identity",
+    "FocusIconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Identity.T_Title_Character_Identity",
+    "ShowMainFrame": false
+  },
+  {
+    "ID": 9,
+    "Function": 9,
+    "OpenWidgets": [
+      "UMG_CharacterTalent_UpgradeUI"
+    ],
+    "KeepWidgets": [
+      "UMG_CharacterTalent"
+    ],
+    "Title": 1010900086,
+    "IconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_TalentSkill.T_Title_Character_TalentSkill",
+    "FocusIconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_TalentSkill.T_Title_Character_TalentSkill",
+    "ShowMainFrame": false
+  },
+  {
+    "ID": 10,
+    "Function": 10,
+    "OpenWidgets": [
+      "UMG_CharacterTalent_ViewSkill"
+    ],
+    "KeepWidgets": [
+      "UMG_CharacterIdentity"
+    ],
+    "Title": 1010900086,
+    "IconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_TalentSkill.T_Title_Character_TalentSkill",
+    "FocusIconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_TalentSkill.T_Title_Character_TalentSkill",
+    "ShowMainFrame": true
+  },
+  {
+    "ID": 11,
+    "Function": 11,
+    "OpenWidgets": [
+      "UMG_CharacterTalent_Preview",
+      "UMG_CharacterTalent_UpgradeUI"
+    ],
+    "KeepWidgets": [
+      "UMG_CharacterTalent_UpgradeUI"
+    ],
+    "Title": 1010900086,
+    "IconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_TalentSkill.T_Title_Character_TalentSkill",
+    "FocusIconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_TalentSkill.T_Title_Character_TalentSkill",
+    "ShowMainFrame": false
+  },
+  {
+    "ID": 12,
+    "Function": 12,
+    "OpenWidgets": [
+      "UMG_CharacterMotive_Main"
+    ],
+    "Title": 1010900133,
+    "IconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Motive.T_Title_Character_Motive",
+    "FocusIconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Motive.T_Title_Character_Motive",
+    "ShowMainFrame": false
+  },
+  {
+    "ID": 13,
+    "Function": 13,
+    "OpenWidgets": [
+      "UMG_CharacterMotive_UpgradeUI"
+    ],
+    "KeepWidgets": [
+      "UMG_CharacterMotive_UpgradeUI",
+      "UMG_CharacterMotive_Enhance",
+      "UMG_CharacterMotive_Ascend",
+      "UMG_CharacterMotive_EmpathyLink"
+    ],
+    "Title": 1010900134,
+    "IconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Motive.T_Title_Character_Motive",
+    "FocusIconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Motive.T_Title_Character_Motive",
+    "ShowMainFrame": false
+  },
+  {
+    "ID": 14,
+    "Function": 14,
+    "OpenWidgets": [
+      "UMG_CharacterMotive_UpgradeUI"
+    ],
+    "KeepWidgets": [
+      "UMG_CharacterMotive_UpgradeUI",
+      "UMG_CharacterMotive_Enhance",
+      "UMG_CharacterMotive_Ascend",
+      "UMG_CharacterMotive_EmpathyLink"
+    ],
+    "Title": 1010900134,
+    "IconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Motive.T_Title_Character_Motive",
+    "FocusIconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Motive.T_Title_Character_Motive",
+    "ShowMainFrame": false
+  },
+  {
+    "ID": 15,
+    "Function": 15,
+    "OpenWidgets": [
+      "UMG_CharacterMotive_UpgradeUI"
+    ],
+    "KeepWidgets": [
+      "UMG_CharacterMotive_UpgradeUI",
+      "UMG_CharacterMotive_Enhance",
+      "UMG_CharacterMotive_Ascend",
+      "UMG_CharacterMotive_EmpathyLink"
+    ],
+    "Title": 1010900134,
+    "IconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Motive.T_Title_Character_Motive",
+    "FocusIconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Motive.T_Title_Character_Motive",
+    "ShowMainFrame": false
+  },
+  {
+    "ID": 16,
+    "Function": 16,
+    "OpenWidgets": [
+      "UMG_CharacterEquipment_Assembly"
+    ],
+    "Title": 1010900135,
+    "IconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Equipment.T_Title_Character_Equipment",
+    "FocusIconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Equipment.T_Title_Character_Equipment",
+    "ShowMainFrame": false
+  },
+  {
+    "ID": 18,
+    "Function": 17,
+    "SystemFunctionType": 205,
+    "OpenWidgets": [
+      "UMG_CharacterEquipment_CraftMain"
+    ],
+    "KeepWidgets": [
+      "UMG_CharacterEquipment_Enchant",
+      "UMG_CharacterEquipment_Refine"
+    ],
+    "Title": 1010900136,
+    "IconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Equipment.T_Title_Character_Equipment",
+    "FocusIconPath": "/Game/UI/Common/Atlas/Icon/Title/T_Title_Character_Equipment.T_Title_Character_Equipment",
+    "ShowMainFrame": false
+  },
+  {
+    "ID": 19,
+    "Function": 18,
+    "OpenWidgets": [
+      "UMG_CharacterConstellation_DetailsScream"
+    ],
+    "ShowMainFrame": false
+  }
+]

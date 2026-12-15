@@ -1,0 +1,386 @@
+[
+  {
+    "ID": 1,
+    "NavType": 1,
+    "MutexGroup": 1,
+    "IsNeedSave": false,
+    "UIType": 1,
+    "WorldStates": [
+      "EWS_Normal"
+    ],
+    "IsTwoDimensional": false
+  },
+  {
+    "ID": 2,
+    "NavType": 2,
+    "MutexGroup": 2,
+    "IsNeedSave": false,
+    "UIType": 1,
+    "WorldStates": [
+      "EWS_Normal",
+      "EWS_Focus"
+    ],
+    "IsTwoDimensional": false
+  },
+  {
+    "ID": 3,
+    "NavType": 3,
+    "MutexGroup": 3,
+    "IsNeedSave": false,
+    "UIType": 1,
+    "WorldStates": [
+      "EWS_Normal"
+    ],
+    "IsTwoDimensional": false,
+    "bTrackOne": 1
+  },
+  {
+    "ID": 4,
+    "NavType": 4,
+    "MutexGroup": 3,
+    "NavObjectType": 1,
+    "StateType": 1,
+    "IsNeedSave": true,
+    "UIType": 1,
+    "WorldStates": [
+      "EWS_Normal"
+    ],
+    "IsTwoDimensional": false,
+    "bTrackOne": 1
+  },
+  {
+    "ID": 5,
+    "NavType": 5,
+    "MutexGroup": 4,
+    "IsNeedSave": false,
+    "UIType": 2,
+    "WorldStates": [
+      "EWS_Fight"
+    ],
+    "IsTwoDimensional": false
+  },
+  {
+    "ID": 6,
+    "NavType": 6,
+    "MutexGroup": 2,
+    "IsNeedSave": false,
+    "UIType": 1,
+    "WorldStates": [
+      "EWS_Normal"
+    ],
+    "IsTwoDimensional": false
+  },
+  {
+    "ID": 7,
+    "NavType": 7,
+    "MutexGroup": 6,
+    "IsNeedSave": false,
+    "UIType": 3,
+    "WorldStates": [
+      "EWS_Normal"
+    ],
+    "IsTwoDimensional": false
+  },
+  {
+    "ID": 8,
+    "NavType": 8,
+    "MutexGroup": 3,
+    "NavObjectType": 3,
+    "StateType": 3,
+    "IsNeedSave": true,
+    "UIType": 1,
+    "WorldStates": [
+      "EWS_Normal"
+    ],
+    "IsTwoDimensional": true
+  },
+  {
+    "ID": 9,
+    "NavType": 9,
+    "MutexGroup": 7,
+    "IsNeedSave": false,
+    "UIType": 1,
+    "WorldStates": [
+      "EWS_Normal"
+    ],
+    "IsTwoDimensional": false
+  },
+  {
+    "ID": 10,
+    "NavType": 10,
+    "MutexGroup": 8,
+    "IsNeedSave": false,
+    "UIType": 4,
+    "WorldStates": [
+      "EWS_Normal"
+    ],
+    "IsTwoDimensional": false
+  },
+  {
+    "ID": 11,
+    "NavType": 11,
+    "MutexGroup": 9,
+    "IsNeedSave": false,
+    "UIType": 5,
+    "WorldStates": [
+      "EWS_Normal"
+    ],
+    "IsTwoDimensional": false
+  },
+  {
+    "ID": 12,
+    "NavType": 12,
+    "MutexGroup": 10,
+    "IsNeedSave": false,
+    "UIType": 6,
+    "WorldStates": [
+      "EWS_Normal"
+    ],
+    "IsTwoDimensional": false
+  },
+  {
+    "ID": 13,
+    "NavType": 13,
+    "MutexGroup": 2,
+    "IsNeedSave": false,
+    "UIType": 8,
+    "WorldStates": [
+      "EWS_Normal",
+      "EWS_PostFight"
+    ],
+    "IsTwoDimensional": false
+  },
+  {
+    "ID": 14,
+    "NavType": 14,
+    "MutexGroup": 11,
+    "IsNeedSave": false,
+    "UIType": 9,
+    "WorldStates": [
+      "EWS_Normal",
+      "EWS_Fight"
+    ],
+    "IsTwoDimensional": false
+  },
+  {
+    "ID": 15,
+    "NavType": 15,
+    "MutexGroup": 12,
+    "IsNeedSave": false,
+    "UIType": 10,
+    "WorldStates": [
+      "EWS_Normal",
+      "EWS_Fight"
+    ],
+    "IsTwoDimensional": false
+  },
+  {
+    "ID": 16,
+    "NavType": 16,
+    "MutexGroup": 3,
+    "NavObjectType": 6,
+    "StateType": 6,
+    "IsNeedSave": true,
+    "UIType": 1,
+    "WorldStates": [
+      "EWS_Normal"
+    ],
+    "IsTwoDimensional": false,
+    "bTrackOne": 1
+  },
+  {
+    "ID": 17,
+    "NavType": 17,
+    "MutexGroup": 3,
+    "NavObjectType": 2,
+    "StateType": 2,
+    "IsNeedSave": false,
+    "UIType": 1,
+    "WorldStates": [
+      "EWS_Normal"
+    ],
+    "IsTwoDimensional": false,
+    "bTrackOne": 1
+  },
+  {
+    "ID": 18,
+    "NavType": 18,
+    "MutexGroup": 3,
+    "NavObjectType": 1,
+    "StateType": 4,
+    "IsNeedSave": true,
+    "UIType": 1,
+    "WorldStates": [
+      "EWS_Normal"
+    ],
+    "IsTwoDimensional": false,
+    "bTrackOne": 1
+  },
+  {
+    "ID": 19,
+    "NavType": 19,
+    "MutexGroup": 3,
+    "NavObjectType": 1,
+    "StateType": 5,
+    "IsNeedSave": true,
+    "UIType": 1,
+    "WorldStates": [
+      "EWS_Normal"
+    ],
+    "IsTwoDimensional": false,
+    "bTrackOne": 1
+  },
+  {
+    "ID": 20,
+    "NavType": 20,
+    "MutexGroup": 3,
+    "IsNeedSave": true,
+    "UIType": 1,
+    "WorldStates": [
+      "EWS_Normal"
+    ],
+    "IsTwoDimensional": false,
+    "bTrackOne": 1
+  },
+  {
+    "ID": 21,
+    "NavType": 21,
+    "MutexGroup": 1,
+    "IsNeedSave": false,
+    "UIType": 11,
+    "WorldStates": [
+      "EWS_Normal"
+    ],
+    "IsTwoDimensional": false
+  },
+  {
+    "ID": 22,
+    "NavType": 22,
+    "MutexGroup": 3,
+    "IsNeedSave": true,
+    "UIType": 1,
+    "WorldStates": [
+      "EWS_Normal"
+    ],
+    "IsTwoDimensional": false,
+    "bTrackOne": 1
+  },
+  {
+    "ID": 23,
+    "NavType": 23,
+    "MutexGroup": 14,
+    "IsNeedSave": false,
+    "UIType": 12,
+    "WorldStates": [
+      "EWS_Normal",
+      "EWS_Fight"
+    ],
+    "IsTwoDimensional": false
+  },
+  {
+    "ID": 24,
+    "NavType": 24,
+    "MutexGroup": 15,
+    "IsNeedSave": false,
+    "UIType": 13,
+    "WorldStates": [
+      "EWS_Normal",
+      "EWS_Fight"
+    ],
+    "IsTwoDimensional": false
+  },
+  {
+    "ID": 25,
+    "NavType": 25,
+    "MutexGroup": 3,
+    "IsNeedSave": false,
+    "UIType": 1,
+    "WorldStates": [
+      "EWS_Normal"
+    ],
+    "IsTwoDimensional": false,
+    "bTrackOne": 1
+  },
+  {
+    "ID": 26,
+    "NavType": 26,
+    "MutexGroup": 3,
+    "IsNeedSave": false,
+    "UIType": 1,
+    "WorldStates": [
+      "EWS_Normal"
+    ],
+    "IsTwoDimensional": false,
+    "bTrackOne": 1
+  },
+  {
+    "ID": 27,
+    "NavType": 27,
+    "MutexGroup": 3,
+    "IsNeedSave": false,
+    "UIType": 1,
+    "WorldStates": [
+      "EWS_Normal"
+    ],
+    "IsTwoDimensional": false,
+    "bTrackOne": 1
+  },
+  {
+    "ID": 28,
+    "NavType": 28,
+    "MutexGroup": 16,
+    "IsNeedSave": false,
+    "UIType": 1,
+    "WorldStates": [
+      "EWS_Normal"
+    ],
+    "IsTwoDimensional": false
+  },
+  {
+    "ID": 29,
+    "NavType": 29,
+    "MutexGroup": 17,
+    "IsNeedSave": false,
+    "UIType": 14,
+    "WorldStates": [
+      "EWS_Normal",
+      "EWS_Fight"
+    ],
+    "IsTwoDimensional": false
+  },
+  {
+    "ID": 30,
+    "NavType": 30,
+    "MutexGroup": 1,
+    "IsNeedSave": false,
+    "UIType": 15,
+    "WorldStates": [
+      "EWS_Normal"
+    ],
+    "IsTwoDimensional": false
+  },
+  {
+    "ID": 31,
+    "NavType": 31,
+    "MutexGroup": 19,
+    "IsNeedSave": false,
+    "UIType": 16,
+    "WorldStates": [
+      "EWS_Normal",
+      "EWS_Fight"
+    ],
+    "IsTwoDimensional": false
+  },
+  {
+    "ID": 32,
+    "NavType": 32,
+    "MutexGroup": 18,
+    "IsNeedSave": false,
+    "UIType": 17,
+    "WorldStates": [
+      "EWS_Normal",
+      "EWS_Fight"
+    ],
+    "IsTwoDimensional": false
+  }
+]

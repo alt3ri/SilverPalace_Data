@@ -1,0 +1,2 @@
+local GameSubModuleGroupConfigBase = {}
+return GameSubModuleGroupConfigBase

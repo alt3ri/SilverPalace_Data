@@ -1,0 +1,33 @@
+[
+  {
+    "ID": 1,
+    "HeadIconShowDistance": 2500,
+    "HeadNameShowDistance": 600,
+    "HeadFunctionShowDistance": 600,
+    "CommonLogicEventKey": "LogicEvent_TaskStep",
+    "BeHitCD": 5,
+    "NPCRotateTime": 3,
+    "NPCRotateLimit": 30,
+    "NPCRestoreRotateDistance": 600,
+    "StartLookAtDis": 350,
+    "StartLookAtAngle": 160,
+    "EndLookAtAngle": 180,
+    "NPCLookAtSocketName": "Head",
+    "MoveCameraMaxHeight": 90,
+    "MoveCameraMinHeight": 30,
+    "MoveCameraRotationPitch": -20,
+    "ScenarioDitherRadius": 300,
+    "IdealYaw": 30,
+    "IdealLowerPitch": 10,
+    "IdealUpperPitch": -20,
+    "RunAwayTime": 3,
+    "NPCRotateBlendIn": 0.7,
+    "NPCRotateBlendOut": 0.7
+  },
+  {
+    "ID": 2,
+    "HeadIconShowDistance": 4000,
+    "HeadNameShowDistance": 4000,
+    "HeadFunctionShowDistance": 4000
+  }
+]

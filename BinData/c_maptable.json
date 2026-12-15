@@ -1,0 +1,136 @@
+[
+  {
+    "ID": 1,
+    "Name": 1010500101,
+    "ScaleMin": 0.625,
+    "ScaleMax": 2.6,
+    "IndoorScaleMax": 4,
+    "MinOffset": {
+      "items": [
+        "FVector2D",
+        "0.01",
+        "0.01"
+      ]
+    },
+    "MaxOffset": {
+      "items": [
+        "FVector2D",
+        "0.99",
+        "0.99"
+      ]
+    },
+    "MiniMapAlpha": 0.3,
+    "IndoorMiniMapAlpha": 2,
+    "BeginAlpha": 0.6,
+    "PixelSizeRate": 39.0625,
+    "TileSize": {
+      "items": [
+        "FVector2D",
+        "1024",
+        "1024"
+      ]
+    },
+    "MapCenterPosInWorld": {
+      "items": [
+        "FVector",
+        "95852.190247",
+        "75424.949745",
+        "0"
+      ]
+    },
+    "RegionSheetName": "C_MapRegionInfo_SP",
+    "TileSheetName": "C_MapTile_SP",
+    "TileRowNum": 8,
+    "TileColNum": 10,
+    "MapImagePath": "/Game/UI/Common/Atlas/Sprites/CommonSubModule/MapUI/CBT2_Map/SP_WP_%d.SP_WP_%d",
+    "MapMaskPath": "/Game/UI/Common/Atlas/Sprites/CommonSubModule/MapUI/CBT2_Map/Mask/SP_WP_Mask_%d.SP_WP_Mask_%d"
+  },
+  {
+    "ID": 2,
+    "Name": 1010500101,
+    "ScaleMin": 1.2,
+    "ScaleMax": 2.6,
+    "IndoorScaleMax": 4,
+    "MinOffset": {
+      "items": [
+        "FVector2D",
+        "0.35",
+        "0.15"
+      ]
+    },
+    "MaxOffset": {
+      "items": [
+        "FVector2D",
+        "0.95",
+        "0.65"
+      ]
+    },
+    "MiniMapAlpha": 0.3,
+    "IndoorMiniMapAlpha": 2,
+    "BeginAlpha": 0.6,
+    "PixelSizeRate": 39.0625,
+    "TileSize": {
+      "items": [
+        "FVector2D",
+        "1024",
+        "1024"
+      ]
+    },
+    "MapCenterPosInWorld": {
+      "items": [
+        "FVector",
+        "95852.190247",
+        "75424.949745",
+        "0"
+      ]
+    },
+    "RegionSheetName": "C_MapRegionInfo_SP",
+    "TileSheetName": "C_MapTile_SP",
+    "TileRowNum": 8,
+    "TileColNum": 10,
+    "MapImagePath": "/Game/UI/Common/Atlas/Sprites/CommonSubModule/MapUI/CBT2_Map/SP_WP_%d.SP_WP_%d",
+    "MapMaskPath": "/Game/UI/Common/Atlas/Sprites/CommonSubModule/MapUI/CBT2_Map/Mask/SP_WP_Mask_%d.SP_WP_Mask_%d"
+  },
+  {
+    "ID": 3,
+    "Name": 1010500101,
+    "ScaleMin": 1.2,
+    "ScaleMax": 9.1733,
+    "IndoorScaleMax": 4,
+    "MinOffset": {
+      "items": [
+        "FVector2D",
+        "0",
+        "0"
+      ]
+    },
+    "MaxOffset": {
+      "items": [
+        "FVector2D",
+        "1",
+        "1"
+      ]
+    },
+    "MiniMapAlpha": 1,
+    "IndoorMiniMapAlpha": 1,
+    "BeginAlpha": 0.4,
+    "PixelSizeRate": 80,
+    "TileSize": {
+      "items": [
+        "FVector2D",
+        "1024",
+        "1024"
+      ]
+    },
+    "MapCenterPosInWorld": {
+      "items": [
+        "FVector",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "TileRowNum": 50,
+    "TileColNum": 50
+  }
+]

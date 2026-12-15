@@ -1,0 +1,29 @@
+[
+  {
+    "ID": 1,
+    "NodeDriveType": 2,
+    "NodeContentType": 1,
+    "NodeContent": 1,
+    "NextNodes": [
+      1000
+    ],
+    "bAutoNext": true
+  },
+  {
+    "ID": 1000,
+    "NodeDriveType": 2,
+    "NodeContentType": 3,
+    "NodeContent": 0,
+    "bAutoNext": false
+  },
+  {
+    "ID": 2000,
+    "NodeDriveType": 1,
+    "NodeContentType": 1,
+    "NodeContent": 2000,
+    "NextNodes": [
+      1
+    ],
+    "bAutoNext": false
+  }
+]

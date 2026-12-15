@@ -1,0 +1,33 @@
+[
+  {
+    "ID": 1,
+    "NodeDriveType": 1,
+    "NodeContentType": 2,
+    "NodeContent": 0,
+    "NextNodes": [
+      3
+    ]
+  },
+  {
+    "ID": 2,
+    "NodeDriveType": 3,
+    "NodeDriveEventKey": "OnSequenceFinish",
+    "NodeContentType": 3,
+    "NodeContent": 0
+  },
+  {
+    "ID": 3,
+    "NodeDriveType": 2,
+    "NodeContentType": 1,
+    "NodeContent": 1,
+    "NextNodes": [
+      4
+    ]
+  },
+  {
+    "ID": 4,
+    "NodeDriveType": 2,
+    "NodeContentType": 1,
+    "NodeContent": 2
+  }
+]

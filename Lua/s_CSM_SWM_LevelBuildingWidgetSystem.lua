@@ -1,0 +1,2 @@
+local s_CSM_SWM_LevelBuildingWidgetSystem = _SP.MakeClass(_SP.CommonDefine.LuaFilePath.SubModuleSystemBase)
+return s_CSM_SWM_LevelBuildingWidgetSystem

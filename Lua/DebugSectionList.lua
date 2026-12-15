@@ -1,0 +1,2 @@
+local DebugSectionList = {}
+return DebugSectionList

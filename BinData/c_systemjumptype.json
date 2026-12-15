@@ -1,0 +1,343 @@
+[
+  {
+    "ID": 1,
+    "SystemFunctionGroup": "DetectiveGuide"
+  },
+  {
+    "ID": 2
+  },
+  {
+    "ID": 3
+  },
+  {
+    "ID": 4,
+    "SystemFunctionGroup": "DungeonsLvSelectUI"
+  },
+  {
+    "ID": 5,
+    "SystemFunctionGroup": "StoreUI"
+  },
+  {
+    "ID": 6,
+    "SystemFunctionGroup": "BigMapPanel"
+  },
+  {
+    "ID": 7,
+    "SystemFunctionGroup": "SilverCreatureUI"
+  },
+  {
+    "ID": 8,
+    "SystemFunctionGroup": "TaskPanel"
+  },
+  {
+    "ID": 9,
+    "SystemFunctionGroup": "WantedPosterEnterUI"
+  },
+  {
+    "ID": 10,
+    "SystemFunctionGroup": "GachaUI",
+    "JumpReason": "SystemJump"
+  },
+  {
+    "ID": 11,
+    "SystemFunctionGroup": "MainHUD_BagShow",
+    "JumpReason": "SystemJump"
+  },
+  {
+    "ID": 12,
+    "SystemFunctionGroup": "MainHUD_CharacterShow",
+    "JumpReason": "Full",
+    "IntArgsTypeMapping": [
+      "TrainingFunction",
+      "CharacterlD "
+    ]
+  },
+  {
+    "ID": 13,
+    "SystemFunctionGroup": "MainHUD_CharacterShow",
+    "JumpReason": "Preview"
+  },
+  {
+    "ID": 14,
+    "SystemFunctionGroup": "Announcement"
+  },
+  {
+    "ID": 15,
+    "SystemFunctionGroup": "MainMenu_TeamShow"
+  },
+  {
+    "ID": 16,
+    "SystemFunctionGroup": "GameSettingUI"
+  },
+  {
+    "ID": 17,
+    "SystemFunctionGroup": "ActivityMainEntry"
+  },
+  {
+    "ID": 18,
+    "SystemFunctionGroup": "MainHUD_MainMenu"
+  },
+  {
+    "ID": 19,
+    "SystemFunctionGroup": "MailUI"
+  },
+  {
+    "ID": 20,
+    "SystemFunctionGroup": "WantedPoster_ViewBuildEntry",
+    "JumpReason": "WPViewBuildJump"
+  },
+  {
+    "ID": 21,
+    "SystemFunctionGroup": "GraphicHandBook"
+  },
+  {
+    "ID": 22,
+    "SystemFunctionGroup": "RealtySystem"
+  },
+  {
+    "ID": 23,
+    "SystemFunctionGroup": "CommonShopUI",
+    "JumpReason": "SystemJump"
+  },
+  {
+    "ID": 24,
+    "SystemFunctionGroup": "RegionalExplorationTotal"
+  },
+  {
+    "ID": 25,
+    "SystemFunctionGroup": "GameTimeControlUI"
+  },
+  {
+    "ID": 26,
+    "SystemFunctionGroup": "CaseBoard"
+  },
+  {
+    "ID": 27,
+    "SystemFunctionGroup": "WantedPoster_ViewBuildEntry",
+    "JumpReason": "OpenViewBuild"
+  },
+  {
+    "ID": 28,
+    "SystemFunctionGroup": "OutsideAttributeDisplayList",
+    "JumpReason": "Character"
+  },
+  {
+    "ID": 29,
+    "SystemFunctionGroup": "OutsideAttributeDisplayList",
+    "JumpReason": "PreviewCharacter"
+  },
+  {
+    "ID": 30,
+    "SystemFunctionGroup": "OutsideAttributeDisplayList",
+    "JumpReason": "TempCharacter"
+  },
+  {
+    "ID": 31,
+    "SystemFunctionGroup": "ItemComposeUI"
+  },
+  {
+    "ID": 32,
+    "SystemFunctionGroup": "CoreCollectionSubmitUI",
+    "JumpReason": "SystemJump"
+  },
+  {
+    "ID": 33,
+    "SystemFunctionGroup": "MainHUD_Photo",
+    "JumpReason": "SystemJump"
+  },
+  {
+    "ID": 34,
+    "SystemFunctionGroup": "AchievementMainUI"
+  },
+  {
+    "ID": 35,
+    "SystemFunctionGroup": "CompendiumUIModule"
+  },
+  {
+    "ID": 36,
+    "SystemFunctionGroup": "AffinityMainUI"
+  },
+  {
+    "ID": 37,
+    "SystemFunctionGroup": "HuntProcessBoardUI"
+  },
+  {
+    "ID": 38,
+    "SystemFunctionGroup": "RealtyShopUI"
+  },
+  {
+    "ID": 39,
+    "SystemFunctionGroup": "AbyssEntrance"
+  },
+  {
+    "ID": 40,
+    "SystemFunctionGroup": "IntelCenterUI"
+  },
+  {
+    "ID": 41,
+    "SystemFunctionGroup": "GameplayEntryUI"
+  },
+  {
+    "ID": 42,
+    "SystemFunctionGroup": "CharacterNetworkUI"
+  },
+  {
+    "ID": 43,
+    "SystemFunctionGroup": "IntelShopUI"
+  },
+  {
+    "ID": 44,
+    "SystemFunctionGroup": "WantedPosterBattlePassUI"
+  },
+  {
+    "ID": 45,
+    "SystemFunctionGroup": "LetterUI"
+  },
+  {
+    "ID": 46,
+    "SystemFunctionGroup": "MainHUD_CharacterShow",
+    "JumpReason": "Team"
+  },
+  {
+    "ID": 47,
+    "SystemFunctionGroup": "BalatroEntranceUI"
+  },
+  {
+    "ID": 48,
+    "SystemFunctionGroup": "GinkgoCafe"
+  },
+  {
+    "ID": 49,
+    "SystemFunctionGroup": "CommonStamina",
+    "JumpReason": "StaminaExchangeUI"
+  },
+  {
+    "ID": 50,
+    "SystemFunctionGroup": "IntelRealtyUI"
+  },
+  {
+    "ID": 51,
+    "SystemFunctionGroup": "ClueBoard",
+    "JumpReason": "ClueBoard",
+    "IntArgsTypeMapping": [
+      "CaseID",
+      "CaseType"
+    ]
+  },
+  {
+    "ID": 60,
+    "SystemFunctionGroup": "HilbertActivatorBagUI",
+    "JumpReason": "SystemJump"
+  },
+  {
+    "ID": 61,
+    "SystemFunctionGroup": "DungeonJump",
+    "JumpReason": "SystemJump"
+  },
+  {
+    "ID": 62,
+    "SystemFunctionGroup": "FriendUI"
+  },
+  {
+    "ID": 63,
+    "SystemFunctionGroup": "ProfileUI",
+    "JumpReason": "ProfileUI"
+  },
+  {
+    "ID": 64,
+    "SystemFunctionGroup": "ProfileEditUI",
+    "JumpReason": "ProfileEditUI",
+    "IntArgsTypeMapping": [
+      "TabIndex"
+    ]
+  },
+  {
+    "ID": 65,
+    "SystemFunctionGroup": "ProfilePreviewUI",
+    "JumpReason": "ProfilePreviewUI",
+    "IntArgsTypeMapping": [
+      "ItemID"
+    ]
+  },
+  {
+    "ID": 66,
+    "SystemFunctionGroup": "SocializationUI",
+    "JumpReason": "SocializationUI",
+    "IntArgsTypeMapping": [
+      "TabIndex"
+    ]
+  },
+  {
+    "ID": 67,
+    "SystemFunctionGroup": "BigMonthCardUI"
+  },
+  {
+    "ID": 68,
+    "SystemFunctionGroup": "CharacterGuideBook",
+    "JumpReason": "CharacterGuideBook",
+    "IntArgsTypeMapping": [
+      "CharacterID",
+      "TabIndex"
+    ]
+  },
+  {
+    "ID": 69,
+    "SystemFunctionGroup": "BeginnerGameStage"
+  },
+  {
+    "ID": 70,
+    "SystemFunctionGroup": "BigMapPanel",
+    "JumpReason": "GoTrack"
+  },
+  {
+    "ID": 71,
+    "SystemFunctionGroup": "AccessPathUI",
+    "JumpReason": "UnlockCondition"
+  },
+  {
+    "ID": 72,
+    "SystemFunctionGroup": "AccessPathUI",
+    "JumpReason": "AcquireItem",
+    "IntArgsTypeMapping": [
+      "ItemID"
+    ]
+  },
+  {
+    "ID": 73,
+    "SystemFunctionGroup": "VehicleUI",
+    "JumpReason": "VehicleUI"
+  },
+  {
+    "ID": 74,
+    "SystemFunctionGroup": "ExplorationAbilityUI"
+  },
+  {
+    "ID": 75,
+    "SystemFunctionGroup": "ProjectionPuzzleMainUI"
+  },
+  {
+    "ID": 76,
+    "SystemFunctionGroup": "FollowRewardUI"
+  },
+  {
+    "ID": 77,
+    "SystemFunctionGroup": "HomesteadButlerUI"
+  },
+  {
+    "ID": 78,
+    "SystemFunctionGroup": "HomesteadDecorationUI"
+  },
+  {
+    "ID": 79,
+    "SystemFunctionGroup": "HomesteadHandbookUI"
+  },
+  {
+    "ID": 80,
+    "SystemFunctionGroup": "NewspaperMainUI",
+    "JumpReason": "SystemJump"
+  },
+  {
+    "ID": 81,
+    "SystemFunctionGroup": "ChatUI"
+  }
+]

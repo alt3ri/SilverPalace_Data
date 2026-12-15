@@ -1,0 +1,39 @@
+[
+  {
+    "ID": 1,
+    "CaseGroup": 1,
+    "NodeType": "PasteClue",
+    "NodeParam": "101.0",
+    "FrontNode": "0.0"
+  },
+  {
+    "ID": 2,
+    "CaseGroup": 1,
+    "NodeType": "FinishNode",
+    "NodeParam": "3;4;5",
+    "FrontNode": "1.0",
+    "FinishNodeTips": "凶手是谁？",
+    "FinishNodeDoneTips": "凶手是银拳"
+  },
+  {
+    "ID": 3,
+    "CaseGroup": 1,
+    "NodeType": "PasteClue",
+    "NodeParam": "102.0",
+    "FrontNode": "2.0"
+  },
+  {
+    "ID": 4,
+    "CaseGroup": 1,
+    "NodeType": "PasteClue",
+    "NodeParam": "103.0",
+    "FrontNode": "2.0"
+  },
+  {
+    "ID": 5,
+    "CaseGroup": 1,
+    "NodeType": "PasteClue",
+    "NodeParam": "104.0",
+    "FrontNode": "2.0"
+  }
+]

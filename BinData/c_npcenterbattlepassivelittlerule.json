@@ -1,0 +1,12 @@
+[
+  {
+    "ID": 1,
+    "EventName": "PlayerTakeOutWeapon",
+    "InTimeExecuteEvent": "StartBattle"
+  },
+  {
+    "ID": 2,
+    "EventName": "EnterFight",
+    "PreExecuteEvent": "StartBattle"
+  }
+]

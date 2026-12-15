@@ -1,0 +1,78 @@
+[
+  {
+    "ID": 300001,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "SequenceId": "Combo.BirdAnimal",
+    "DurationSeconds": 0.4,
+    "ImpactNormalizedTime": 0.35,
+    "bActivateEnabled": "true",
+    "ActivateEffectId": "BirdColorAttack",
+    "bFlightEnabled": "true",
+    "FlightEffectId": "BirdColorFlight"
+  },
+  {
+    "ID": 300002,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "SequenceId": "Combo.BirdBird",
+    "DurationSeconds": 0.5,
+    "ImpactNormalizedTime": 0.35,
+    "bActivateEnabled": "true",
+    "ActivateEffectId": "BirdBirdClear"
+  },
+  {
+    "ID": 300003,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "SequenceId": "Combo.BirdBomb",
+    "DurationSeconds": 0.5,
+    "ImpactNormalizedTime": 0.35,
+    "bActivateEnabled": "true",
+    "ActivateEffectId": "BirdBombConvert",
+    "bFlightEnabled": "true",
+    "FlightEffectId": "BirdBombFlight"
+  },
+  {
+    "ID": 300004,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "SequenceId": "Combo.BirdLine",
+    "DurationSeconds": 0.5,
+    "ImpactNormalizedTime": 0.35,
+    "bActivateEnabled": "true",
+    "ActivateEffectId": "BirdLineConvert",
+    "bFlightEnabled": "true",
+    "FlightEffectId": "BirdLineFlight"
+  },
+  {
+    "ID": 300005,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "SequenceId": "Combo.BombBomb",
+    "DurationSeconds": 0.5,
+    "ImpactNormalizedTime": 0.35,
+    "bActivateEnabled": "true",
+    "ActivateEffectId": "BombExplosion"
+  },
+  {
+    "ID": 300006,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "SequenceId": "Combo.LineBomb",
+    "DurationSeconds": 0.5,
+    "ImpactNormalizedTime": 0.35,
+    "bActivateEnabled": "true",
+    "ActivateEffectId": "ColumnClear"
+  },
+  {
+    "ID": 300007,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "SequenceId": "Combo.LineLine",
+    "DurationSeconds": 0.5,
+    "ImpactNormalizedTime": 0.35,
+    "bActivateEnabled": "true",
+    "ActivateEffectId": "ColumnClear"
+  }
+]

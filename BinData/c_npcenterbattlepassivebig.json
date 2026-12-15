@@ -1,0 +1,77 @@
+[
+  {
+    "ID": 1,
+    "EventName": "PlayerAttackDuration",
+    "EventTime": 2.3
+  },
+  {
+    "ID": 3,
+    "EventName": "NPCBeAttacked",
+    "PreEventDelayTime": 0.1
+  },
+  {
+    "ID": 4,
+    "EventName": "NPCShowHitFX",
+    "EventParam": "2.0"
+  },
+  {
+    "ID": 5,
+    "EventName": "NPCShowFX",
+    "EventTime": 2.2,
+    "PreEventDelayTime": 0.2
+  },
+  {
+    "ID": 6,
+    "EventName": "WallStart",
+    "PreEventDelayTime": 0.25
+  },
+  {
+    "ID": 7,
+    "EventName": "NPCFlowHide",
+    "EventParam": "1.0",
+    "PreEventDelayTime": 0.25
+  },
+  {
+    "ID": 8,
+    "EventName": "UnlockPlayerInput",
+    "PreEvent": 11,
+    "PreEventDelayTime": 0
+  },
+  {
+    "ID": 9,
+    "EventName": "PlayerPreFightDuration",
+    "EventTime": 7.5,
+    "PreEvent": 1
+  },
+  {
+    "ID": 10,
+    "EventName": "NPCChangeToMonsterShow",
+    "EventTime": 3.67,
+    "PreEventDelayTime": 0.82
+  },
+  {
+    "ID": 11,
+    "EventName": "PlayerTakeOutWeaponShow",
+    "EventTime": 5.82,
+    "EventParam": "1002.0",
+    "PreEvent": 10,
+    "PreEventDelayTime": 0
+  },
+  {
+    "ID": 12,
+    "EventName": "EnterTimeDilation",
+    "EventTime": 3,
+    "PreEventDelayTime": 0.08
+  },
+  {
+    "ID": 13,
+    "EventName": "CancelTimeDilation",
+    "PreEvent": 12
+  },
+  {
+    "ID": 14,
+    "EventName": "CancelSceneBlackEffect",
+    "PreEvent": 0,
+    "PreEventDelayTime": 0.5
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "ID": 2,
+    "NodeDriveType": 2,
+    "NodeContentType": 1,
+    "NodeContent": 2,
+    "NextNodes": [
+      4
+    ],
+    "IsJumpNode": 0,
+    "SkipSynopsis": 0,
+    "bAutoNext": false
+  },
+  {
+    "ID": 4,
+    "NodeDriveType": 2,
+    "NodeContentType": 1,
+    "NodeContent": 4,
+    "NextNodes": [
+      1000
+    ],
+    "IsJumpNode": 0,
+    "SkipSynopsis": 0,
+    "bAutoNext": false
+  },
+  {
+    "ID": 1000,
+    "NodeDriveType": 2,
+    "NodeContentType": 3,
+    "NodeContent": 0,
+    "IsJumpNode": 1,
+    "SkipSynopsis": 999,
+    "bAutoNext": false
+  },
+  {
+    "ID": 2000,
+    "NodeDriveType": 1,
+    "NodeContentType": 1,
+    "NodeContent": 2000,
+    "NextNodes": [
+      2
+    ],
+    "IsJumpNode": 0,
+    "SkipSynopsis": 0,
+    "bAutoNext": false
+  }
+]

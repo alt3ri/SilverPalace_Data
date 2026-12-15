@@ -1,0 +1,153 @@
+[
+  {
+    "ID": 1,
+    "SystemFunctionGroupSwitcherType": 3,
+    "IsCritical": true
+  },
+  {
+    "ID": 2,
+    "SystemFunctionGroupSwitcherType": 1,
+    "TargetWorldState": "EWS_UISystem",
+    "RejectWorldStates": [
+      "EWS_PreFight",
+      "EWS_Fight",
+      "EWS_PostFight"
+    ],
+    "IsCritical": false,
+    "PauseGameReason": "UISystem",
+    "PauseType": "UIOpen"
+  },
+  {
+    "ID": 3,
+    "SystemFunctionGroupSwitcherType": 1,
+    "RejectWorldStates": [
+      "EWS_PreFight",
+      "EWS_Fight",
+      "EWS_PostFight"
+    ],
+    "IsCritical": false
+  },
+  {
+    "ID": 4,
+    "SystemFunctionGroupSwitcherType": 1,
+    "RejectWorldStates": [
+      "EWS_PreFight",
+      "EWS_Fight",
+      "EWS_PostFight"
+    ],
+    "IsCritical": false
+  },
+  {
+    "ID": 5,
+    "SystemFunctionGroupSwitcherType": 1,
+    "TargetWorldState": "EWS_UISystem",
+    "IsCritical": false,
+    "PauseGameReason": "UISystem",
+    "PauseType": "UIOpen"
+  },
+  {
+    "ID": 6,
+    "SystemFunctionGroupSwitcherType": 1,
+    "IsCritical": false
+  },
+  {
+    "ID": 7,
+    "SystemFunctionGroupSwitcherType": 1,
+    "IsCritical": false
+  },
+  {
+    "ID": 8,
+    "SystemFunctionGroupSwitcherType": 1,
+    "TargetWorldState": "EWS_UISystem",
+    "RequireWorldStates": [
+      "EWS_Normal",
+      "EWS_Fight",
+      "EWS_PostFight",
+      "EWS_Die"
+    ],
+    "IsCritical": false,
+    "PauseGameReason": "UISystem",
+    "PauseType": "UIOpen"
+  },
+  {
+    "ID": 9,
+    "SystemFunctionGroupSwitcherType": 2,
+    "IsCritical": false
+  },
+  {
+    "ID": 10,
+    "SystemFunctionGroupSwitcherType": 1,
+    "RejectWorldStates": [
+      "EWS_PreFight",
+      "EWS_Fight",
+      "EWS_PostFight"
+    ],
+    "IsCritical": false
+  },
+  {
+    "ID": 11,
+    "SystemFunctionGroupSwitcherType": 1,
+    "TargetWorldState": "EWS_LittleGame",
+    "RejectWorldStates": [
+      "EWS_PreFight",
+      "EWS_Fight",
+      "EWS_PostFight"
+    ],
+    "IsCritical": false
+  },
+  {
+    "ID": 12,
+    "SystemFunctionGroupSwitcherType": 1,
+    "TargetWorldState": "EWS_UISystem",
+    "RejectWorldStates": [
+      "EWS_PreFight",
+      "EWS_Fight",
+      "EWS_PostFight"
+    ],
+    "IsCritical": false
+  },
+  {
+    "ID": 13,
+    "SystemFunctionGroupSwitcherType": 1,
+    "TargetWorldState": "EWS_UISystem",
+    "RejectWorldStates": [
+      "EWS_PreFight",
+      "EWS_Fight",
+      "EWS_PostFight"
+    ],
+    "IsCritical": false,
+    "PauseGameReason": "UISystem",
+    "PauseType": "UIOpen"
+  },
+  {
+    "ID": 14,
+    "SystemFunctionGroupSwitcherType": 1,
+    "TargetWorldState": "EWS_Interactive",
+    "RejectWorldStates": [
+      "EWS_PreFight",
+      "EWS_Fight",
+      "EWS_PostFight"
+    ],
+    "IsCritical": false
+  },
+  {
+    "ID": 15,
+    "SystemFunctionGroupSwitcherType": 3,
+    "TargetWorldState": "EWS_UISystem",
+    "IsCritical": true
+  },
+  {
+    "ID": 16,
+    "SystemFunctionGroupSwitcherType": 1,
+    "TargetWorldState": "EWS_UISystem",
+    "RejectWorldStates": [
+      "EWS_PreFight",
+      "EWS_Fight",
+      "EWS_PostFight",
+      "EWS_Focus"
+    ],
+    "IsCritical": false,
+    "PauseGameReason": "UISystem",
+    "PauseType": "UIOpen"
+  }
+]

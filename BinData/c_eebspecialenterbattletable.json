@@ -1,0 +1,85 @@
+[
+  {
+    "ID": 1,
+    "EventName": "SpecialAttackGE"
+  },
+  {
+    "ID": 2,
+    "EventName": "NPCHitShow"
+  },
+  {
+    "ID": 15,
+    "EventName": "NPCExposedShow",
+    "PreEvent": 2
+  },
+  {
+    "ID": 4,
+    "EventName": "MonsterFacingCorrection",
+    "PreEvent": 2
+  },
+  {
+    "ID": 5,
+    "EventName": "PlayerTeleport",
+    "PreEvent": 4
+  },
+  {
+    "ID": 7,
+    "EventName": "TransitionCamera",
+    "EventParam": [
+      "HideCharacter"
+    ]
+  },
+  {
+    "ID": 18,
+    "EventName": "NPCCameraShow",
+    "EventParam": [
+      "HideCharacter"
+    ],
+    "PreEvent": 2
+  },
+  {
+    "ID": 14,
+    "EventName": "SpecialDrawWeaponShow",
+    "PreEvent": 15
+  },
+  {
+    "ID": 13,
+    "EventName": "MonsterCameraShow",
+    "EventParam": [
+      "HideCharacter"
+    ],
+    "PreEvent": 15
+  },
+  {
+    "ID": 17,
+    "EventName": "StartBattleArea",
+    "PreEvent": 15
+  },
+  {
+    "ID": 6,
+    "EventName": "EnterFight",
+    "PreEvent": 13
+  },
+  {
+    "ID": 8,
+    "EventName": "WallStart",
+    "PreEventDelayTime": 0.1
+  },
+  {
+    "ID": 12,
+    "EventName": "CancelSceneBlackEffect",
+    "PreEventDelayTime": 0.3
+  },
+  {
+    "ID": 16,
+    "EventName": "PlayAudioEvents",
+    "EventParam": [
+      "30012",
+      "30062"
+    ]
+  },
+  {
+    "ID": 19,
+    "EventName": "StartBattleBegin"
+  }
+]

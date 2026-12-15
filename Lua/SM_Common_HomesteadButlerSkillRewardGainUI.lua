@@ -1,0 +1,11 @@
+local SM_Common_HomesteadButlerSkillRewardGainUI = _SP.MakeClass(_SP.CommonDefine.LuaFilePath.SubModuleBase)
+SM_Common_HomesteadButlerSkillRewardGainUI.SubModuleConfig = _SP.MakeClass("Module/CommonSubModule/SubModule_HomesteadButlerSkillRewardGainUI/SMC_Common_HomesteadButlerSkillRewardGainUI"):New()
+SM_Common_HomesteadButlerSkillRewardGainUI.SystemListConfig = _SP.MakeClass("Module/CommonSubModule/SubModule_HomesteadButlerSkillRewardGainUI/SL_Common_HomesteadButlerSkillRewardGainUI"):New()
+
+function SM_Common_HomesteadButlerSkillRewardGainUI:OnInitialize(MainModuleConfig)
+end
+
+function SM_Common_HomesteadButlerSkillRewardGainUI:OnUnInitialize()
+end
+
+return SM_Common_HomesteadButlerSkillRewardGainUI

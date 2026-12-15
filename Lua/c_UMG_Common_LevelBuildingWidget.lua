@@ -1,0 +1,2 @@
+local c_UMG_Common_LevelBuildingWidget = _SP.MakeClass("Module/CommonSubModule/SubModule_SceneWidgetManager/Controller/SceneWidgetControllerBase")
+return c_UMG_Common_LevelBuildingWidget

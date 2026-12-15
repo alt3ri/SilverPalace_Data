@@ -1,0 +1,32 @@
+[
+  {
+    "ID": 1,
+    "EventName": "PlayerAttackDuration",
+    "EventTime": 1
+  },
+  {
+    "ID": 2,
+    "EventName": "PlayerAttackDurationGE",
+    "PreEvent": 1
+  },
+  {
+    "ID": 3,
+    "EventName": "WallStart"
+  },
+  {
+    "ID": 4,
+    "EventName": "NPCFlowHide",
+    "EventParam": "0.0"
+  },
+  {
+    "ID": 5,
+    "EventName": "UnlockPlayerMoveInput",
+    "PreEventDelayTime": 1
+  },
+  {
+    "ID": 6,
+    "EventName": "PlayerPreFightDuration",
+    "EventTime": 0.1,
+    "PreEvent": 1
+  }
+]

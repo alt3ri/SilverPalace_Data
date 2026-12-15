@@ -1,0 +1,27 @@
+[
+  {
+    "ID": 1,
+    "EventName": "PlayerPreExitBattleGE"
+  },
+  {
+    "ID": 2,
+    "EventName": "PlayerPostFightGE",
+    "EventTime": 1,
+    "PreEvent": 1,
+    "PreEventDelayTime": 0
+  },
+  {
+    "ID": 3,
+    "EventName": "PostFightDuration",
+    "EventTime": 5,
+    "PreEvent": 1
+  },
+  {
+    "ID": 4,
+    "EventName": "PlayAudioEvents",
+    "EventParam": [
+      "14164"
+    ],
+    "PreEvent": 1
+  }
+]

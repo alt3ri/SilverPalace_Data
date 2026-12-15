@@ -1,0 +1,4 @@
+local SMC_BW_MapExplorationManger = {}
+SMC_BW_MapExplorationManger.SubRegionProgressPath = "Module/MainModule_BigWorld/SM_BW_MapExplorationManger/ModuleSystem/Data/lt_BW_C_SubRegionProgress"
+SMC_BW_MapExplorationManger.SequenceDataClassPath = "Module/MainModule_BigWorld/SM_BW_MapExplorationManger/ModuleSystem/Data/lt_BW_C_SequenceData"
+return SMC_BW_MapExplorationManger

@@ -1,0 +1,39 @@
+[
+  {
+    "ID": 1,
+    "TagName": "SetUp",
+    "ParseTagFunctionName": "ParseTagParams_SetUp",
+    "EnableNavigation": true,
+    "DefaultContextID": 0,
+    "DirectOpenContextID": 2
+  },
+  {
+    "ID": 2,
+    "TagName": "Summary_Cell",
+    "ParseTagFunctionName": "ParseTagParams_Summary_Cell",
+    "EnableNavigation": true,
+    "DefaultContextID": 3,
+    "DirectOpenContextID": 2
+  },
+  {
+    "ID": 3,
+    "TagName": "Text_Cell",
+    "ParseTagFunctionName": "ParseTagParams_Text_Cell",
+    "EnableNavigation": false
+  },
+  {
+    "ID": 4,
+    "TagName": "Element_Cell",
+    "ParseTagFunctionName": "ParseTagParams_Element_Cell",
+    "EnableNavigation": true,
+    "DefaultContextID": 1
+  },
+  {
+    "ID": 5,
+    "TagName": "CaseSwitch_Cell",
+    "ParseTagFunctionName": "ParseTagParams_CaseSwitch_Cell",
+    "EnableNavigation": true,
+    "DefaultContextID": 0,
+    "DirectOpenContextID": 0
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "ID": 1,
+    "TemplateId": 30225,
+    "BlackFadeInTime": [
+      0,
+      1,
+      1
+    ],
+    "BlackFadeOutTime": [
+      0,
+      1,
+      1
+    ],
+    "ResourceSuffix": "C_30225",
+    "UIStyle": 2,
+    "Chapter": 1,
+    "Act": 6,
+    "Section": 1,
+    "Cut": 30225,
+    "FineTuneLock": true,
+    "bUseBigWorldWind": false,
+    "WindDirection": {
+      "items": [
+        "FVector",
+        "1.00",
+        "0.00",
+        "-0.00"
+      ]
+    },
+    "bOverrideNormalPOIVisible": true,
+    "NormalVisiblePOIs": [
+      3,
+      9,
+      4,
+      12,
+      1,
+      16
+    ],
+    "bDefaultEmotionWithBlink": false,
+    "bEnterImmediately": false,
+    "bTextFree": false,
+    "bEnableStreaming": true,
+    "StreamingRadius": 10000,
+    "bDisablePlotWet": false,
+    "bForbidSkip": false,
+    "ClapperboardSplineID": 103,
+    "bLoadingBlockMusic": true,
+    "bBlackScreenBlockMusic": false,
+    "bEnableCameraPivot": true,
+    "TransitionInCameraHeight": 200,
+    "TransitionInCameraPivotOffset": {
+      "items": [
+        "FVector",
+        "0.00",
+        "0.00",
+        "225.00"
+      ]
+    },
+    "TransitionInCameraPivotRotator": {
+      "items": [
+        "FRotator",
+        "-15.00",
+        "0.00",
+        "0.00"
+      ]
+    },
+    "bVideoUIForceTopLayer": false,
+    "bNeedAudioCommonDT": false,
+    "bBattleOneShotOutEnd": false
+  }
+]

@@ -1,0 +1,479 @@
+[
+  {
+    "ID": 100001,
+    "ExeOrder": 1,
+    "LinkageTrigger": [
+      101052,
+      101053,
+      101054
+    ],
+    "Platforms": [
+      "Android",
+      "IOS"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100004,
+    "ExeOrder": 7,
+    "Platforms": [
+      "Android",
+      "IOS"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100005,
+    "ExeOrder": 7,
+    "Platforms": [
+      "Android",
+      "IOS"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100006,
+    "ExeOrder": 7,
+    "Platforms": [
+      "Android",
+      "IOS"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100007,
+    "OptionLoad": [
+      300,
+      110,
+      90,
+      70,
+      50,
+      30,
+      10
+    ],
+    "ExeOrder": 1,
+    "Feature0": [
+      "r.mobile.DesiredResY 1080",
+      "r.ScreenPercentage 100"
+    ],
+    "Feature1": [
+      "r.mobile.DesiredResY 976",
+      "r.ScreenPercentage 100"
+    ],
+    "Feature2": [
+      "r.mobile.DesiredResY 880",
+      "r.ScreenPercentage 100"
+    ],
+    "Feature3": [
+      "r.mobile.DesiredResY 768",
+      "r.ScreenPercentage 100"
+    ],
+    "Feature4": [
+      "r.mobile.DesiredResY 720",
+      "r.ScreenPercentage 100"
+    ],
+    "Feature5": [
+      "r.mobile.DesiredResY 720",
+      "r.ScreenPercentage 90"
+    ],
+    "Feature6": [
+      "r.mobile.DesiredResY 720",
+      "r.ScreenPercentage 80"
+    ],
+    "Platforms": [
+      "Android",
+      "IOS"
+    ],
+    "GCQualityToCustom": true
+  },
+  {
+    "ID": 100102,
+    "OptionLoad": [
+      0,
+      150,
+      400
+    ],
+    "ExeOrder": 8,
+    "Feature0": [
+      "t.MaxFPS 30",
+      "r.SDOC.ParallelGather 0",
+      "r.SDOC.ParallelProcessOccludee 0",
+      "r.MeshDrawCommands.ParallelPassSetup 0"
+    ],
+    "Feature1": [
+      "t.MaxFPS 45",
+      "r.SDOC.ParallelGather 0",
+      "r.SDOC.ParallelProcessOccludee 0",
+      "r.MeshDrawCommands.ParallelPassSetup 0"
+    ],
+    "Feature2": [
+      "t.MaxFPS 60",
+      "r.SDOC.ParallelGather 1",
+      "r.SDOC.ParallelProcessOccludee 1",
+      "r.MeshDrawCommands.ParallelPassSetup 1"
+    ],
+    "Platforms": [
+      "Android",
+      "IOS"
+    ],
+    "GCQualityToCustom": true
+  },
+  {
+    "ID": 100105,
+    "OptionLoad": [
+      30,
+      20,
+      10,
+      0
+    ],
+    "ExeOrder": 2,
+    "Feature0": [
+      "sg.EffectsQuality 3"
+    ],
+    "Feature1": [
+      "sg.EffectsQuality 2"
+    ],
+    "Feature2": [
+      "sg.EffectsQuality 1"
+    ],
+    "Feature3": [
+      "sg.EffectsQuality 0"
+    ],
+    "Platforms": [
+      "Android",
+      "IOS"
+    ],
+    "GCQualityToCustom": true
+  },
+  {
+    "ID": 100106,
+    "OptionLoad": [
+      40,
+      30,
+      20,
+      10
+    ],
+    "ExeOrder": 4,
+    "Feature0": [
+      "sg.ShadowQuality 3"
+    ],
+    "Feature1": [
+      "sg.ShadowQuality 2"
+    ],
+    "Feature2": [
+      "sg.ShadowQuality 1"
+    ],
+    "Feature3": [
+      "sg.ShadowQuality 0"
+    ],
+    "Platforms": [
+      "Android",
+      "IOS"
+    ],
+    "GCQualityToCustom": true
+  },
+  {
+    "ID": 100108,
+    "OptionLoad": [
+      40,
+      30,
+      20,
+      10
+    ],
+    "ExeOrder": 2,
+    "Feature0": [
+      "sg.PostProcessQuality 3"
+    ],
+    "Feature1": [
+      "sg.PostProcessQuality 2"
+    ],
+    "Feature2": [
+      "sg.PostProcessQuality 1"
+    ],
+    "Feature3": [
+      "sg.PostProcessQuality 0"
+    ],
+    "Platforms": [
+      "Android",
+      "IOS"
+    ],
+    "GCQualityToCustom": true
+  },
+  {
+    "ID": 100112,
+    "OptionLoad": [
+      20,
+      0
+    ],
+    "ExeOrder": 8,
+    "Feature0": [
+      "r.BloomQuality 1"
+    ],
+    "Feature1": [
+      "r.BloomQuality 0"
+    ],
+    "Platforms": [
+      "Android",
+      "IOS"
+    ],
+    "GCQualityToCustom": true
+  },
+  {
+    "ID": 100115,
+    "OptionLoad": [
+      40,
+      30,
+      20,
+      10
+    ],
+    "ExeOrder": 1,
+    "Feature0": [
+      "sg.ViewDistanceQuality 3"
+    ],
+    "Feature1": [
+      "sg.ViewDistanceQuality 2"
+    ],
+    "Feature2": [
+      "sg.ViewDistanceQuality 1"
+    ],
+    "Feature3": [
+      "sg.ViewDistanceQuality 0"
+    ],
+    "Platforms": [
+      "Android",
+      "IOS"
+    ],
+    "GCQualityToCustom": true
+  },
+  {
+    "ID": 100120,
+    "OptionLoad": [
+      50,
+      40,
+      30,
+      20,
+      10
+    ],
+    "ExeOrder": 1,
+    "Platforms": [
+      "Android",
+      "IOS"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100123,
+    "OptionLoad": [
+      20,
+      15,
+      10,
+      5
+    ],
+    "ExeOrder": 1,
+    "Feature0": [
+      "sg.TextureQuality 3"
+    ],
+    "Feature1": [
+      "sg.TextureQuality 2"
+    ],
+    "Feature2": [
+      "sg.TextureQuality 1"
+    ],
+    "Feature3": [
+      "sg.TextureQuality 0"
+    ],
+    "Platforms": [
+      "Android",
+      "IOS"
+    ],
+    "GCQualityToCustom": true
+  },
+  {
+    "ID": 100124,
+    "OptionLoad": [
+      40,
+      30,
+      20,
+      10
+    ],
+    "ExeOrder": 1,
+    "Feature0": [
+      "sg.GlobalIlluminationQuality 3"
+    ],
+    "Feature1": [
+      "sg.GlobalIlluminationQuality 2"
+    ],
+    "Feature2": [
+      "sg.GlobalIlluminationQuality 1"
+    ],
+    "Feature3": [
+      "sg.GlobalIlluminationQuality 0"
+    ],
+    "Platforms": [
+      "Android",
+      "IOS"
+    ],
+    "GCQualityToCustom": true
+  },
+  {
+    "ID": 100125,
+    "OptionLoad": [
+      40,
+      0
+    ],
+    "ExeOrder": 1,
+    "Feature0": [
+      "r.Mobile.DOF.DownsampleFactor 2",
+      "r.DepthOfFieldQuality 1"
+    ],
+    "Feature1": [
+      "r.Mobile.DOF.DownsampleFactor 2",
+      "r.DepthOfFieldQuality 0"
+    ],
+    "Platforms": [
+      "Android",
+      "IOS"
+    ],
+    "GCQualityToCustom": true
+  },
+  {
+    "ID": 100126,
+    "OptionLoad": [
+      20,
+      15,
+      10,
+      5
+    ],
+    "ExeOrder": 1,
+    "Feature0": [
+      "sg.FoliageQuality 3"
+    ],
+    "Feature1": [
+      "sg.FoliageQuality 2"
+    ],
+    "Feature2": [
+      "sg.FoliageQuality 1"
+    ],
+    "Feature3": [
+      "sg.FoliageQuality 0"
+    ],
+    "Platforms": [
+      "Android",
+      "IOS"
+    ],
+    "GCQualityToCustom": true
+  },
+  {
+    "ID": 101050,
+    "ExeOrder": 1,
+    "Feature0": [
+      "r.mobile.DesiredResY 1080"
+    ],
+    "Feature1": [
+      "r.mobile.DesiredResY 864"
+    ],
+    "Feature2": [
+      "r.mobile.DesiredResY 720"
+    ],
+    "Platforms": [
+      "Android"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 101051,
+    "ExeOrder": 1,
+    "Feature0": [
+      "r.mobile.DesiredResY 1080"
+    ],
+    "Feature1": [
+      "r.mobile.DesiredResY 864"
+    ],
+    "Feature2": [
+      "r.mobile.DesiredResY 720"
+    ],
+    "Platforms": [
+      "IOS"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 101052,
+    "OptionLoad": [
+      40,
+      30,
+      20,
+      10,
+      0
+    ],
+    "ExeOrder": 1,
+    "Feature0": [
+      "sg.ShadingQuality 3"
+    ],
+    "Feature1": [
+      "sg.ShadingQuality 2"
+    ],
+    "Feature2": [
+      "sg.ShadingQuality 2"
+    ],
+    "Feature3": [
+      "sg.ShadingQuality 1"
+    ],
+    "Feature4": [
+      "sg.ShadingQuality 0"
+    ],
+    "Platforms": [
+      "Android",
+      "IOS"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 101053,
+    "ExeOrder": 3,
+    "Feature0": [
+      "r.ProbeGI.DistanceScale 1.0"
+    ],
+    "Feature1": [
+      "r.ProbeGI.DistanceScale 0.8"
+    ],
+    "Feature2": [
+      "r.ProbeGI.DistanceScale 0.7"
+    ],
+    "Feature3": [
+      "r.ProbeGI.DistanceScale 0.6"
+    ],
+    "Feature4": [
+      "r.ProbeGI.DistanceScale 0.5"
+    ],
+    "Platforms": [
+      "Android",
+      "IOS"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 101054,
+    "ExeOrder": 5,
+    "Feature0": [
+      "r.MaterialQualityLevel 1"
+    ],
+    "Feature1": [
+      "r.MaterialQualityLevel 0"
+    ],
+    "Platforms": [
+      "Android",
+      "IOS"
+    ],
+    "GCQualityToCustom": false
+  },
+  {
+    "ID": 100207,
+    "ExeOrder": 8,
+    "Platforms": [
+      "Android",
+      "IOS"
+    ],
+    "GCQualityToCustom": false
+  }
+]

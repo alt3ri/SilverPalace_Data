@@ -1,0 +1,124 @@
+[
+  {
+    "ID": 1000,
+    "NodeDriveType": 2,
+    "NodeContentType": 3,
+    "NodeContent": 0
+  },
+  {
+    "ID": 1,
+    "NodeDriveType": 1,
+    "NodeContentType": 1,
+    "NodeContent": 1,
+    "NextNodes": [
+      2
+    ]
+  },
+  {
+    "ID": 2,
+    "NodeDriveType": 2,
+    "NodeContentType": 1,
+    "NodeContent": 2,
+    "NextNodes": [
+      3
+    ]
+  },
+  {
+    "ID": 3,
+    "NodeDriveType": 2,
+    "NodeContentType": 1,
+    "NodeContent": 3,
+    "NextNodes": [
+      2003
+    ]
+  },
+  {
+    "ID": 2003,
+    "NodeDriveType": 2,
+    "NodeContentType": 19,
+    "NodeContent": 2003,
+    "NextNodes": [
+      3001,
+      3002
+    ]
+  },
+  {
+    "ID": 4,
+    "NodeDriveType": 2,
+    "NodeContentType": 1,
+    "NodeContent": 4,
+    "NextNodes": [
+      5
+    ]
+  },
+  {
+    "ID": 5,
+    "NodeDriveType": 2,
+    "NodeContentType": 1,
+    "NodeContent": 5,
+    "NextNodes": [
+      6
+    ]
+  },
+  {
+    "ID": 6,
+    "NodeDriveType": 2,
+    "NodeContentType": 1,
+    "NodeContent": 6,
+    "NextNodes": [
+      7
+    ]
+  },
+  {
+    "ID": 7,
+    "NodeDriveType": 2,
+    "NodeContentType": 1,
+    "NodeContent": 7,
+    "NextNodes": [
+      8
+    ]
+  },
+  {
+    "ID": 8,
+    "NodeDriveType": 2,
+    "NodeContentType": 1,
+    "NodeContent": 8,
+    "NextNodes": [
+      9
+    ]
+  },
+  {
+    "ID": 9,
+    "NodeDriveType": 2,
+    "NodeContentType": 1,
+    "NodeContent": 9
+  },
+  {
+    "ID": 3001,
+    "NodeDriveType": 5,
+    "NodeContentType": 1,
+    "NodeContent": 3001,
+    "NextNodes": [
+      4
+    ],
+    "VariableTaskType": 1,
+    "VariableTaskID": 910015,
+    "VariableReadVariableID": 10010,
+    "VariableRelation": "=",
+    "VariableTargetValue": "1"
+  },
+  {
+    "ID": 3002,
+    "NodeDriveType": 5,
+    "NodeContentType": 1,
+    "NodeContent": 3002,
+    "NextNodes": [
+      8
+    ],
+    "VariableTaskType": 1,
+    "VariableTaskID": 910015,
+    "VariableReadVariableID": 10010,
+    "VariableRelation": "!=",
+    "VariableTargetValue": "1"
+  }
+]

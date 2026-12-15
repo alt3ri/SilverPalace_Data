@@ -1,0 +1,856 @@
+[
+  {
+    "ID": 1,
+    "TreeType": 1
+  },
+  {
+    "ID": 2,
+    "TreeType": 1,
+    "PrerequisiteIDs": [
+      1
+    ],
+    "PrerequisiteLevels": [
+      1
+    ]
+  },
+  {
+    "ID": 3,
+    "TreeType": 1,
+    "PrerequisiteIDs": [
+      1
+    ],
+    "PrerequisiteLevels": [
+      1
+    ]
+  },
+  {
+    "ID": 4,
+    "TreeType": 1,
+    "PrerequisiteIDs": [
+      2
+    ],
+    "PrerequisiteLevels": [
+      1
+    ]
+  },
+  {
+    "ID": 5,
+    "TreeType": 1,
+    "PrerequisiteIDs": [
+      2
+    ],
+    "PrerequisiteLevels": [
+      2
+    ]
+  },
+  {
+    "ID": 6,
+    "TreeType": 1,
+    "PrerequisiteIDs": [
+      3,
+      4
+    ],
+    "PrerequisiteLevels": [
+      1,
+      1
+    ]
+  },
+  {
+    "ID": 1001,
+    "TreeType": 2,
+    "NodeName": 1671000078,
+    "WorldDescription": 1671000108,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentStart/T_Vehice_Talent_Horse_Activated.T_Vehice_Talent_Horse_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentStart/T_Vehice_Talent_Horse_Inactive.T_Vehice_Talent_Horse_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentStart/T_Vehice_Talent_Horse_Pending.T_Vehice_Talent_Horse_Pending",
+    "NodeDisplayType": 1,
+    "NodeTypeName": 1671000030,
+    "NodeLocation": [
+      1,
+      0
+    ]
+  },
+  {
+    "ID": 1002,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1001
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeUnlockCondition": 41501001,
+    "NodeName": 1671000082,
+    "WorldDescription": 1671000109,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_Fly_Activated.T_Vehice_Talent_Fly_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_FlyInactive.T_Vehice_Talent_FlyInactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_Fly_Pending.T_Vehice_Talent_Fly_Pending",
+    "NodeDisplayType": 2,
+    "NodeTypeName": 1671000030,
+    "NodeLocation": [
+      2,
+      0
+    ]
+  },
+  {
+    "ID": 1003,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1002
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000060,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_RunMount_Activated.T_Vehice_Talent_RunMount_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_RunMount_Inactive.T_Vehice_Talent_RunMount_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_RunMount_Pending.T_Vehice_Talent_RunMount_Pending",
+    "NodeDisplayType": 2,
+    "NodeTypeName": 1671000030,
+    "NodeLocation": [
+      3,
+      0
+    ]
+  },
+  {
+    "ID": 1004,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1003
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000064,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Activated.T_Vehice_Talent_Stamina_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Inactive.T_Vehice_Talent_Stamina_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Pending.T_Vehice_Talent_Stamina_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      4,
+      -1
+    ]
+  },
+  {
+    "ID": 1005,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1003
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000074,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Activated.T_Vehice_Talent_Stamina_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Inactive.T_Vehice_Talent_Stamina_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Pending.T_Vehice_Talent_Stamina_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      4,
+      1
+    ]
+  },
+  {
+    "ID": 1006,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1004
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000066,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Activated.T_Vehice_Talent_Stamina_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Inactive.T_Vehice_Talent_Stamina_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Pending.T_Vehice_Talent_Stamina_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      5,
+      -1
+    ]
+  },
+  {
+    "ID": 1007,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1005
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000076,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Activated.T_Vehice_Talent_Stamina_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Inactive.T_Vehice_Talent_Stamina_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Pending.T_Vehice_Talent_Stamina_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      5,
+      1
+    ]
+  },
+  {
+    "ID": 1008,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1006,
+      1007
+    ],
+    "PrerequisiteLevels": [
+      1,
+      1
+    ],
+    "NodeUnlockCondition": 41501101,
+    "NodeName": 1671000070,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_Fly_Activated.T_Vehice_Talent_Fly_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_FlyInactive.T_Vehice_Talent_FlyInactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_Fly_Pending.T_Vehice_Talent_Fly_Pending",
+    "NodeDisplayType": 2,
+    "NodeTypeName": 1671000030,
+    "NodeLocation": [
+      6,
+      0
+    ]
+  },
+  {
+    "ID": 1009,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1008
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000084,
+    "WorldDescription": 1671000110,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_RunMount_Activated.T_Vehice_Talent_RunMount_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_RunMount_Inactive.T_Vehice_Talent_RunMount_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_RunMount_Pending.T_Vehice_Talent_RunMount_Pending",
+    "NodeDisplayType": 2,
+    "NodeTypeName": 1671000030,
+    "NodeLocation": [
+      7,
+      -1
+    ]
+  },
+  {
+    "ID": 1010,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1008
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000088,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Pick_Activated.T_Vehice_Talent_Pick_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Pick_Inactive.T_Vehice_Talent_Pick_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Pick_Pending.T_Vehice_Talent_Pick_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000030,
+    "NodeLocation": [
+      7,
+      1
+    ]
+  },
+  {
+    "ID": 1011,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1009
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000127,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_StaminaFree_Activated.T_Vehice_Talent_StaminaFree_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_StaminaFree_Inactive.T_Vehice_Talent_StaminaFree_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_StaminaFree_Pending.T_Vehice_Talent_StaminaFree_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      8,
+      -1
+    ]
+  },
+  {
+    "ID": 1012,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1010
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000086,
+    "WorldDescription": 1671000111,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Activated.T_Vehice_Talent_Stamina_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Inactive.T_Vehice_Talent_Stamina_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Pending.T_Vehice_Talent_Stamina_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000030,
+    "NodeLocation": [
+      8,
+      1
+    ]
+  },
+  {
+    "ID": 1013,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1011
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000129,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_StaminaFree_Activated.T_Vehice_Talent_StaminaFree_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_StaminaFree_Inactive.T_Vehice_Talent_StaminaFree_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_StaminaFree_Pending.T_Vehice_Talent_StaminaFree_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      9,
+      -1
+    ]
+  },
+  {
+    "ID": 1014,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1012
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000133,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Activated.T_Vehice_Talent_Stamina_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Inactive.T_Vehice_Talent_Stamina_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Pending.T_Vehice_Talent_Stamina_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      9,
+      1
+    ]
+  },
+  {
+    "ID": 1015,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1013,
+      1014
+    ],
+    "PrerequisiteLevels": [
+      1,
+      1
+    ],
+    "NodeUnlockCondition": 41501201,
+    "NodeName": 1671000092,
+    "WorldDescription": 1671000113,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_Drift_Activated.T_Vehice_Talent_Drift_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_Drift_Inactive.T_Vehice_Talent_Drift_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_Drift_Pending.T_Vehice_Talent_Drift_Pending",
+    "NodeDisplayType": 2,
+    "NodeTypeName": 1671000030,
+    "NodeLocation": [
+      10,
+      0
+    ]
+  },
+  {
+    "ID": 1016,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1015
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000064,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Activated.T_Vehice_Talent_Stamina_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Inactive.T_Vehice_Talent_Stamina_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Pending.T_Vehice_Talent_Stamina_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      11,
+      -1
+    ]
+  },
+  {
+    "ID": 1017,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1015
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000060,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_RunMount_Activated.T_Vehice_Talent_RunMount_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_RunMount_Inactive.T_Vehice_Talent_RunMount_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_RunMount_Pending.T_Vehice_Talent_RunMount_Pending",
+    "NodeDisplayType": 2,
+    "NodeTypeName": 1671000030,
+    "NodeLocation": [
+      11,
+      0
+    ]
+  },
+  {
+    "ID": 1018,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1015
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000074,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Activated.T_Vehice_Talent_Stamina_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Inactive.T_Vehice_Talent_Stamina_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Pending.T_Vehice_Talent_Stamina_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      11,
+      1
+    ]
+  },
+  {
+    "ID": 1019,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1016
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000068,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Activated.T_Vehice_Talent_Stamina_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Inactive.T_Vehice_Talent_Stamina_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Pending.T_Vehice_Talent_Stamina_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      12,
+      -1
+    ]
+  },
+  {
+    "ID": 1020,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1017
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000094,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Activated.T_Vehice_Talent_Stamina_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Inactive.T_Vehice_Talent_Stamina_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Pending.T_Vehice_Talent_Stamina_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000030,
+    "NodeLocation": [
+      12,
+      0
+    ]
+  },
+  {
+    "ID": 1021,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1018
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000098,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Obstacle_Crossing_Activated.T_Vehice_Talent_Obstacle_Crossing_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Obstacle_Crossing_Inactive.T_Vehice_Talent_Obstacle_Crossing_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Obstacle_Crossing_Pending.T_Vehice_Talent_Obstacle_Crossing_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000030,
+    "NodeLocation": [
+      12,
+      1
+    ]
+  },
+  {
+    "ID": 1022,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1019
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000064,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Activated.T_Vehice_Talent_Stamina_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Inactive.T_Vehice_Talent_Stamina_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Pending.T_Vehice_Talent_Stamina_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      13,
+      -1
+    ]
+  },
+  {
+    "ID": 1023,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1020
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000096,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_Drift_Activated.T_Vehice_Talent_Drift_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_Drift_Inactive.T_Vehice_Talent_Drift_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_Drift_Pending.T_Vehice_Talent_Drift_Pending",
+    "NodeDisplayType": 2,
+    "NodeTypeName": 1671000030,
+    "NodeLocation": [
+      13,
+      0
+    ]
+  },
+  {
+    "ID": 1024,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1021
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000139,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Obstacle_Crossing_Activated.T_Vehice_Talent_Obstacle_Crossing_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Obstacle_Crossing_Inactive.T_Vehice_Talent_Obstacle_Crossing_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Obstacle_Crossing_Pending.T_Vehice_Talent_Obstacle_Crossing_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      13,
+      1
+    ]
+  },
+  {
+    "ID": 1025,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1022,
+      1023,
+      1024
+    ],
+    "PrerequisiteLevels": [
+      1,
+      1,
+      1
+    ],
+    "NodeUnlockCondition": 41501301,
+    "NodeName": 1671000102,
+    "WorldDescription": 1671000115,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_SkyLaunch_Activated.T_Vehice_Talent_SkyLaunch_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_SkyLaunch_Inactive.T_Vehice_Talent_SkyLaunch_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_SkyLaunch_Pending.T_Vehice_Talent_SkyLaunch_Pending",
+    "NodeDisplayType": 2,
+    "NodeTypeName": 1671000030,
+    "NodeLocation": [
+      14,
+      0
+    ]
+  },
+  {
+    "ID": 1026,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1025
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000066,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Activated.T_Vehice_Talent_Stamina_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Inactive.T_Vehice_Talent_Stamina_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Pending.T_Vehice_Talent_Stamina_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      15,
+      -1
+    ]
+  },
+  {
+    "ID": 1027,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1025
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000127,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_StaminaFree_Activated.T_Vehice_Talent_StaminaFree_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_StaminaFree_Inactive.T_Vehice_Talent_StaminaFree_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_StaminaFree_Pending.T_Vehice_Talent_StaminaFree_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      15,
+      1
+    ]
+  },
+  {
+    "ID": 1028,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1026
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000068,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Activated.T_Vehice_Talent_Stamina_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Inactive.T_Vehice_Talent_Stamina_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Pending.T_Vehice_Talent_Stamina_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      16,
+      -1
+    ]
+  },
+  {
+    "ID": 1029,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1027
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000129,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_StaminaFree_Activated.T_Vehice_Talent_StaminaFree_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_StaminaFree_Inactive.T_Vehice_Talent_StaminaFree_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_StaminaFree_Pending.T_Vehice_Talent_StaminaFree_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      16,
+      1
+    ]
+  },
+  {
+    "ID": 1030,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1028
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000064,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Activated.T_Vehice_Talent_Stamina_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Inactive.T_Vehice_Talent_Stamina_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Pending.T_Vehice_Talent_Stamina_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      17,
+      -1
+    ]
+  },
+  {
+    "ID": 1031,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1029
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000131,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_StaminaFree_Activated.T_Vehice_Talent_StaminaFree_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_StaminaFree_Inactive.T_Vehice_Talent_StaminaFree_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_StaminaFree_Pending.T_Vehice_Talent_StaminaFree_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      17,
+      1
+    ]
+  },
+  {
+    "ID": 1032,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1030,
+      1031
+    ],
+    "PrerequisiteLevels": [
+      1,
+      1
+    ],
+    "NodeUnlockCondition": 41501401,
+    "NodeName": 1671000070,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_Fly_Activated.T_Vehice_Talent_Fly_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_FlyInactive.T_Vehice_Talent_FlyInactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_Fly_Pending.T_Vehice_Talent_Fly_Pending",
+    "NodeDisplayType": 2,
+    "NodeTypeName": 1671000030,
+    "NodeLocation": [
+      18,
+      0
+    ]
+  },
+  {
+    "ID": 1033,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1032
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000141,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Activated.T_Vehice_Talent_Stamina_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Inactive.T_Vehice_Talent_Stamina_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Pending.T_Vehice_Talent_Stamina_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      19,
+      -1
+    ]
+  },
+  {
+    "ID": 1034,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1032
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000074,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Activated.T_Vehice_Talent_Stamina_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Inactive.T_Vehice_Talent_Stamina_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Pending.T_Vehice_Talent_Stamina_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      19,
+      1
+    ]
+  },
+  {
+    "ID": 1035,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1033
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000133,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Activated.T_Vehice_Talent_Stamina_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Inactive.T_Vehice_Talent_Stamina_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Pending.T_Vehice_Talent_Stamina_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      20,
+      -1
+    ]
+  },
+  {
+    "ID": 1036,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1034
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000076,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Activated.T_Vehice_Talent_Stamina_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Inactive.T_Vehice_Talent_Stamina_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Pending.T_Vehice_Talent_Stamina_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      20,
+      1
+    ]
+  },
+  {
+    "ID": 1037,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1035
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000135,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Activated.T_Vehice_Talent_Stamina_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Inactive.T_Vehice_Talent_Stamina_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Pending.T_Vehice_Talent_Stamina_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      21,
+      -1
+    ]
+  },
+  {
+    "ID": 1038,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1036
+    ],
+    "PrerequisiteLevels": [
+      1
+    ],
+    "NodeName": 1671000074,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Activated.T_Vehice_Talent_Stamina_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Inactive.T_Vehice_Talent_Stamina_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentSmall/T_Vehice_Talent_Stamina_Pending.T_Vehice_Talent_Stamina_Pending",
+    "NodeDisplayType": 3,
+    "NodeTypeName": 1671000029,
+    "NodeLocation": [
+      21,
+      1
+    ]
+  },
+  {
+    "ID": 1039,
+    "TreeType": 2,
+    "PrerequisiteIDs": [
+      1037,
+      1038
+    ],
+    "PrerequisiteLevels": [
+      1,
+      1
+    ],
+    "NodeUnlockCondition": 41501501,
+    "NodeName": 1671000106,
+    "NodeIcon": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_SkyLaunch_Activated.T_Vehice_Talent_SkyLaunch_Activated",
+    "NodeIcon_Inactive": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_SkyLaunch_Inactive.T_Vehice_Talent_SkyLaunch_Inactive",
+    "NodeIcon_Pending": "/Game/UI/Common/Atlas/Icon/Vehicle/TalentBig/T_Vehice_Talent_SkyLaunch_Pending.T_Vehice_Talent_SkyLaunch_Pending",
+    "NodeDisplayType": 2,
+    "NodeTypeName": 1671000030,
+    "NodeLocation": [
+      22,
+      0
+    ]
+  }
+]

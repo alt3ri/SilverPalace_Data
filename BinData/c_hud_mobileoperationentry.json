@@ -1,0 +1,202 @@
+[
+  {
+    "ID": 1,
+    "WidgetName": "UMG_MobileOperation_Absorb",
+    "SystemFunctionType": 1,
+    "OverlayName": "Overlay_LeftDown_D"
+  },
+  {
+    "ID": 2,
+    "WidgetName": "UMG_MobileOperation_Focus",
+    "SystemFunctionType": 2,
+    "OverlayName": "Overlay_Center_A"
+  },
+  {
+    "ID": 3,
+    "WidgetName": "UMG_MobileOperation_EnterRide",
+    "SystemFunctionType": 4,
+    "OverlayName": "Overlay_LeftDown_E"
+  },
+  {
+    "ID": 4,
+    "WidgetName": "UMG_MobileOperation_Jump",
+    "OverlayName": "Overlay_RightTop_B",
+    "CheckUnlockFunction": "CheckUnlock_Jump"
+  },
+  {
+    "ID": 6,
+    "WidgetName": "UMG_MobileOperation_Button_Hook_New",
+    "OverlayName": "Overlay_Hook_G"
+  },
+  {
+    "ID": 7,
+    "WidgetName": "UMG_MobileOperation_Close",
+    "OverlayName": "Overlay_RightDown_C"
+  },
+  {
+    "ID": 8,
+    "WidgetName": "UMG_MobileOperation_Sprint_New",
+    "OverlayName": "Overlay_RightDown_C",
+    "CheckUnlockFunction": "CheckUnlock_Sprint",
+    "CheckEnableFunction": "CheckEnable_Sprint"
+  },
+  {
+    "ID": 9,
+    "WidgetName": "UMG_MobileOperation_HorseDrift",
+    "OverlayName": "Overlay_Center_A",
+    "CheckUnlockFunction": "CheckUnlock_HorseDrift",
+    "CheckEnableFunction": "CheckEnable_HorseDrift"
+  },
+  {
+    "ID": 10,
+    "WidgetName": "UMG_MobileOperation_HorseSprint",
+    "OverlayName": "Overlay_RightDown_C"
+  },
+  {
+    "ID": 11,
+    "WidgetName": "UMG_MobileOperation_Accelerate",
+    "WidgetPath": "/Game/UI/Mobile/UIBP_P/CommonSubModule/SubModule_MobileOperation/Button/UMG_MobileOperation_Accelerate.UMG_MobileOperation_Accelerate_C",
+    "ControllerPath": "Module/CommonSubModule/SubModule_MobileOperation/Button/Controller/c_UMG_MobileOperation_FlyHorseDirection",
+    "OverlayName": "Overlay_Direction_I"
+  },
+  {
+    "ID": 12,
+    "WidgetName": "UMG_MobileOperation_HorseEnterFly",
+    "WidgetPath": "/Game/UI/Mobile/UIBP_P/CommonSubModule/SubModule_MobileOperation/Button/UMG_MobileOperation_HorseEnterFly.UMG_MobileOperation_HorseEnterFly_C",
+    "ControllerPath": "Module/CommonSubModule/SubModule_MobileOperation/Button/Controller/c_UMG_MobileOperation_EnterFlyHorse",
+    "OverlayName": "Overlay_RightTop_B"
+  },
+  {
+    "ID": 13,
+    "WidgetName": "UMG_MobileOperation_DeclareWar_New",
+    "WidgetPath": "/Game/UI/Mobile/UIBP_P/CommonSubModule/SubModule_MobileOperation/Button/UMG_MobileOperation_DeclareWar_New.UMG_MobileOperation_DeclareWar_New_C",
+    "ControllerPath": "Module/CommonSubModule/SubModule_MobileOperation/Button/Controller/c_UMG_MobileOperation_DeclareWar",
+    "OverlayName": "Overlay_LeftDown_D"
+  },
+  {
+    "ID": 14,
+    "WidgetName": "UMG_MobileOperation_HorseSprint",
+    "OverlayName": "Overlay_HorseRace_Sprint"
+  },
+  {
+    "ID": 15,
+    "WidgetName": "UMG_MobileOperation_HorseDrift",
+    "OverlayName": "Overlay_HorseRace_Drift",
+    "CheckEnableFunction": "CheckEnable_HorseDrift"
+  },
+  {
+    "ID": 16,
+    "WidgetName": "UMG_MobileOperation_HorseJump",
+    "WidgetPath": "/Game/UI/Common/UIBP_P/MainModule_HorseRace/SM_HR_HorseRaceHUD/UMG_HorseRace_Jump.UMG_HorseRace_Jump_C",
+    "ControllerPath": "Module/MainModule_HorseRace/SM_HR_HorseRaceHUD/Controller/c_UMG_HorseRace_Jump",
+    "OverlayName": "Overlay_HorseRace_Jump"
+  },
+  {
+    "ID": 17,
+    "WidgetName": "UMG_MobileOperation_Throw",
+    "WidgetPath": "/Game/UI/Mobile/UIBP_P/CommonSubModule/SubModule_MobileOperation/Button/UMG_MobileOperation_Throw.UMG_MobileOperation_Throw_C",
+    "ControllerPath": "Module/CommonSubModule/SubModule_MobileOperation/Button/Controller/c_UMG_MobileOperation_Throw",
+    "OverlayName": "Overlay_RightTop_B"
+  },
+  {
+    "ID": 18,
+    "WidgetName": "UMG_MobileOperation_Close",
+    "OverlayName": "Overlay_Zipline"
+  },
+  {
+    "ID": 19,
+    "WidgetName": "UMG_MobileOperation_Assasination",
+    "WidgetPath": "/Game/UI/Mobile/UIBP_P/CommonSubModule/SubModule_MobileOperation/Button/UMG_MobileOperation_Assasination.UMG_MobileOperation_Assasination_C",
+    "ControllerPath": "Module/CommonSubModule/SubModule_MobileOperation/Button/Controller/c_UMG_MobileOperation_Assassination",
+    "OverlayName": "Overlay_Hook_G"
+  },
+  {
+    "ID": 20,
+    "WidgetName": "UMG_MobileOperation_CaptureMove",
+    "WidgetPath": "/Game/UI/Mobile/UIBP_P/CommonSubModule/SubModule_MobileOperation/Button/UMG_MobileOperation_CaptureMove.UMG_MobileOperation_CaptureMove_C",
+    "ControllerPath": "Module/CommonSubModule/SubModule_MobileOperation/Button/Controller/c_UMG_MobileOperation_CaptureMove",
+    "OverlayName": "Overlay_Direction_I"
+  },
+  {
+    "ID": 21,
+    "WidgetName": "UMG_MobileOperation_EnterRide",
+    "OverlayName": "Overlay_LeftDown_E"
+  },
+  {
+    "ID": 22,
+    "WidgetName": "UMG_MobileOperation_HorseSprint",
+    "OverlayName": "Overlay_RightDown_C"
+  },
+  {
+    "ID": 23,
+    "WidgetName": "UMG_MobileOperation_BreakHandAssistant_V2",
+    "WidgetPath": "/Game/UI/Mobile/UIBP_P/CommonSubModule/SubModule_MobileOperation/Button/UMG_MobileOperation_BreakHandAssistant_V2.UMG_MobileOperation_BreakHandAssistant_V2_C",
+    "ControllerPath": "Module/CommonSubModule/SubModule_MobileOperation/Button/c_UMG_MobileOperation_BreakHandAssistant",
+    "OverlayName": "Overlay_LeftDown_E"
+  },
+  {
+    "ID": 24,
+    "WidgetName": "UMG_MobileOperation_BreakFollowAssistant_V2",
+    "WidgetPath": "/Game/UI/Mobile/UIBP_P/CommonSubModule/SubModule_MobileOperation/Button/UMG_MobileOperation_BreakFollowAssistant_V2.UMG_MobileOperation_BreakFollowAssistant_V2_C",
+    "ControllerPath": "Module/CommonSubModule/SubModule_MobileOperation/Button/c_UMG_MobileOperation_BreakFollowAssistant",
+    "OverlayName": "Overlay_LeftDown_E"
+  },
+  {
+    "ID": 25,
+    "WidgetName": "UMG_MobileOperation_TrainCarBattle_Aim",
+    "WidgetPath": "/Game/UI/Mobile/UIBP_P/CommonSubModule/SubModule_MobileOperation/Button/UMG_MobileOperation_TrainCarBattle_Aim.UMG_MobileOperation_TrainCarBattle_Aim_C",
+    "ControllerPath": "Module/CommonSubModule/SubModule_MobileOperation/Button/Controller/c_UMG_MobileOperation_TrainCarBattle_Aim",
+    "OverlayName": "Overlay_TrainCarBattle_DeadEye"
+  },
+  {
+    "ID": 26,
+    "WidgetName": "UMG_MobileOperation_TrainCarBattle_Fire",
+    "WidgetPath": "/Game/UI/Mobile/UIBP_P/CommonSubModule/SubModule_MobileOperation/Button/UMG_MobileOperation_TrainCarBattle_Fire.UMG_MobileOperation_TrainCarBattle_Fire_C",
+    "ControllerPath": "Module/CommonSubModule/SubModule_MobileOperation/Button/Controller/c_UMG_MobileOperation_TrainCarBattle_Fire",
+    "OverlayName": "Overlay_TrainCarBattle_R"
+  },
+  {
+    "ID": 27,
+    "WidgetName": "UMG_MobileOperation_CloselyObserve",
+    "OverlayName": "Overlay_LeftTop_F"
+  },
+  {
+    "ID": 28,
+    "WidgetName": "UMG_MobileOperation_Focus",
+    "SystemFunctionType": 374,
+    "OverlayName": "Overlay_Observation_H"
+  },
+  {
+    "ID": 29,
+    "WidgetName": "UMG_MobileOperation_HorseInspect",
+    "OverlayName": "Overlay_LeftDown_D_Small"
+  },
+  {
+    "ID": 30,
+    "WidgetName": "UMG_MobileOperation_TrainCarBattle_Shooting",
+    "WidgetPath": "/Game/UI/Mobile/UIBP_P/CommonSubModule/SubModule_MobileOperation/Button/UMG_MobileOperation_TrainCarBattle_Shooting.UMG_MobileOperation_TrainCarBattle_Shooting_C",
+    "ControllerPath": "Module/CommonSubModule/SubModule_MobileOperation/Button/c_UMG_MobileOperation_TrainCarBattle_Shooting",
+    "OverlayName": "Overlay_TrainCarBattle_Shooting"
+  },
+  {
+    "ID": 31,
+    "WidgetName": "UMG_MobileOperation_TrainCarBattle_DeadEye",
+    "WidgetPath": "/Game/UI/Mobile/UIBP_P/CommonSubModule/SubModule_MobileOperation/Button/UMG_MobileOperation_TrainCarBattle_DeadEye.UMG_MobileOperation_TrainCarBattle_DeadEye_C",
+    "ControllerPath": "Module/CommonSubModule/SubModule_MobileOperation/Button/c_UMG_MobileOperation_TrainCarBattle_DeadEye",
+    "OverlayName": "Overlay_TrainCarBattle_DeadEye"
+  },
+  {
+    "ID": 32,
+    "WidgetName": "UMG_MobileOperation_HorseGroundFly",
+    "WidgetPath": "/Game/UI/Mobile/UIBP_P/CommonSubModule/SubModule_MobileOperation/Button/UMG_MobileOperation_HorseGroundFly",
+    "OverlayName": "Overlay_RightTop_B",
+    "CheckUnlockFunction": "CheckUnlock_HorseGroundFly"
+  },
+  {
+    "ID": 33,
+    "WidgetName": "UMG_MobileOperation_HorseAirFly",
+    "WidgetPath": "/Game/UI/Mobile/UIBP_P/CommonSubModule/SubModule_MobileOperation/Button/UMG_MobileOperation_HorseAirFly",
+    "OverlayName": "Overlay_RightTop_B",
+    "CheckUnlockFunction": "CheckUnlock_HorseAirFly"
+  }
+]

@@ -1,0 +1,1168 @@
+[
+  {
+    "ID": 700001,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Mechanism.Portal",
+    "LayerIndex": "1",
+    "OffsetCellsX": 0.02,
+    "OffsetCellsY": 0.02,
+    "Opacity": 1,
+    "Label": "入"
+  },
+  {
+    "ID": 700002,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Mechanism.Portal",
+    "LayerIndex": "2",
+    "OffsetCellsX": 0.02,
+    "OffsetCellsY": 0.7,
+    "Opacity": 1,
+    "Label": "出",
+    "TintR": 0.69,
+    "TintG": 0.48,
+    "TintB": 1,
+    "TintA": 1
+  },
+  {
+    "ID": 700003,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Mechanism.Rope",
+    "LayerIndex": "1",
+    "OffsetCellsX": -0.48,
+    "OffsetCellsY": -0.04,
+    "Opacity": 1,
+    "SizeCellsX": 0.96,
+    "SizeCellsY": 0.08,
+    "ClearTextFields": [
+      "Label"
+    ]
+  },
+  {
+    "ID": 700004,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Mechanism.Rope",
+    "LayerIndex": "2",
+    "OffsetCellsX": -0.04,
+    "OffsetCellsY": -0.48,
+    "Opacity": 1,
+    "SizeCellsX": 0.08,
+    "SizeCellsY": 0.96,
+    "ClearTextFields": [
+      "Label"
+    ]
+  },
+  {
+    "ID": 700005,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Mechanism.ThrowRestriction",
+    "LayerIndex": "1",
+    "OffsetCellsX": 0.02,
+    "OffsetCellsY": 0.62,
+    "Opacity": 1,
+    "Label": "禁特"
+  },
+  {
+    "ID": 700006,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Mechanism.ThrowRestriction",
+    "LayerIndex": "2",
+    "OffsetCellsX": 0.62,
+    "OffsetCellsY": 0.62,
+    "Opacity": 1,
+    "Label": "禁染"
+  },
+  {
+    "ID": 700007,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Mechanism.ThrowRestriction",
+    "LayerIndex": "3",
+    "OffsetCellsX": 0.02,
+    "OffsetCellsY": 0.02,
+    "Opacity": 1,
+    "Label": "缓鸡",
+    "TintR": 0.98,
+    "TintG": 0.85,
+    "TintB": 0.35,
+    "TintA": 1
+  },
+  {
+    "ID": 700008,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Mechanism.ThrowRestriction",
+    "LayerIndex": "4",
+    "OffsetCellsX": 0.62,
+    "OffsetCellsY": 0.02,
+    "Opacity": 1,
+    "Label": "缓毒",
+    "TintR": 0.65,
+    "TintG": 0.85,
+    "TintB": 0.4,
+    "TintA": 1
+  },
+  {
+    "ID": 700009,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Mechanism.Transmission",
+    "LayerIndex": "1",
+    "Opacity": 1,
+    "Label": "→"
+  },
+  {
+    "ID": 700010,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Mechanism.Transmission",
+    "LayerIndex": "2",
+    "Opacity": 1,
+    "Label": "↓"
+  },
+  {
+    "ID": 700011,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Mechanism.Transmission",
+    "LayerIndex": "3",
+    "Opacity": 1,
+    "Label": "←"
+  },
+  {
+    "ID": 700012,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Mechanism.Transmission",
+    "LayerIndex": "4",
+    "Opacity": 1,
+    "Label": "↑"
+  },
+  {
+    "ID": 700013,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Mechanism.Transmission",
+    "LayerIndex": "5",
+    "Opacity": 1,
+    "Label": "■"
+  },
+  {
+    "ID": 700014,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Mechanism.Transmission",
+    "LayerIndex": "6",
+    "Opacity": 1,
+    "Label": "↻"
+  },
+  {
+    "ID": 700015,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Blue",
+    "LayerIndex": "1",
+    "Opacity": 1,
+    "Label": "眼1"
+  },
+  {
+    "ID": 700016,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Blue",
+    "LayerIndex": "2",
+    "Opacity": 1,
+    "Label": "眼2"
+  },
+  {
+    "ID": 700017,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Blue",
+    "LayerIndex": "3",
+    "Opacity": 1,
+    "Label": "眼3"
+  },
+  {
+    "ID": 700018,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Blue",
+    "LayerIndex": "4",
+    "Opacity": 1,
+    "Label": "眼4"
+  },
+  {
+    "ID": 700019,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Brown",
+    "LayerIndex": "1",
+    "Opacity": 1,
+    "Label": "眼1"
+  },
+  {
+    "ID": 700020,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Brown",
+    "LayerIndex": "2",
+    "Opacity": 1,
+    "Label": "眼2"
+  },
+  {
+    "ID": 700021,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Brown",
+    "LayerIndex": "3",
+    "Opacity": 1,
+    "Label": "眼3"
+  },
+  {
+    "ID": 700022,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Brown",
+    "LayerIndex": "4",
+    "Opacity": 1,
+    "Label": "眼4"
+  },
+  {
+    "ID": 700023,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Green",
+    "LayerIndex": "1",
+    "Opacity": 1,
+    "Label": "眼1"
+  },
+  {
+    "ID": 700024,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Green",
+    "LayerIndex": "2",
+    "Opacity": 1,
+    "Label": "眼2"
+  },
+  {
+    "ID": 700025,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Green",
+    "LayerIndex": "3",
+    "Opacity": 1,
+    "Label": "眼3"
+  },
+  {
+    "ID": 700026,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Green",
+    "LayerIndex": "4",
+    "Opacity": 1,
+    "Label": "眼4"
+  },
+  {
+    "ID": 700027,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Purple",
+    "LayerIndex": "1",
+    "Opacity": 1,
+    "Label": "眼1"
+  },
+  {
+    "ID": 700028,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Purple",
+    "LayerIndex": "2",
+    "Opacity": 1,
+    "Label": "眼2"
+  },
+  {
+    "ID": 700029,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Purple",
+    "LayerIndex": "3",
+    "Opacity": 1,
+    "Label": "眼3"
+  },
+  {
+    "ID": 700030,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Purple",
+    "LayerIndex": "4",
+    "Opacity": 1,
+    "Label": "眼4"
+  },
+  {
+    "ID": 700031,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Red",
+    "LayerIndex": "1",
+    "Opacity": 1,
+    "Label": "眼1"
+  },
+  {
+    "ID": 700032,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Red",
+    "LayerIndex": "2",
+    "Opacity": 1,
+    "Label": "眼2"
+  },
+  {
+    "ID": 700033,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Red",
+    "LayerIndex": "3",
+    "Opacity": 1,
+    "Label": "眼3"
+  },
+  {
+    "ID": 700034,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Red",
+    "LayerIndex": "4",
+    "Opacity": 1,
+    "Label": "眼4"
+  },
+  {
+    "ID": 700035,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Yellow",
+    "LayerIndex": "1",
+    "Opacity": 1,
+    "Label": "眼1"
+  },
+  {
+    "ID": 700036,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Yellow",
+    "LayerIndex": "2",
+    "Opacity": 1,
+    "Label": "眼2"
+  },
+  {
+    "ID": 700037,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Yellow",
+    "LayerIndex": "3",
+    "Opacity": 1,
+    "Label": "眼3"
+  },
+  {
+    "ID": 700038,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BigEyeMonster.Yellow",
+    "LayerIndex": "4",
+    "Opacity": 1,
+    "Label": "眼4"
+  },
+  {
+    "ID": 700039,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.BrownCuteBall",
+    "LayerIndex": "1",
+    "Opacity": 1,
+    "Label": "褐球"
+  },
+  {
+    "ID": 700040,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Cage",
+    "LayerIndex": "1",
+    "Opacity": 1,
+    "Label": "笼1"
+  },
+  {
+    "ID": 700041,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Coin",
+    "LayerIndex": "1",
+    "Opacity": 1,
+    "Label": "币1"
+  },
+  {
+    "ID": 700042,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.CupboardClosed",
+    "LayerIndex": "1",
+    "Opacity": 1,
+    "Label": "盖1"
+  },
+  {
+    "ID": 700043,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.CupboardClosed",
+    "LayerIndex": "10",
+    "Opacity": 1,
+    "Label": "盖10"
+  },
+  {
+    "ID": 700044,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.CupboardClosed",
+    "LayerIndex": "2",
+    "Opacity": 1,
+    "Label": "盖2"
+  },
+  {
+    "ID": 700045,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.CupboardClosed",
+    "LayerIndex": "3",
+    "Opacity": 1,
+    "Label": "盖3"
+  },
+  {
+    "ID": 700046,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.CupboardClosed",
+    "LayerIndex": "4",
+    "Opacity": 1,
+    "Label": "盖4"
+  },
+  {
+    "ID": 700047,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.CupboardClosed",
+    "LayerIndex": "5",
+    "Opacity": 1,
+    "Label": "盖5"
+  },
+  {
+    "ID": 700048,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.CupboardClosed",
+    "LayerIndex": "6",
+    "Opacity": 1,
+    "Label": "盖6"
+  },
+  {
+    "ID": 700049,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.CupboardClosed",
+    "LayerIndex": "7",
+    "Opacity": 1,
+    "Label": "盖7"
+  },
+  {
+    "ID": 700050,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.CupboardClosed",
+    "LayerIndex": "8",
+    "Opacity": 1,
+    "Label": "盖8"
+  },
+  {
+    "ID": 700051,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.CupboardClosed",
+    "LayerIndex": "9",
+    "Opacity": 1,
+    "Label": "盖9"
+  },
+  {
+    "ID": 700052,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.CupboardOpen",
+    "LayerIndex": "1",
+    "Opacity": 1,
+    "Label": "饼1"
+  },
+  {
+    "ID": 700053,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.CupboardOpen",
+    "LayerIndex": "10",
+    "Opacity": 1,
+    "Label": "饼10"
+  },
+  {
+    "ID": 700054,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.CupboardOpen",
+    "LayerIndex": "2",
+    "Opacity": 1,
+    "Label": "饼2"
+  },
+  {
+    "ID": 700055,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.CupboardOpen",
+    "LayerIndex": "3",
+    "Opacity": 1,
+    "Label": "饼3"
+  },
+  {
+    "ID": 700056,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.CupboardOpen",
+    "LayerIndex": "4",
+    "Opacity": 1,
+    "Label": "饼4"
+  },
+  {
+    "ID": 700057,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.CupboardOpen",
+    "LayerIndex": "5",
+    "Opacity": 1,
+    "Label": "饼5"
+  },
+  {
+    "ID": 700058,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.CupboardOpen",
+    "LayerIndex": "6",
+    "Opacity": 1,
+    "Label": "饼6"
+  },
+  {
+    "ID": 700059,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.CupboardOpen",
+    "LayerIndex": "7",
+    "Opacity": 1,
+    "Label": "饼7"
+  },
+  {
+    "ID": 700060,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.CupboardOpen",
+    "LayerIndex": "8",
+    "Opacity": 1,
+    "Label": "饼8"
+  },
+  {
+    "ID": 700061,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.CupboardOpen",
+    "LayerIndex": "9",
+    "Opacity": 1,
+    "Label": "饼9"
+  },
+  {
+    "ID": 700062,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.DigCloud",
+    "LayerIndex": "1",
+    "Opacity": 0.74,
+    "Label": "掘1"
+  },
+  {
+    "ID": 700063,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.DigCloud",
+    "LayerIndex": "2",
+    "Opacity": 0.87,
+    "Label": "掘2"
+  },
+  {
+    "ID": 700064,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.DigCloud",
+    "LayerIndex": "3",
+    "Opacity": 1,
+    "Label": "掘3"
+  },
+  {
+    "ID": 700065,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.GemCloud",
+    "LayerIndex": "1",
+    "Opacity": 0.74,
+    "Label": "宝1"
+  },
+  {
+    "ID": 700066,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.GemCloud",
+    "LayerIndex": "2",
+    "Opacity": 0.87,
+    "Label": "宝2"
+  },
+  {
+    "ID": 700067,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.GemCloud",
+    "LayerIndex": "3",
+    "Opacity": 1,
+    "Label": "宝3"
+  },
+  {
+    "ID": 700068,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.GlowFlower",
+    "LayerIndex": "1",
+    "Opacity": 0.76,
+    "Label": "荧1"
+  },
+  {
+    "ID": 700069,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.GlowFlower",
+    "LayerIndex": "2",
+    "Opacity": 0.88,
+    "Label": "荧2"
+  },
+  {
+    "ID": 700070,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.GlowFlower",
+    "LayerIndex": "3",
+    "Opacity": 1,
+    "Label": "荧3"
+  },
+  {
+    "ID": 700071,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.GreyCuteBall",
+    "LayerIndex": "1",
+    "Opacity": 1,
+    "Label": "灰球"
+  },
+  {
+    "ID": 700072,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Honey",
+    "LayerIndex": "1",
+    "Opacity": 0.74,
+    "Label": "蜜1"
+  },
+  {
+    "ID": 700073,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.HoneyBottle",
+    "LayerIndex": "1",
+    "Opacity": 0.76,
+    "Label": "罐1"
+  },
+  {
+    "ID": 700074,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.HoneyBottle",
+    "LayerIndex": "2",
+    "Opacity": 0.88,
+    "Label": "罐2"
+  },
+  {
+    "ID": 700075,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.HoneyBottle",
+    "LayerIndex": "3",
+    "Opacity": 1,
+    "Label": "罐3"
+  },
+  {
+    "ID": 700076,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Ice",
+    "LayerIndex": "1",
+    "Opacity": 0.7,
+    "Label": "冰1"
+  },
+  {
+    "ID": 700077,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Ice",
+    "LayerIndex": "2",
+    "Opacity": 0.85,
+    "Label": "冰2"
+  },
+  {
+    "ID": 700078,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Ice",
+    "LayerIndex": "3",
+    "Opacity": 1,
+    "Label": "冰3"
+  },
+  {
+    "ID": 700079,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Icicle.Horizontal",
+    "LayerIndex": "1",
+    "Opacity": 0.68,
+    "Label": "冰1"
+  },
+  {
+    "ID": 700080,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Icicle.Horizontal",
+    "LayerIndex": "2",
+    "Opacity": 0.76,
+    "Label": "冰2"
+  },
+  {
+    "ID": 700081,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Icicle.Horizontal",
+    "LayerIndex": "3",
+    "Opacity": 0.84,
+    "Label": "冰3"
+  },
+  {
+    "ID": 700082,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Icicle.Horizontal",
+    "LayerIndex": "4",
+    "Opacity": 0.92,
+    "Label": "冰4"
+  },
+  {
+    "ID": 700083,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Icicle.Horizontal",
+    "LayerIndex": "5",
+    "Opacity": 1,
+    "Label": "冰5"
+  },
+  {
+    "ID": 700084,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Icicle.Vertical",
+    "LayerIndex": "1",
+    "Opacity": 0.68,
+    "Label": "冰1"
+  },
+  {
+    "ID": 700085,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Icicle.Vertical",
+    "LayerIndex": "2",
+    "Opacity": 0.76,
+    "Label": "冰2"
+  },
+  {
+    "ID": 700086,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Icicle.Vertical",
+    "LayerIndex": "3",
+    "Opacity": 0.84,
+    "Label": "冰3"
+  },
+  {
+    "ID": 700087,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Icicle.Vertical",
+    "LayerIndex": "4",
+    "Opacity": 0.92,
+    "Label": "冰4"
+  },
+  {
+    "ID": 700088,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Icicle.Vertical",
+    "LayerIndex": "5",
+    "Opacity": 1,
+    "Label": "冰5"
+  },
+  {
+    "ID": 700089,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.MagicStoneDown",
+    "LayerIndex": "1",
+    "Opacity": 1,
+    "Label": "D*"
+  },
+  {
+    "ID": 700090,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.MagicStoneDown",
+    "LayerIndex": "2",
+    "Opacity": 1,
+    "Label": "D2",
+    "TintR": 0.55,
+    "TintG": 0.4,
+    "TintB": 0.65,
+    "TintA": 1
+  },
+  {
+    "ID": 700091,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.MagicStoneDown",
+    "LayerIndex": "3",
+    "Opacity": 1,
+    "Label": "D3",
+    "TintR": 0.35,
+    "TintG": 0.35,
+    "TintB": 0.4,
+    "TintA": 1
+  },
+  {
+    "ID": 700092,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.MagicStoneLeft",
+    "LayerIndex": "1",
+    "Opacity": 1,
+    "Label": "L*"
+  },
+  {
+    "ID": 700093,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.MagicStoneLeft",
+    "LayerIndex": "2",
+    "Opacity": 1,
+    "Label": "L2",
+    "TintR": 0.55,
+    "TintG": 0.4,
+    "TintB": 0.65,
+    "TintA": 1
+  },
+  {
+    "ID": 700094,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.MagicStoneLeft",
+    "LayerIndex": "3",
+    "Opacity": 1,
+    "Label": "L3",
+    "TintR": 0.35,
+    "TintG": 0.35,
+    "TintB": 0.4,
+    "TintA": 1
+  },
+  {
+    "ID": 700095,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.MagicStoneRight",
+    "LayerIndex": "1",
+    "Opacity": 1,
+    "Label": "R*"
+  },
+  {
+    "ID": 700096,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.MagicStoneRight",
+    "LayerIndex": "2",
+    "Opacity": 1,
+    "Label": "R2",
+    "TintR": 0.55,
+    "TintG": 0.4,
+    "TintB": 0.65,
+    "TintA": 1
+  },
+  {
+    "ID": 700097,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.MagicStoneRight",
+    "LayerIndex": "3",
+    "Opacity": 1,
+    "Label": "R3",
+    "TintR": 0.35,
+    "TintG": 0.35,
+    "TintB": 0.4,
+    "TintA": 1
+  },
+  {
+    "ID": 700098,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.MagicStoneUp",
+    "LayerIndex": "1",
+    "Opacity": 1,
+    "Label": "U*"
+  },
+  {
+    "ID": 700099,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.MagicStoneUp",
+    "LayerIndex": "2",
+    "Opacity": 1,
+    "Label": "U2",
+    "TintR": 0.55,
+    "TintG": 0.4,
+    "TintB": 0.65,
+    "TintA": 1
+  },
+  {
+    "ID": 700100,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.MagicStoneUp",
+    "LayerIndex": "3",
+    "Opacity": 1,
+    "Label": "U3",
+    "TintR": 0.35,
+    "TintG": 0.35,
+    "TintB": 0.4,
+    "TintA": 1
+  },
+  {
+    "ID": 700101,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Missile",
+    "LayerIndex": "1",
+    "Opacity": 0.76,
+    "Label": "弹1"
+  },
+  {
+    "ID": 700102,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Missile",
+    "LayerIndex": "2",
+    "Opacity": 0.88,
+    "Label": "弹2"
+  },
+  {
+    "ID": 700103,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Missile",
+    "LayerIndex": "3",
+    "Opacity": 1,
+    "Label": "弹3"
+  },
+  {
+    "ID": 700104,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Pod",
+    "LayerIndex": "1",
+    "Opacity": 1,
+    "Label": "荚1"
+  },
+  {
+    "ID": 700105,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Roost",
+    "LayerIndex": "1",
+    "Opacity": 0.7,
+    "Label": "窝1"
+  },
+  {
+    "ID": 700106,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Roost",
+    "LayerIndex": "2",
+    "Opacity": 0.85,
+    "Label": "窝2"
+  },
+  {
+    "ID": 700107,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Roost",
+    "LayerIndex": "3",
+    "Opacity": 1,
+    "Label": "窝3"
+  },
+  {
+    "ID": 700108,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Snow",
+    "LayerIndex": "1",
+    "Opacity": 0.64,
+    "Label": "雪1"
+  },
+  {
+    "ID": 700109,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Snow",
+    "LayerIndex": "2",
+    "Opacity": 0.73,
+    "Label": "雪2"
+  },
+  {
+    "ID": 700110,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Snow",
+    "LayerIndex": "3",
+    "Opacity": 0.82,
+    "Label": "雪3"
+  },
+  {
+    "ID": 700111,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Snow",
+    "LayerIndex": "4",
+    "Opacity": 0.91,
+    "Label": "雪4"
+  },
+  {
+    "ID": 700112,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Snow",
+    "LayerIndex": "5",
+    "Opacity": 1,
+    "Label": "雪5"
+  },
+  {
+    "ID": 700113,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.SpecialBox",
+    "LayerIndex": "1",
+    "Opacity": 0.76,
+    "Label": "盒1"
+  },
+  {
+    "ID": 700114,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.SpecialBox",
+    "LayerIndex": "2",
+    "Opacity": 0.88,
+    "Label": "盒2"
+  },
+  {
+    "ID": 700115,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.SpecialBox",
+    "LayerIndex": "3",
+    "Opacity": 1,
+    "Label": "盒3"
+  },
+  {
+    "ID": 700116,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.SugarJar",
+    "LayerIndex": "1",
+    "Opacity": 0.74,
+    "Label": "糖1"
+  },
+  {
+    "ID": 700117,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.SugarJar",
+    "LayerIndex": "2",
+    "Opacity": 0.87,
+    "Label": "糖2"
+  },
+  {
+    "ID": 700118,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.SugarJar",
+    "LayerIndex": "3",
+    "Opacity": 1,
+    "Label": "糖3"
+  },
+  {
+    "ID": 700119,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.SunFlask",
+    "LayerIndex": "1",
+    "Opacity": 0.8,
+    "Label": "阳1"
+  },
+  {
+    "ID": 700120,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.SunFlask",
+    "LayerIndex": "2",
+    "Opacity": 0.9,
+    "Label": "阳2"
+  },
+  {
+    "ID": 700121,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.SunFlask",
+    "LayerIndex": "3",
+    "Opacity": 1,
+    "Label": "阳3"
+  },
+  {
+    "ID": 700122,
+    "ScopeKind": "Default",
+    "ScopeId": "None",
+    "StyleId": "Obstacle.Venom",
+    "LayerIndex": "1",
+    "Opacity": 1,
+    "Label": "毒1"
+  }
+]

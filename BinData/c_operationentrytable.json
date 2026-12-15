@@ -1,0 +1,171 @@
+[
+  {
+    "ID": 1,
+    "DescID": 1000012103,
+    "OperationText": "<RickTextImage_Input Key=\"SpeedUp\"/>"
+  },
+  {
+    "ID": 2,
+    "DescID": 1000012104,
+    "OperationText": "<RickTextImage_Input Key=\"ExitRiding\"/>"
+  },
+  {
+    "ID": 3,
+    "DescID": 1000012105,
+    "OperationText": "<RickTextImage_Input Key=\"Drifting\"/>"
+  },
+  {
+    "ID": 4,
+    "DescID": 1000012109,
+    "OperationText": "<RickTextImage_Input Key=\"EnterFocus\"/>",
+    "SystemFunctionType": 2
+  },
+  {
+    "ID": 5,
+    "DescID": 1000012108,
+    "OperationText": "<RickTextImage_Input Key=\"EnterRiding\"/>",
+    "SystemFunctionType": 4
+  },
+  {
+    "ID": 6,
+    "DescID": 1000012114,
+    "OperationText": "<RickTextImage_Input Key=\"EnterAbsorb\"/>",
+    "SystemFunctionType": 1
+  },
+  {
+    "ID": 7,
+    "DescID": 1000012111,
+    "OperationText": "<RickTextImage_Input Key=\"SpeedUp\"/>",
+    "SystemFunctionType": 400
+  },
+  {
+    "ID": 8,
+    "DescID": 1000012116,
+    "OperationText": "<InputTypeOnly Type=\"Keyboard\"><RickTextImage_Input Key=\"RunWalkSwitch\"/></InputTypeOnly><InputTypeOnly Type=\"Gamepad\"><img id=\"Gamepad_Left2D\"/></InputTypeOnly>",
+    "SystemFunctionType": 140
+  },
+  {
+    "ID": 9,
+    "DescID": 1000012117,
+    "OperationText": "<InputTypeOnly Type=\"Keyboard\"><RickTextImage_Input Key=\"RunWalkSwitch\"/></InputTypeOnly><InputTypeOnly Type=\"Gamepad\"><img id=\"Gamepad_Left2D\"/></InputTypeOnly>",
+    "SystemFunctionType": 140
+  },
+  {
+    "ID": 10,
+    "DescID": 1000012136,
+    "OperationText": "<RickTextImage_Input Key=\"EnterAbsorb\"/>"
+  },
+  {
+    "ID": 11,
+    "DescID": 1000012146,
+    "OperationText": "<RickTextImage_Input Key=\"SummonHorse\"/>",
+    "SystemFunctionType": 371
+  },
+  {
+    "ID": 12,
+    "DescID": 1000012156,
+    "OperationText": "<RickTextImage_Input Key=\"RadialMenuSwitch\"/>",
+    "SystemFunctionType": 60
+  },
+  {
+    "ID": 13,
+    "DescID": 1000012125,
+    "OperationText": "<RickTextImage_Input Key=\"ExitAbsorb\"/>"
+  },
+  {
+    "ID": 14,
+    "DescID": 1000012124,
+    "OperationText": "<RickTextImage_Input Key=\"ExitFocus\"/>"
+  },
+  {
+    "ID": 15,
+    "DescID": 1000012199,
+    "OperationText": "<RickTextImage_Input Key=\"ExitFocus\"/>"
+  },
+  {
+    "ID": 16,
+    "DescID": 1000012195,
+    "OperationText": "<RickTextImage_Input Key=\"Jump\"/>"
+  },
+  {
+    "ID": 17,
+    "DescID": 1000012196,
+    "OperationText": "<InputTypeOnly Type=\"Keyboard\"><RickTextImage_Input Key=\"RunWalkSwitch\"/></InputTypeOnly><InputTypeOnly Type=\"Gamepad\"><img id=\"Gamepad_FaceButton_Right\"/></InputTypeOnly>"
+  },
+  {
+    "ID": 18,
+    "DescID": 1000012197,
+    "OperationText": "<RickTextImage_Input Key=\"SpecialMoveAction\"/>"
+  },
+  {
+    "ID": 19,
+    "DescID": 1000012200,
+    "OperationText": "<RickTextImage_Input Key=\"Jump\"/>",
+    "SystemFunctionType": 252
+  },
+  {
+    "ID": 20,
+    "DescID": 1862006147,
+    "OperationText": "<RickTextImage_Input Key=\"Sneak\"/>"
+  },
+  {
+    "ID": 21,
+    "DescID": 1951000161,
+    "OperationText": "<InputTypeOnly Type=\"Keyboard\"><img id=\"E\"/></InputTypeOnly><InputTypeOnly Type=\"Gamepad\"><img id=\"Gamepad_LeftThumbstick\"/></InputTypeOnly>"
+  },
+  {
+    "ID": 22,
+    "DescID": 1951000162,
+    "OperationText": "<InputTypeOnly Type=\"Keyboard\"><img id=\"E\"/></InputTypeOnly><InputTypeOnly Type=\"Gamepad\"><img id=\"Gamepad_LeftThumbstick\"/></InputTypeOnly>"
+  },
+  {
+    "ID": 23,
+    "CheckFunctionName": "CheckWalkOrRun",
+    "bNeedTickCheckFunction": 1
+  },
+  {
+    "ID": 24,
+    "CheckFunctionName": "CheckEnterFlyHorse",
+    "bNeedTickCheckFunction": 1
+  },
+  {
+    "ID": 25,
+    "DescID": 1000012205,
+    "OperationText": "<InputTypeOnly Type=\"Keyboard\"><img id=\"MouseWheelAxis\"/></InputTypeOnly><InputTypeOnly Type=\"Gamepad\"><img id=\"GamePad_DPad_UpDown\"/></InputTypeOnly>"
+  },
+  {
+    "ID": 26,
+    "DescID": 1000012220,
+    "OperationText": "<InputTypeOnly Type=\"Keyboard\"><img id=\"MiddleMouseButton\"/></InputTypeOnly><InputTypeOnly Type=\"Gamepad\"><img id=\"Gamepad_RightThumbstick\"/></InputTypeOnly>"
+  },
+  {
+    "ID": 27,
+    "DescID": 1000012220,
+    "OperationText": "<InputTypeOnly Type=\"Keyboard\"><img id=\"L\"/></InputTypeOnly>"
+  },
+  {
+    "ID": 28,
+    "CheckFunctionName": "CheckCanHorseDrift",
+    "bNeedTickCheckFunction": 1
+  },
+  {
+    "ID": 29,
+    "DescID": 1000012109,
+    "OperationText": "<RickTextImage_Input Key=\"EnterFocus\"/>",
+    "SystemFunctionType": 374
+  },
+  {
+    "ID": 30,
+    "CheckFunctionName": "CheckCanSprint"
+  },
+  {
+    "ID": 31,
+    "DescID": 1000012235,
+    "OperationText": "<RickTextImage_Input Key=\"Jump\"/>"
+  },
+  {
+    "ID": 32,
+    "CheckFunctionName": "CheckJumpType",
+    "bNeedTickCheckFunction": 1
+  }
+]
